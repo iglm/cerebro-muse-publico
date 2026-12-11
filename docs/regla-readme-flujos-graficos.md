@@ -36,3 +36,12 @@ flowchart LR
 - [ ] Render abierto y visto en GitHub
 - [ ] Notificaciones silenciadas
 - [ ] Sin secretos ni datos privados en público
+
+## Alcance total — orden de Lucas, 2026-12-11 07:36 Bogotá
+
+> «Todos mis repos públicos y privados tienen que tener esos estándares».
+
+- Aplica a **todo repo propio, público o privado**, hecho o por hacer, incluido `lucasmateo-web`.
+- En repos privados sensibles (cliente, datos de terceros, archivo restringido) el README lleva el estándar gráfico completo pero con descripción **genérica**: arquitectura y flujos sin datos personales, sin secretos y sin exponer el contenido; el repo sigue privado.
+- Única excepción: forks de campaña PR en repos ajenos (`requests`, `servers`, `xarray`), cuyo README upstream no se toca para no contaminar el pull request; quedan silenciados.
+- Verificación 2026-12-11: 20 repos propios en estándar (hero SVG, 4 badges, ≥3 Mermaid, sección de flujos, autor completo), 3 forks de campaña intactos, 23/23 notificaciones ignoradas.
