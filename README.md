@@ -105,6 +105,7 @@ flowchart LR
 | [Productos y PR](docs/productos-y-pr.md) | Ranking comercial y campaña 120 PR |
 | [GemBridge y restaurante](docs/gembridge-y-restaurante.md) | Aportes upstream y tablero visual |
 | [Sincronización](SINCRONIZACION.md) | Cómo se mantiene a la par sin filtrar lo privado |
+| [Actualización 2026-12-11](docs/actualizacion-2026-12-11.md) | PR #34, productos, restaurante y vigilantes |
 
 ## Ecosistema
 
