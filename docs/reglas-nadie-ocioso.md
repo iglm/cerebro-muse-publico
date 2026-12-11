@@ -35,7 +35,7 @@ Aprovechar al máximo el día. Todo frente abierto debe avanzar hacia un resulta
 ## Regla 5 — Frenos que nunca se cruzan solos
 
 1. Gastar plata o firmar contratos.
-2. Caso de salud y derecho de Luisa: separado de todo, nunca en tablero, cola ni agentes trabajadores.
+2. Casos de salud y derecho reservados: separados de todo, nunca en tablero, cola ni agentes trabajadores.
 3. Borrado irreversible de única copia.
 4. Crear claves o conectar cuentas con credenciales de Lucas.
 5. Actos externos con su nombre (publicar, contactar terceros, abrir PR, precios y autoría): palabra expresa de Lucas por pieza o lote aprobado.
