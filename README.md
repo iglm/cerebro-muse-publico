@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/readme-hero.svg" alt="Cerebro Muse Público — Lucas Mateo Tabares Franco" width="100%"></p>
+
 <div align="center">
 
 # 🧠 Cerebro Muse Público
