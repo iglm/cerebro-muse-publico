@@ -106,6 +106,8 @@ flowchart LR
 | [GemBridge y restaurante](docs/gembridge-y-restaurante.md) | Aportes upstream y tablero visual |
 | [Sincronización](SINCRONIZACION.md) | Cómo se mantiene a la par sin filtrar lo privado |
 | [Actualización 2026-12-11](docs/actualizacion-2026-12-11.md) | PR #34, productos, restaurante y vigilantes |
+| [Reglas nadie ocioso](docs/reglas-nadie-ocioso.md) | Nadie ocioso, reasignación inmediata al acabar y aprovechar el día al máximo |
+| [Nadie ocioso: empresa que produce](docs/nadie-ocioso-empresa-que-produce.md) | Desarrollo completo de la regla de producción continua |
 
 ## Ecosistema
 
