@@ -16,3 +16,12 @@ Delegación útil en observación: sirve para producir y verificar en paralelo, 
 8. **Núcleo abierto y capa paga se declaran con honestidad.**
 9. **PR que fusionen, no PR que cuenten:** reproducción, corrección mínima, pruebas y re-verificación en vivo.
 10. **GitHub es cerebro y archivo;** el timbre es solo timbre.
+11. **Nadie ocioso:** al acabar una misión, reasignación inmediata con
+    siguiente plato útil ya preparado en cola; objetivo: aprovechar el
+    día al máximo sin trabajo de adorno.
+12. **Vitrina profesional con diseño propio:** README con banner,
+    insignias, diagrama y tabla en perfil y repos principales;
+    atribución aguas arriba solo como enlace, nunca copiar diseño ajeno.
+13. **Cerebro público a la par y saneado:** cada aprendizaje privado
+    deja su versión pública sin datos personales ni credenciales, con
+    búsqueda de patrones sensibles y relectura antes de declarar cierre.
