@@ -57,3 +57,12 @@ y reversibles, con una sola confirmación agrupada. Límites duros: lo
 ilegal, el daño a terceros, credenciales ajenas, datos privados
 ajenos y lo irreversible sin decisión expresa. Detalle en
 `docs/regla-advertir-no-bloquear-barreras.md`.
+
+## Turbovec: búsqueda semántica local (2026-12-12)
+
+La búsqueda local de la casa usa turbovec con la estrategia fork +
+companion: fork limpio para actualizaciones y parches, companion
+propio para el uso diario con metadatos DOI, filtros, índices
+separados por corpus, guardas de privacidad y auditoría de recall
+contra búsqueda exacta. Revisión dominical de forks y companions.
+Detalle en `docs/uso-turbovec.md`.
