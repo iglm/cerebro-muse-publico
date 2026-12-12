@@ -120,3 +120,10 @@ La cola es para trabajar en orden, no un parqueadero. El agente toma la siguient
 ## Upstream (2026-12-12)
 - No mezclar actualizaciones upstream automáticamente sin revisión; revisión a pedido en copia aislada. Detalle: docs/regla-upstream-consolidacion.md
 - Borrado exclusivo de 5 forks ejecutado 2026-12-12; exclusión general de no-borrado vigente para todo lo demás. Detalle: `docs/borrado-5-forks-autorizado-2026-12-12.md`.
+
+
+## Filtro de contención de ideas (2026-12-12)
+- Idea nueva = captura sin ejecución en 1 línea; sin frentes, ramas ni tocar repos hasta priorizarla.
+- Con trabajo abierto, avisar qué sigue abierto y preguntar si cerrar primero o anotar la idea.
+- Nada de desvíos al paso salvo bloqueo directo del cierre actual.
+- Detalle: `docs/regla-filtro-contencion-ideas.md`.
