@@ -12,10 +12,17 @@
 
 Reglas comerciales: cero enlaces externos en la ficha, entrega por conector sin descargas, soporte declarado, reembolso de plataforma entendido y cobro internacional confirmado antes de publicar.
 
-## Campaña 120 PR fusionados
+## Contribuciones PR: método corregido
 
-- Meta: **120 PR fusionados** en repos ajenos, sin spam ni duplicados.
-- Base verificada: 4 fusionados en GemBridge.
-- Método: issue real abierto, sin PR que lo resuelva, licencia permisiva, reproducción local, corrección mínima, pruebas, verificador distinto y aprobación humana antes de abrir.
-- Lección dura: una lista por búsqueda invalidó 16 de 22 candidatos; la lista regenerada en vivo dejó 23 verificados.
-- Se mide **fusionado**, no abierto.
+> Vigencia 2026-12-12: la campaña de cazar candidatos por listas
+> quedó cancelada por fallar; manda
+> [la corrección](correccion-mision-120-pr.md) y la puerta
+> [`OBEDECE-PRIMERO.md`](../OBEDECE-PRIMERO.md).
+
+- Método vigente: escoger un repo ya usado de verdad, registrar la
+  fricción, reproducirla, corregir mínimo con pruebas, verificación
+  por alguien distinto y aprobación del autor antes de abrir el PR.
+- Sin uso real y fricción reproducida no hay PR; la cuota nunca
+  justifica inventar un cambio.
+- Lección dura: una lista por búsqueda invalidó 16 de 22 candidatos.
+- Se mide **fusionado**, no abierto, sin spam ni duplicados.
