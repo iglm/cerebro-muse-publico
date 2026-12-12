@@ -119,3 +119,4 @@ La cola es para trabajar en orden, no un parqueadero. El agente toma la siguient
 
 ## Upstream (2026-12-12)
 - No mezclar actualizaciones upstream automáticamente sin revisión; revisión a pedido en copia aislada. Detalle: docs/regla-upstream-consolidacion.md
+- Borrado exclusivo de 5 forks ejecutado 2026-12-12; exclusión general de no-borrado vigente para todo lo demás. Detalle: `docs/borrado-5-forks-autorizado-2026-12-12.md`.
