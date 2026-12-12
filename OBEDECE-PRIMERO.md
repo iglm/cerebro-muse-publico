@@ -143,3 +143,4 @@ La cola es para trabajar en orden, no un parqueadero. El agente toma la siguient
 - Memoria liviana: arranque ≤40000 bytes, cerebros compactos con hashes, detalle bajo demanda.
 - Detalle: `docs/estabilizacion-gembridge-diseno-honesto.md`.
 - Fortalecimiento GemBridge: `docs/fortalecimiento-gembridge.md` (cola primero, memoria liviana, calidad companions, aviso único).
+- Arranque liviano: índice completo bajo demanda, puntero compacto, total 38026 bytes ≤40000; detalle `docs/arranque-indice-bajo-demanda.md`.
