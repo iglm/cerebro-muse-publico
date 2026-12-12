@@ -72,3 +72,6 @@ contra búsqueda exacta. Índices privados solo en la máquina, jamás
 en GitHub; datos personales nunca se embeben y ningún caso reservado
 entra en un índice. Revisión dominical de forks y companions.
 Detalle en `docs/uso-turbovec.md`.
+
+## Espacios vivos
+Ningún espacio nace muerto: fuente viva nombrada, actualización programada o botón que relee la fuente, fecha visible de última actualización, confirmación expresa antes de destruir y verificación por uso en pantalla real. Detalle: `docs/regla-espacios-vivos.md`.
