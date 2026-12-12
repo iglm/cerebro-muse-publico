@@ -84,3 +84,6 @@ Los enlaces públicos de Facebook compartidos se leen con
 públicos; muro de login = no leído declarado. Crédito a Jonnyhlkw,
 creador de muse-xkit (MIT). Las mejoras aplicables del xkit alimentan
 este repo en la revisión semanal. Detalle: `docs/regla-lectura-facebook-companion.md`.
+
+## Cola de misiones: de lo más pequeño a lo más grande
+Toda misión recibida entra a la cola con tamaño y puesto; se trabaja una por una, de lo más pequeño a lo más grande, cerrando con evidencia o bloqueando con causa, sin perder pendientes. Si llega una misión nueva en plena faena y es más pequeña que la que está en curso, se resuelve de una en el primer punto seguro; si es igual o más grande, se le asigna puesto y se le dice a Lucas. Al cerrar una avalancha se coteja recibido contra cerrado. Detalle: `docs/regla-cola-misiones.md`.
