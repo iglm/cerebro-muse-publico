@@ -127,3 +127,10 @@ La cola es para trabajar en orden, no un parqueadero. El agente toma la siguient
 - Con trabajo abierto, avisar qué sigue abierto y preguntar si cerrar primero o anotar la idea.
 - Nada de desvíos al paso salvo bloqueo directo del cierre actual.
 - Detalle: `docs/regla-filtro-contencion-ideas.md`.
+
+## Ajustes de operación (2026-12-12)
+- Cola primero, ejecución después: ID registrado y verificado releyendo antes de ejecutar; sin cierres retroactivos evitables.
+- Tono calibrado: literal solo a pedido expreso; decisiones con explicación clara y sin relleno.
+- Verificación de trabajador que no despierta/reclama: marcada pendiente explícita, ciclo incompleto no cerrado.
+- Cierre de bloque: estado real de la cola y hashes de respaldo confirmados.
+- Detalle: `docs/regla-ajustes-operacion.md`.
