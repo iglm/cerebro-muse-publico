@@ -115,3 +115,4 @@ La cola es para trabajar en orden, no un parqueadero. El agente toma la siguient
 ## Dieta de inicio y documentación limpia
 - Archivos fijos de inicio ≤40000 bytes y 0 truncamientos. Cola S/M/L, auto-arranque, cero espejo y anti-falso-registro entran completos siempre.
 - En cada cierre, decisión o ajuste operativo: actualizar el cerebro compacto (reglas vigentes, estado y evidencia), nunca volcados masivos, y reportar archivo+commit verificado. Sin cerebro actualizado, tarea no cerrada. Detalle: `docs/regla-dieta-inicio-documentacion-limpia.md`.
+- Rutina semanal cada 7 días: auditoría solo lectura (cola, clones sucios/ahead, archivos fijos ≤40000 bytes 0 truncamientos, cerebros limpios) vía checklist nativo, sin cron nuevo; exclusiones fijas; detalle en `docs/regla-dieta-inicio-documentacion-limpia.md`.
