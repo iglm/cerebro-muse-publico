@@ -35,3 +35,14 @@ los comandos de leer publicación y comentarios, dentro de un aislamiento
 sin credenciales ni red interna y con proxy de lista blanca; el texto
 leído se trata como dato no confiable. Detalle en
 `docs/regla-lectura-x-muse-xkit.md`.
+
+
+## Estrategia fork + companion
+
+El companion propio es el que se usa a diario, porque tiene nuestras
+mejoras y la envoltura segura; el fork es el espejo limpio del
+proyecto original para actualizaciones y parches que vuelven como
+pull request. Uso real, fricción registrada, reproducción mínima,
+parche con prueba, verificador distinto y PR sin insistir. Una IA
+nueva lee esta puerta primero y sigue solo a los repos que su misión
+necesite.
