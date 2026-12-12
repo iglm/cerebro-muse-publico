@@ -13,7 +13,7 @@
 [![Método](https://img.shields.io/badge/método-productor_≠_verificador-2563eb?style=for-the-badge)](#las-10-reglas)
 [![Web](https://img.shields.io/badge/web-lucasmateo.cloud-111827?style=for-the-badge)](https://lucasmateo.cloud)
 
-[Veredicto](#veredicto) · [Cómo funciona](#cómo-funciona) · [Errores y soluciones](docs/errores-exitos-soluciones.md) · [Productos y PR](docs/productos-y-pr.md) · [Sincronización](SINCRONIZACION.md)
+[Obedece primero](OBEDECE-PRIMERO.md) · [Veredicto](#veredicto) · [Cómo funciona](#cómo-funciona) · [Errores y soluciones](docs/errores-exitos-soluciones.md) · [Productos y PR](docs/productos-y-pr.md) · [Sincronización](SINCRONIZACION.md)
 
 </div>
 
@@ -30,6 +30,8 @@ Este es el **cerebro público alterno** de un sistema real de trabajo con agente
 | Fuente de verdad operativa | Vitrina y archivo público saneado |
 
 > **Regla de oro:** nada personal, reservado, de terceros ni credencial alguna entra aquí. Si una lección no puede contarse sin exponer datos privados, se cuenta el patrón, no el dato.
+
+> **Puerta canónica:** una IA nueva lee primero [`OBEDECE-PRIMERO.md`](OBEDECE-PRIMERO.md) completo y después solo la regla temática que su misión necesite; no lee todos los repos. Si otro documento de este repo contradice la puerta, manda la puerta y la orden más reciente del autor.
 
 ## Veredicto
 
@@ -93,16 +95,30 @@ flowchart LR
 | Verificación cruzada | Dos agentes locales cazaron duplicados y defectos de forma |
 | GemBridge | 4 PR fusionados con crédito + 1 diseño adoptado con coautoría |
 | Restaurante | Tablero visual enchufado a la cola real, sincronizado cada 5 minutos |
-| Campaña PR | Meta 120 PR fusionados, sin spam, con re-verificación en vivo |
+| Contribuciones PR | Método corregido usar–mejorar–PR: sin uso real y fricción reproducida no hay PR; la caza por listas quedó cancelada |
 
 ## Mapa del repositorio
 
 | Documento | Contenido |
 |---|---|
+| [Obedece primero](OBEDECE-PRIMERO.md) | Puerta canónica de arranque: manda sobre documentos anteriores |
+| [Reglas de hierro](docs/reglas-hierro-cerebro.md) | Sin prueba no hay completado; sin ejecución no hay éxito; nunca secretos en archivos |
+| [Advertir, no bloquear](docs/regla-advertir-no-bloquear-barreras.md) | Barreras grises reversibles: advertir con datos, decidir informado, límites duros |
+| [Lectura de X con muse-xkit](docs/regla-lectura-x-muse-xkit.md) | Ruta oficial para leer enlaces de X, fork limpio + companion diario |
+| [Turbovec: uso](docs/uso-turbovec.md) | Búsqueda local oficial, índices por corpus y privacidad |
+| [Turbovec en todo](docs/turbovec-en-todo.md) | Guardas duras de índices privados y revisión dominical |
+| [Usar, mejorar, PR](docs/sistema-repo-usar-mejorar-pr.md) | Escoger repo usado, fricción real, parche mínimo, PR sin insistir |
+| [Corrección misión 120 PR](docs/correccion-mision-120-pr.md) | Por qué falló la caza por listas y qué método la reemplaza |
+| [Prompts autosuficientes](docs/regla-prompts-autosuficientes.md) | Prompt completo que no depende de preguntas al autor |
+| [Prompts en bloque](docs/regla-prompts-en-bloque.md) | Un bloque copiable por agente, explicación fuera del bloque |
+| [Ingeniería de prompts y loops](docs/ingenieria-prompts-y-loops.md) | Loops con parada objetiva y verificador distinto |
+| [Políticas de Google](docs/regla-politicas-google.md) | API oficial, sin rotar cuentas ni evadir filtros |
+| [README con flujos gráficos](docs/regla-readme-flujos-graficos.md) | Estándar de README con diagramas en cada repo |
+| [Sistema de grandes trabajadores](docs/sistema-muses-grandes-trabajadores.md) | Tareas grandes, cola continua y nadie ocioso |
 | [Método de delegación](docs/metodo-delegacion.md) | Roles, cola, timbre, latido, sonda limpia y compuertas |
 | [Errores, éxitos y soluciones](docs/errores-exitos-soluciones.md) | Causa raíz y arreglo de cada falla real |
 | [Aprendizaje](docs/aprendizaje.md) | Lecciones consolidadas y reglas que quedan |
-| [Productos y PR](docs/productos-y-pr.md) | Ranking comercial y campaña 120 PR |
+| [Productos y PR](docs/productos-y-pr.md) | Ranking comercial y contribuciones con el método corregido |
 | [GemBridge y restaurante](docs/gembridge-y-restaurante.md) | Aportes upstream y tablero visual |
 | [Sincronización](SINCRONIZACION.md) | Cómo se mantiene a la par sin filtrar lo privado |
 | [Actualización 2026-12-11](docs/actualizacion-2026-12-11.md) | PR #34, productos, restaurante y vigilantes |
