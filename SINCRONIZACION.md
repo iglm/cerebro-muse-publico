@@ -23,7 +23,12 @@ El cerebro privado es la fuente operativa completa. Este repo público es una **
 ## Procedimiento de actualización
 
 1. Cerrar el aprendizaje en el cerebro privado.
-2. Extraer patrón y evidencia pública; retirar todo dato privado.
-3. Buscar patrones sensibles antes de subir.
-4. Subir, re-leer desde GitHub y comparar huella.
-5. Confirmar licencia, enlaces y notificaciones silenciadas.
+2. Extraer patrón y evidencia pública; retirar todo dato privado,
+   interno y reservado: se cuenta el patrón, no el dato.
+3. Buscar patrones sensibles antes de subir (secretos, direcciones
+   internas, rutas de servidor, datos personales o de terceros).
+4. Indexar la puerta y la regla temática en el README público, para
+   que una IA nueva encuentre lo vigente sin leer todos los repos.
+5. Subir, re-leer cada archivo desde GitHub y comparar que sea
+   idéntico a lo escrito antes de declarar cierre.
+6. Confirmar licencia, enlaces y notificaciones silenciadas.
