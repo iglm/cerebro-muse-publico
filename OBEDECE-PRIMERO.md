@@ -147,3 +147,4 @@ La cola es para trabajar en orden, no un parqueadero. El agente toma la siguient
 
 ## Continuidad y arranque en cuenta nueva (2026-12-12)
 - Mapa único del ecosistema y protocolo de arranque: `docs/mapa-ecosistema-continuidad.md`. Leerlo tras OBEDECE-PRIMERO; verificar GitHub y cola.json reales antes de actuar; arranque ≤40000 bytes, detalle bajo demanda; exclusiones vigentes sin sobrescribir.
+- El agente principal resuelve solo por defecto el trabajo diario corto/mediano; reparto solo si largo paralelizable o segunda revisión explícita, con mensajes listos sin hacer elegir: `docs/regla-agente-principal-resuelve-solo.md`.
