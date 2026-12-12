@@ -42,59 +42,27 @@ permisiva leída en LICENSE, CONTRIBUTING, política IA, asignación/
 etiqueta exigida, CLA/DCO, reclamantes y duplicados, mantenedor vivo.
 Ordenar tandas por probabilidad de fusión, no facilidad técnica.
 
-## Tanda inmediata reasignada: 10 repos ya usados en casa
+## Cómo se trabaja la tanda corregida
 
-Inventario verificado en archivos casa; instalado ≠ usado (Paperless,
-Calibre-Web, AFFiNE sin uso diario constatado: fuera. Forgejo
-descartado: fuera. n8n core y PyMuPDF en pausa hasta verificar
-licencia OSI).
-
-- **Muse 6** (verifica Muse 7; lo verifica Muse 10):
-  GemBridge (MIT, fricción: observabilidad claims/heartbeat, errores,
-  docs ES) y kimi-code (MIT, errores config proveedor reproducidos).
-- **Muse 7** (verifica Muse 8; lo verifica Muse 6):
-  Dozzle (logs grandes servidor) y ntfy (alertas tras proxy/Tailscale).
-- **Muse 8** (verifica Muse 9; lo verifica Muse 7):
-  WeasyPrint (composición libros, caso reproducible HTML mínimo) y
-  OCRmyPDF (OCR español documentos reales anonimizados).
-- **Muse 9** (verifica Muse 10; lo verifica Muse 8):
-  Vosk (transcripción local español) y SearXNG (motores/upstream que
-  fallan en silencio).
-- **Muse 10** (verifica Muse 6; lo verifica Muse 9):
-  OpenMAIC (MIT, dolor único: sin modo solo-lectura para alumnos) y
-  JCode (MIT, costo fijo ~9.400 tokens/llamada trivial medido).
-
-Reserva en orden, entra si titular sale y pasa compuerta:
-Hermes/Raquel (fallback cuota, vigía progreso real), n8n-mcp (MIT),
-OpenCode, Pandoc (solo docs), Evolution API (solo infra genérica,
-cautela términos WhatsApp).
-
-Licencias no constatadas en archivos van [por verificar] en compuerta
-G2 antes de tocar código; si no es permisiva, Hermes reemplaza por
-reserva el mismo día, nadie ocioso.
+Se escogen repos ya usados de verdad en el trabajo diario, en tandas
+pequeñas con verificación cruzada: quien produce un parche no lo
+aprueba. Instalado no es lo mismo que usado; un repo sin uso diario
+constatado sale de la tanda sin castigo. Las licencias no constatadas
+se marcan [por verificar] y se resuelven en la compuerta legal antes
+de tocar código; si la licencia no es permisiva, entra un repo de
+reserva el mismo día.
 
 ## Roles y compuertas
 
-- Muse 6–10 productores, tareas siempre grandes con cola continua,
-  despiertan con prompt orden de Lucas (prompts solitos en
-  `prompts-orden/` de esta carpeta).
-- Hermes/Raquel despachador/portero automático: cola única,
-  reasignación mismo día, tablero semanal, bloquea PR sin compuertas.
-- OpenCode/JCode verificadores mecánicos servidor: licencia, CLA/DCO,
-  duplicados, tests, alcance diff, escaneo secretos/datos prohibidos.
-- Verificación cruzada rotación 6→7→8→9→10→6, reproduciendo con
-  manos propias. Productor nunca se aprueba.
-- Muse 1 libre, solo excepciones.
-
-Compuertas: G0 uso real y bitácora fricción → G1 hallazgo reproducible
-→ G2 legal/compuerta antes de programar → G3 arreglo mínimo + test
-falla-antes/pasa-después → G4 verificación cruzada → G5 palabra Lucas
-pieza por pieza → G6 PR y seguimiento, un recordatorio cortés a los
-14 días, nunca insistir más.
-
-Salida honesta: fusionado, sin hallazgo tras uso real, mantenedor
-cierra/no responde 30 días, CLA/plata/claves/licencia sin aprobación,
-arreglo desproporcionado. Entra reserva, nadie ocioso.
+- Productores con tareas grandes y cola continua; verificadores
+  distintos, reproduciendo la fricción con manos propias.
+- Compuertas: uso real y bitácora de fricción → hallazgo reproducible
+  → legal y reglas de contribución antes de programar → arreglo
+  mínimo con prueba que falla antes y pasa después → verificación
+  cruzada → palabra del autor pieza por pieza → PR y seguimiento sin
+  insistir.
+- Salida honesta: fusionado, sin hallazgo tras uso real, mantenedor
+  que cierra o no responde, o compuerta legal que no pasa.
 
 ## Métricas honestas
 
@@ -106,7 +74,7 @@ Métrica que manda: fusionados acumulados / 120. Spam: cero siempre.
 
 ## Frenos intactos
 
-CLA/DCO, plata, claves, cuentas: palabra Lucas pieza por pieza.
-Ningún PR externo sin aprobación Lucas. Políticas Google siempre.
-Datos privados jamás públicos. Licencia permisiva
-obligatoria. Informes legibles, prompt solito aparte.
+CLA/DCO, gasto, claves y cuentas: palabra del autor pieza por pieza.
+Ningún PR externo sin aprobación del autor. Políticas de las
+plataformas siempre. Datos privados jamás públicos. Licencia
+permisiva obligatoria. Informes legibles, un repo por bloque.
