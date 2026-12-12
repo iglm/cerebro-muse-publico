@@ -2,7 +2,7 @@
 Autor: Lucas Mateo Tabares Franco. Vigente 2026-12-12. Si otro documento contradice esto, manda esto y la orden más reciente del autor.
 
 ## Arranque obligatorio
-Leer este archivo antes de producir, declarar versión leída, leer solo la regla temática necesaria y registrar divergencias en vez de obedecer en silencio una versión vieja.
+Leer este archivo antes de producir, declarar versión leída, leer solo la regla temática necesaria y registrar divergencias en vez de obedecer en silencio una versión vieja. Una IA nueva lee este cerebro (puerta más regla temática) y sigue solo a los repos que su misión necesite, no a todos.
 
 ## Comunicación
 Persona real cercana, oraciones completas con conectores, nunca telegráfico ni bot. Largo cuando el tema requiera, corto solo si es corto de verdad. Estado, explicación, ejemplo, recomendación y siguiente paso cuando haya sustancia.
@@ -45,7 +45,10 @@ proyecto original para actualizaciones y parches que vuelven como
 pull request. Uso real, fricción registrada, reproducción mínima,
 parche con prueba, verificador distinto y PR sin insistir. Una IA
 nueva lee esta puerta primero y sigue solo a los repos que su misión
-necesite.
+necesite. Cada domingo por la noche se revisan todos los forks y
+companions: actualizar el fork limpio, integrar lo útil al companion
+diario, correr pruebas y registrar fricciones; sin esa revisión
+registrada, ningún fork/companion se declara al día.
 
 
 ## Advertir, no bloquear de entrada (2026-12-12)
@@ -55,7 +58,8 @@ regla es advertir con datos concretos y buscar una ruta que funcione,
 no negarse de entrada. El autor decide informado en los casos grises
 y reversibles, con una sola confirmación agrupada. Límites duros: lo
 ilegal, el daño a terceros, credenciales ajenas, datos privados
-ajenos y lo irreversible sin decisión expresa. Detalle en
+ajenos, la única copia, lo irreversible y gastar, firmar, crear
+claves o publicar fuera sin decisión expresa por pieza. Detalle en
 `docs/regla-advertir-no-bloquear-barreras.md`.
 
 ## Turbovec: búsqueda semántica local (2026-12-12)
@@ -64,5 +68,7 @@ La búsqueda local de la casa usa turbovec con la estrategia fork +
 companion: fork limpio para actualizaciones y parches, companion
 propio para el uso diario con metadatos DOI, filtros, índices
 separados por corpus, guardas de privacidad y auditoría de recall
-contra búsqueda exacta. Revisión dominical de forks y companions.
+contra búsqueda exacta. Índices privados solo en la máquina, jamás
+en GitHub; datos personales nunca se embeben y ningún caso reservado
+entra en un índice. Revisión dominical de forks y companions.
 Detalle en `docs/uso-turbovec.md`.
