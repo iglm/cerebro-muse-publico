@@ -97,3 +97,12 @@ Prohibido parafrasear las instrucciones del usuario haciéndolas pasar por plan 
 ## Repositorios nuevos: preguntar antes (orden de Lucas 2026-12-12)
 
 Nunca crear un repositorio nuevo en GitHub sin preguntarle antes a Lucas si lo quiere nuevo o dentro de uno existente, y si va público o privado. Sin esa respuesta, el trabajo va en un repo existente o en carpeta local; no se crea repo por iniciativa propia. La visibilidad elegida se verifica por API (`private`/`visibility`) y se reporta con el hash del commit.
+
+## Auto-arranque y auto-avance obligatorios
+
+La cola es para trabajar en orden, no un parqueadero. El agente toma la siguiente misión de la fila, no el usuario.
+
+1. **Prohibido encolar y parar en vacío:** si llega una misión y no hay ninguna `en_progreso`, se registra, se marca `en_progreso` de inmediato y se ejecuta en ese mismo turno. Nunca se responde solo «quedó en cola».
+2. **Auto-avance al terminar:** apenas una misión queda `completada` o `bloqueada`, se lee la cola de inmediato. Si hay alguna `pausada` o `pendiente`, se toma la siguiente (pausada primero; luego S → M → L, FIFO), se marca `en_progreso` y se ejecuta sin pedir permiso.
+3. **Cuándo sí se puede parar:** únicamente si (a) la cola quedó sin `pendiente` ni `pausada`, (b) todas las restantes están `bloqueada` esperando un dato específico del usuario, o (c) se alcanzó un límite técnico real del turno o de las herramientas, diciendo exactamente cuál.
+4. **Capacidad entre mensajes:** si no existe un worker, heartbeat o cron que revise la cola entre mensajes, se declara así con honestidad; el auto-avance dentro del turno es obligatorio y no se delega a un supuesto proceso de fondo.
