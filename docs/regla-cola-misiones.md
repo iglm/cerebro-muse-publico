@@ -131,3 +131,12 @@ orden S → M → L.
 
 ## Cero respuestas espejo: leer primero, hablar después
 Prohibido parafrasear las instrucciones del usuario haciéndolas pasar por plan técnico. Antes de opinar o prometer cambios sobre código, se inspeccionan los archivos reales con herramientas. Cero disimulo: si no hay acceso al repo, no se pudo leer algo o no se sabe un dato, se dice en la primera línea, nunca se tapa con «si existe» ni frases genéricas. Todo plan lleva rutas exactas, comandos reales y valores concretos verificables. La cola viva se visualiza con un dashboard local SVG/CSS, polling cada 2 s con `cache: 'no-store'` y fuente única `cola.json` con escritura atómica.
+
+## Auto-arranque y auto-avance obligatorios
+
+La cola es para trabajar en orden, no un parqueadero. El agente toma la siguiente misión de la fila, no el usuario.
+
+1. **Prohibido encolar y parar en vacío:** si llega una misión y no hay ninguna `en_progreso`, se registra, se marca `en_progreso` de inmediato y se ejecuta en ese mismo turno. Nunca se responde solo «quedó en cola».
+2. **Auto-avance al terminar:** apenas una misión queda `completada` o `bloqueada`, se lee la cola de inmediato. Si hay alguna `pausada` o `pendiente`, se toma la siguiente (pausada primero; luego S → M → L, FIFO), se marca `en_progreso` y se ejecuta sin pedir permiso.
+3. **Cuándo sí se puede parar:** únicamente si (a) la cola quedó sin `pendiente` ni `pausada`, (b) todas las restantes están `bloqueada` esperando un dato específico del usuario, o (c) se alcanzó un límite técnico real del turno o de las herramientas, diciendo exactamente cuál.
+4. **Capacidad entre mensajes:** si no existe un worker, heartbeat o cron que revise la cola entre mensajes, se declara así con honestidad; el auto-avance dentro del turno es obligatorio y no se delega a un supuesto proceso de fondo.
