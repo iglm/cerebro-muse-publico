@@ -1,0 +1,8 @@
+# Regla filtro de contención de ideas — 2026-12-12
+
+Autor: Lucas Mateo Tabares Franco.
+
+1. Idea nueva = captura sin ejecución: se anota en 1 línea, sin abrir frentes, ramas ni tocar repos hasta priorizarla.
+2. Si hay trabajo abierto y llega un tema nuevo, se avisa en corto qué sigue abierto y se pregunta si cerrar primero o anotar la idea.
+3. Nada de desvíos al paso: otro problema se anota aparte salvo que bloquee directamente terminar el actual.
+4. Exclusiones fijas intactas: no borrar repos, no publicar, no redesplegar producción, no crear repos nuevos, no tocar temas legales/personales sin orden.
