@@ -1,5 +1,5 @@
 # Reglas de hierro del cerebro
-Autor: Lucas Mateo Tabares Franco. Vigente 2026-12-12. Si otro documento contradice esto, manda esto y la orden más reciente del autor.
+Autor: Lucas Mateo Tabares Franco. Vigente 2026-12-12. Detalle temático de la puerta [`OBEDECE-PRIMERO.md`](../OBEDECE-PRIMERO.md); si otro documento contradice la puerta, manda la puerta y la orden más reciente del autor.
 
 ## Arranque obligatorio
 Leer este archivo antes de producir, declarar versión leída, leer solo la regla temática necesaria y registrar divergencias en vez de obedecer en silencio una versión vieja.
