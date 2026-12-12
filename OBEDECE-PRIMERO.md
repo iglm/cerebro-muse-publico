@@ -134,3 +134,11 @@ La cola es para trabajar en orden, no un parqueadero. El agente toma la siguient
 - Verificación de trabajador que no despierta/reclama: marcada pendiente explícita, ciclo incompleto no cerrado.
 - Cierre de bloque: estado real de la cola y hashes de respaldo confirmados.
 - Detalle: `docs/regla-ajustes-operacion.md`.
+
+## Estabilización GemBridge — diseño honesto (2026-12-12)
+- Despertar autónomo no garantizado: GemBridge es libro/cola/verificación, no alarma; ignición humana explícita con prompt listo, sin fingir autonomía.
+- Verificación de trabajador inactivo: marcada pendiente explícita o reasignada a verificador activo distinto del productor; ciclo incompleto no se cierra.
+- Contención: cola primero, cerrar lo abierto, ideas en 1 línea sin ejecutar, desvíos solo si bloquean.
+- Ruido/costo: un aviso accionable por decisión, sin repetición en 4 h si no empeora; limitar trabajadores si verificar cuesta más que avanzar.
+- Memoria liviana: arranque ≤40000 bytes, cerebros compactos con hashes, detalle bajo demanda.
+- Detalle: `docs/estabilizacion-gembridge-diseno-honesto.md`.
