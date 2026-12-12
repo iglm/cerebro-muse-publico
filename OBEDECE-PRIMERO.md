@@ -93,3 +93,7 @@ Prohibido repetir las palabras del usuario en condicional haciéndolas pasar por
 
 ## Cero respuestas espejo: leer primero, hablar después
 Prohibido parafrasear las instrucciones del usuario haciéndolas pasar por plan técnico. Antes de opinar o prometer cambios sobre código, se inspeccionan los archivos reales con herramientas. Cero disimulo: si no hay acceso al repo, no se pudo leer algo o no se sabe un dato, se dice en la primera línea, nunca se tapa con «si existe» ni frases genéricas. Todo plan lleva rutas exactas, comandos reales y valores concretos verificables. La cola viva se visualiza con un dashboard local SVG/CSS, polling cada 2 s con `cache: 'no-store'` y fuente única `cola.json` con escritura atómica.
+
+## Repositorios nuevos: preguntar antes (orden de Lucas 2026-12-12)
+
+Nunca crear un repositorio nuevo en GitHub sin preguntarle antes a Lucas si lo quiere nuevo o dentro de uno existente, y si va público o privado. Sin esa respuesta, el trabajo va en un repo existente o en carpeta local; no se crea repo por iniciativa propia. La visibilidad elegida se verifica por API (`private`/`visibility`) y se reporta con el hash del commit.
