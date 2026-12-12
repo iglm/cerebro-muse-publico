@@ -75,3 +75,12 @@ Detalle en `docs/uso-turbovec.md`.
 
 ## Espacios vivos
 Ningún espacio nace muerto: fuente viva nombrada, actualización programada o botón que relee la fuente, fecha visible de última actualización, confirmación expresa antes de destruir y verificación por uso en pantalla real. Detalle: `docs/regla-espacios-vivos.md`.
+
+
+## Lectura de Facebook: facebook-companion (2026-12-12)
+
+Los enlaces públicos de Facebook compartidos se leen con
+`facebook-companion`, sin cuenta ni credenciales, solo metadatos
+públicos; muro de login = no leído declarado. Crédito a Jonnyhlkw,
+creador de muse-xkit (MIT). Las mejoras aplicables del xkit alimentan
+este repo en la revisión semanal. Detalle: `docs/regla-lectura-facebook-companion.md`.
