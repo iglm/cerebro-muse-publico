@@ -106,3 +106,8 @@ La cola es para trabajar en orden, no un parqueadero. El agente toma la siguient
 2. **Auto-avance al terminar:** apenas una misión queda `completada` o `bloqueada`, se lee la cola de inmediato. Si hay alguna `pausada` o `pendiente`, se toma la siguiente (pausada primero; luego S → M → L, FIFO), se marca `en_progreso` y se ejecuta sin pedir permiso.
 3. **Cuándo sí se puede parar:** únicamente si (a) la cola quedó sin `pendiente` ni `pausada`, (b) todas las restantes están `bloqueada` esperando un dato específico del usuario, o (c) se alcanzó un límite técnico real del turno o de las herramientas, diciendo exactamente cuál.
 4. **Capacidad entre mensajes:** si no existe un worker, heartbeat o cron que revise la cola entre mensajes, se declara así con honestidad; el auto-avance dentro del turno es obligatorio y no se delega a un supuesto proceso de fondo.
+
+## Anti-falso-registro y heartbeat conectado
+
+1. **Anti-falso-registro:** nunca se afirma que una misión quedó guardada o completada en la cola sin verificar la escritura releyendo el archivo y citar su ID exacto. Afirmar un registro sin esa verificación es un error grave: se admite primero, se corrige registrando de verdad y se cita el ID.
+2. **Heartbeat conectado a la cola:** el checklist nativo de heartbeat incluye leer la cola: vacía o misión en progreso reciente (< 25 min) = no hacer nada; en progreso congelada ≥ 25 min = marcar bloqueada por timeout; sin activa y con pausada/pendiente = tomar la siguiente (pausada primero; luego S → M → L, FIFO), marcarla en progreso y ejecutarla.
