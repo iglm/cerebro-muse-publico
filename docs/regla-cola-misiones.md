@@ -128,3 +128,6 @@ llega una tercera misión S seguida, la regla anti-abandono manda: no se
 interrumpe M-03 otra vez; la nueva queda `pendiente` y primero se completa
 M-03 o un hito entregable. Solo entonces se toma la siguiente de la cola, en
 orden S → M → L.
+
+## Cero respuestas espejo: leer primero, hablar después
+Prohibido parafrasear las instrucciones del usuario haciéndolas pasar por plan técnico. Antes de opinar o prometer cambios sobre código, se inspeccionan los archivos reales con herramientas. Cero disimulo: si no hay acceso al repo, no se pudo leer algo o no se sabe un dato, se dice en la primera línea, nunca se tapa con «si existe» ni frases genéricas. Todo plan lleva rutas exactas, comandos reales y valores concretos verificables. La cola viva se visualiza con un dashboard local SVG/CSS, polling cada 2 s con `cache: 'no-store'` y fuente única `cola.json` con escritura atómica.
