@@ -111,3 +111,7 @@ La cola es para trabajar en orden, no un parqueadero. El agente toma la siguient
 
 1. **Anti-falso-registro:** nunca se afirma que una misión quedó guardada o completada en la cola sin verificar la escritura releyendo el archivo y citar su ID exacto. Afirmar un registro sin esa verificación es un error grave: se admite primero, se corrige registrando de verdad y se cita el ID.
 2. **Heartbeat conectado a la cola:** el checklist nativo de heartbeat incluye leer la cola: vacía o misión en progreso reciente (< 25 min) = no hacer nada; en progreso congelada ≥ 25 min = marcar bloqueada por timeout; sin activa y con pausada/pendiente = tomar la siguiente (pausada primero; luego S → M → L, FIFO), marcarla en progreso y ejecutarla.
+
+## Dieta de inicio y documentación limpia
+- Archivos fijos de inicio ≤40000 bytes y 0 truncamientos. Cola S/M/L, auto-arranque, cero espejo y anti-falso-registro entran completos siempre.
+- En cada cierre, decisión o ajuste operativo: actualizar el cerebro compacto (reglas vigentes, estado y evidencia), nunca volcados masivos, y reportar archivo+commit verificado. Sin cerebro actualizado, tarea no cerrada. Detalle: `docs/regla-dieta-inicio-documentacion-limpia.md`.
