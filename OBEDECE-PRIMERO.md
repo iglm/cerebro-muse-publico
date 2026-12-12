@@ -142,3 +142,4 @@ La cola es para trabajar en orden, no un parqueadero. El agente toma la siguient
 - Ruido/costo: un aviso accionable por decisión, sin repetición en 4 h si no empeora; limitar trabajadores si verificar cuesta más que avanzar.
 - Memoria liviana: arranque ≤40000 bytes, cerebros compactos con hashes, detalle bajo demanda.
 - Detalle: `docs/estabilizacion-gembridge-diseno-honesto.md`.
+- Fortalecimiento GemBridge: `docs/fortalecimiento-gembridge.md` (cola primero, memoria liviana, calidad companions, aviso único).
