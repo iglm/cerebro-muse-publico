@@ -4,6 +4,10 @@
 
 Segunda tanda del día, verificada por relectura en GitHub.
 
+> Nota de vigencia 2026-12-12: esta es una foto fechada. La caza de
+> PR por listas que aquí se menciona quedó cancelada y reemplazada
+> por el método usar–mejorar–PR; manda `../OBEDECE-PRIMERO.md`.
+
 ## Resultados
 
 - **GemBridge:** nueva versión integrada y redesplegada con respaldo,
