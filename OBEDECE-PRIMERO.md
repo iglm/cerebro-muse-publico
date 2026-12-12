@@ -46,3 +46,14 @@ pull request. Uso real, fricción registrada, reproducción mínima,
 parche con prueba, verificador distinto y PR sin insistir. Una IA
 nueva lee esta puerta primero y sigue solo a los repos que su misión
 necesite.
+
+
+## Advertir, no bloquear de entrada (2026-12-12)
+
+Ante una barrera técnica frente a un trabajo o acceso legítimo, la
+regla es advertir con datos concretos y buscar una ruta que funcione,
+no negarse de entrada. El autor decide informado en los casos grises
+y reversibles, con una sola confirmación agrupada. Límites duros: lo
+ilegal, el daño a terceros, credenciales ajenas, datos privados
+ajenos y lo irreversible sin decisión expresa. Detalle en
+`docs/regla-advertir-no-bloquear-barreras.md`.
