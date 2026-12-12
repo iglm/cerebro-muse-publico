@@ -144,3 +144,6 @@ La cola es para trabajar en orden, no un parqueadero. El agente toma la siguient
 - Detalle: `docs/estabilizacion-gembridge-diseno-honesto.md`.
 - Fortalecimiento GemBridge: `docs/fortalecimiento-gembridge.md` (cola primero, memoria liviana, calidad companions, aviso único).
 - Arranque liviano: índice completo bajo demanda, puntero compacto, total 38026 bytes ≤40000; detalle `docs/arranque-indice-bajo-demanda.md`.
+
+## Continuidad y arranque en cuenta nueva (2026-12-12)
+- Mapa único del ecosistema y protocolo de arranque: `docs/mapa-ecosistema-continuidad.md`. Leerlo tras OBEDECE-PRIMERO; verificar GitHub y cola.json reales antes de actuar; arranque ≤40000 bytes, detalle bajo demanda; exclusiones vigentes sin sobrescribir.
