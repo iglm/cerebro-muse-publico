@@ -187,3 +187,16 @@ Web: https://lucasmateo.cloud · GitHub: https://github.com/iglm
 ## Licencia
 
 MIT. Úsalo, adáptalo y cita la fuente. El método se comparte; los datos privados no.
+
+
+## Estado, uso y privacidad (revisión 2026-12-13)
+
+**Qué hace:** Cerebro público alterno de Lucas Mateo Tabares Franco: método de delegación de agentes, errores, éxitos, soluciones, productos y PR verificables. Sin datos privados.
+
+**Estado:** activo y en mantenimiento por la casa; revisión de documentación del 2026-12-13.
+
+**Uso:** empezar por `OBEDECE-PRIMERO.md` y seguir solo los enlaces que la misión necesite; es la versión pública sanitizada del método.
+
+**Privacidad:** sin claves, tokens, credenciales ni datos personales u operativos privados en este README; los secretos viven fuera del repositorio, en el almacén seguro.
+
+**Autor:** Lucas Mateo Tabares Franco.
