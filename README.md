@@ -9,11 +9,11 @@
 **Lucas Mateo Tabares Franco** · Ingeniero Agrónomo · Autor · Constructor de agentes verificables
 
 [![Licencia MIT](https://img.shields.io/badge/licencia-MIT-2ea44f?style=for-the-badge)](LICENSE)
-[![Estado](https://img.shields.io/badge/estado-útil_en_observación-f59e0b?style=for-the-badge)](#veredicto)
+[![Estado](https://img.shields.io/badge/estado-útil_en_observación-f59e0b?style=for-the-badge)](#veredicto-revisión-2026-12-13)
 [![Método](https://img.shields.io/badge/método-productor_≠_verificador-2563eb?style=for-the-badge)](#las-10-reglas)
 [![Web](https://img.shields.io/badge/web-lucasmateo.cloud-111827?style=for-the-badge)](https://lucasmateo.cloud)
 
-[Obedece primero](OBEDECE-PRIMERO.md) · [Veredicto](#veredicto) · [Cómo funciona](#cómo-funciona) · [Errores y soluciones](docs/errores-exitos-soluciones.md) · [Productos y PR](docs/productos-y-pr.md) · [Sincronización](SINCRONIZACION.md)
+[Obedece primero](OBEDECE-PRIMERO.md) · [Veredicto](#veredicto-revisión-2026-12-13) · [Cómo funciona](#cómo-funciona) · [Errores y soluciones](docs/errores-exitos-soluciones.md) · [Productos y PR](docs/productos-y-pr.md) · [Sincronización](SINCRONIZACION.md)
 
 </div>
 
@@ -33,11 +33,11 @@ Este es el **cerebro público alterno** de un sistema real de trabajo con agente
 
 > **Puerta canónica:** una IA nueva lee primero [`OBEDECE-PRIMERO.md`](OBEDECE-PRIMERO.md) completo y después solo la regla temática que su misión necesite; no lee todos los repos. Si otro documento de este repo contradice la puerta, manda la puerta y la orden más reciente del autor.
 
-## Veredicto
+## Veredicto (revisión 2026-12-13)
 
 **El sistema de delegación sirvió; no fue un fracaso. Todavía no es automático completo.**
 
-Estado oficial: **útil en observación**.
+Estado oficial al 2026-12-13: **útil en observación** (métricas y resultados de esta página llevan su fecha; no son promesa vigente sin reverificar).
 
 - ✅ Varios agentes entregaron productos y verificaciones en paralelo.
 - ✅ Un agente mensajero pasó de no reclamar a reclamar solo con prioridad.
@@ -47,20 +47,7 @@ Estado oficial: **útil en observación**.
 
 ## Cómo funciona
 
-```mermaid
-flowchart LR
-    A[Orden humana] --> B[Cola con prioridad]
-    B --> C[Timbre / beacon firmado]
-    C --> D[Agente productor]
-    D --> E[Reporte en servidor]
-    E --> F[Verificador distinto]
-    F -->|Aprueba| G[Servida]
-    F -->|Corrige| D
-    B --> H[Restaurante visual]
-    E --> H
-    F --> H
-    G --> I[GitHub: cerebro y archivo]
-```
+El recorrido completo está en los tres diagramas de [Flujos de trabajo](#-flujos-de-trabajo); aquí va solo la cocina en palabras llanas.
 
 ### La cocina en palabras llanas
 
@@ -85,7 +72,14 @@ flowchart LR
 9. **Acto externo con nombre propio** espera aprobación expresa por pieza.
 10. **Todo aprendizaje se documenta** con error, causa raíz, solución y evidencia.
 
-## Resultados que este método ya produjo
+## Las 4 reglas permanentes (2026-12-13)
+
+1. **Selección abierta del lenguaje más eficiente en Ubuntu.** Antes de programar se elige el lenguaje o herramienta que mejor rinde en esa tarea concreta (Go, Rust, Java, C/C++, Node/TypeScript, Bash/awk/jq, Python u otro), midiendo velocidad, memoria/concurrencia, despliegue y ecosistema del repo. Cero Python por inercia: Go para CLIs, archivos/JSON/CSV grandes, colas y binarios; Rust para rendimiento crítico; Python cuando el proyecto ya vive en su ecosistema o el script corto no tiene cuello de botella. La elección se justifica en 1-2 líneas y se ejecuta en el mismo ciclo. Detalle: [regla de selección de lenguaje](docs/regla-seleccion-lenguaje-ubuntu.md).
+2. **Iniciativa de ideas + ejecución completa.** Al revisar un archivo, respaldo, script o avance se proponen mejoras de oficio y, si el paso es claro y reversible, se ejecuta y se entrega listo en el mismo ciclo, sin devolver la tarea ni frenar por detalles menores (supuesto anotado). Detalle: [proactividad ideas→acción→persistencia](docs/regla-proactividad-ideas-accion.md).
+3. **Estándar permanente de README.** Todo repo creado o modificado lleva README claro y completo por iniciativa propia: qué resuelve en 2-3 líneas, características concretas, estructura/flujo, instalación o uso con ejemplos limpios, estado fechado y privacidad sin claves ni datos privados. Detalle: [estándar README](docs/regla-estandar-readme.md).
+4. **Persistencia continua en el cerebro.** Idea valiosa, decisión técnica o de lenguaje y ejecución terminada se registran en la memoria/cerebro y en la cola, sin datos privados ni credenciales, para conservar continuidad entre sesiones y chequeos.
+
+## Resultados que este método ya produjo (corte 2026-12-11, revisado 2026-12-13)
 
 | Frente | Resultado |
 |---|---|
@@ -99,31 +93,71 @@ flowchart LR
 
 ## Mapa del repositorio
 
+### 1. Arranque y reglas base
+
 | Documento | Contenido |
 |---|---|
 | [Obedece primero](OBEDECE-PRIMERO.md) | Puerta canónica de arranque: manda sobre documentos anteriores |
 | [Reglas de hierro](docs/reglas-hierro-cerebro.md) | Sin prueba no hay completado; sin ejecución no hay éxito; nunca secretos en archivos |
+| [Cero espejo / leer primero](docs/regla-cero-espejo-leer-primero.md) | Leer las fuentes reales antes de opinar; no parafrasear la orden como plan |
 | [Advertir, no bloquear](docs/regla-advertir-no-bloquear-barreras.md) | Barreras grises reversibles: advertir con datos, decidir informado, límites duros |
+| [Dieta de inicio y documentación limpia](docs/regla-dieta-inicio-documentacion-limpia.md) | Arranque liviano y cerebro compacto, detalle bajo demanda |
+| [Filtro de contención de ideas](docs/regla-filtro-contencion-ideas.md) | Idea paralela en 1 línea sin abrir frente hasta priorizarla |
+| [Proactividad ideas→acción→persistencia](docs/regla-proactividad-ideas-accion.md) | Ideas de oficio que se ejecutan en el mismo ciclo y se registran |
+| [Agente principal resuelve solo](docs/regla-agente-principal-resuelve-solo.md) | Trabajo diario sin reparto; reparto solo si largo, paralelizable o segunda revisión |
+| [Ajustes de operación](docs/regla-ajustes-operacion.md) | Cola primero, tono, trabajadores y cierre con evidencia |
+| [Políticas de Google](docs/regla-politicas-google.md) | API oficial, sin rotar cuentas ni evadir filtros |
+| [Espacios vivos](docs/regla-espacios-vivos.md) | Ningún espacio nace muerto: fuente real, fecha visible y confirmación |
+
+### 2. Delegación, colas, verificación y cuotas
+
+| Documento | Contenido |
+|---|---|
+| [Método de delegación](docs/metodo-delegacion.md) | Roles, cola, timbre, latido, sonda limpia y compuertas |
+| [Regla de cola de misiones](docs/regla-cola-misiones.md) | Cola S/M/L, auto-arranque y auto-avance verificados releyendo |
+| [Sistema de grandes trabajadores](docs/sistema-muses-grandes-trabajadores.md) | Tareas grandes, cola continua y nadie ocioso |
+| [Reglas nadie ocioso](docs/reglas-nadie-ocioso.md) | Reasignación inmediata al acabar y aprovechar el día al máximo |
+| [Nadie ocioso: empresa que produce](docs/nadie-ocioso-empresa-que-produce.md) | Desarrollo completo de la regla de producción continua |
+| [Ingeniería de prompts y loops](docs/ingenieria-prompts-y-loops.md) | Loops con parada objetiva y verificador distinto |
+| [Prompts autosuficientes](docs/regla-prompts-autosuficientes.md) | Prompt completo que no depende de preguntas al autor |
+| [Prompts en bloque](docs/regla-prompts-en-bloque.md) | Un bloque copiable por agente, explicación fuera del bloque |
+| [Mapa del ecosistema y continuidad](docs/mapa-ecosistema-continuidad.md) | Piezas del sistema y protocolo de arranque en cuenta/sesión nueva |
+| [GemBridge y restaurante](docs/gembridge-y-restaurante.md) | Aportes upstream y tablero visual |
+| [Estabilización GemBridge: diseño honesto](docs/estabilizacion-gembridge-diseno-honesto.md) | Despertar, verificaciones colgadas, contención, ruido y memoria liviana |
+| [Fortalecimiento GemBridge](docs/fortalecimiento-gembridge.md) | Trazabilidad de cola, calidad de companions y avisos accionables |
+| [GemBridge v0.11.3: integración y redespliegue](docs/gembridge-v0113-integracion-redespliegue.md) | Integración verificada con CI y emparejamientos intactos (2026-12-13) |
+| [Companion Go: paridad completa](docs/gembridge-companion-go-paridad.md) | Paridad del companion Python en Go, 46 herramientas MCP |
+| [Companion Go: mejoras de ecosistema](docs/gembridge-companion-go-ecosistema.md) | Ignición honesta, reasignación, contención, anti-ruido y memoria liviana |
+
+### 3. Lectura, búsqueda, herramientas y PRs
+
+| Documento | Contenido |
+|---|---|
+| [Selección de lenguaje en Ubuntu](docs/regla-seleccion-lenguaje-ubuntu.md) | El lenguaje más eficiente por tarea, sin Python por inercia |
 | [Lectura de X con muse-xkit](docs/regla-lectura-x-muse-xkit.md) | Ruta oficial para leer enlaces de X, fork limpio + companion diario |
+| [Lectura de Facebook con companion](docs/regla-lectura-facebook-companion.md) | Metadatos públicos sin cuenta; muro de login = no leído |
 | [Turbovec: uso](docs/uso-turbovec.md) | Búsqueda local oficial, índices por corpus y privacidad |
 | [Turbovec en todo](docs/turbovec-en-todo.md) | Guardas duras de índices privados y revisión dominical |
 | [Usar, mejorar, PR](docs/sistema-repo-usar-mejorar-pr.md) | Escoger repo usado, fricción real, parche mínimo, PR sin insistir |
 | [Corrección misión 120 PR](docs/correccion-mision-120-pr.md) | Por qué falló la caza por listas y qué método la reemplaza |
-| [Prompts autosuficientes](docs/regla-prompts-autosuficientes.md) | Prompt completo que no depende de preguntas al autor |
-| [Prompts en bloque](docs/regla-prompts-en-bloque.md) | Un bloque copiable por agente, explicación fuera del bloque |
-| [Ingeniería de prompts y loops](docs/ingenieria-prompts-y-loops.md) | Loops con parada objetiva y verificador distinto |
-| [Políticas de Google](docs/regla-politicas-google.md) | API oficial, sin rotar cuentas ni evadir filtros |
-| [README con flujos gráficos](docs/regla-readme-flujos-graficos.md) | Estándar de README con diagramas en cada repo |
-| [Sistema de grandes trabajadores](docs/sistema-muses-grandes-trabajadores.md) | Tareas grandes, cola continua y nadie ocioso |
-| [Método de delegación](docs/metodo-delegacion.md) | Roles, cola, timbre, latido, sonda limpia y compuertas |
+| [Upstream y consolidación](docs/regla-upstream-consolidacion.md) | Fork espejo limpio, companion diario y nada se mezcla sin revisar |
+| [Estándar README](docs/regla-estandar-readme.md) | README completo por iniciativa propia en todo repo de la casa |
+| [README con flujos gráficos](docs/regla-readme-flujos-graficos.md) | Diagramas de arquitectura, uso y verificación en cada repo |
+| [Productos y PR](docs/productos-y-pr.md) | Ranking comercial y contribuciones con el método corregido |
+
+### 4. Seguimiento y continuidad
+
+| Documento | Contenido |
+|---|---|
 | [Errores, éxitos y soluciones](docs/errores-exitos-soluciones.md) | Causa raíz y arreglo de cada falla real |
 | [Aprendizaje](docs/aprendizaje.md) | Lecciones consolidadas y reglas que quedan |
-| [Productos y PR](docs/productos-y-pr.md) | Ranking comercial y contribuciones con el método corregido |
-| [GemBridge y restaurante](docs/gembridge-y-restaurante.md) | Aportes upstream y tablero visual |
 | [Sincronización](SINCRONIZACION.md) | Cómo se mantiene a la par sin filtrar lo privado |
-| [Actualización 2026-12-11](docs/actualizacion-2026-12-11.md) | PR #34, productos, restaurante y vigilantes |
-| [Reglas nadie ocioso](docs/reglas-nadie-ocioso.md) | Nadie ocioso, reasignación inmediata al acabar y aprovechar el día al máximo |
-| [Nadie ocioso: empresa que produce](docs/nadie-ocioso-empresa-que-produce.md) | Desarrollo completo de la regla de producción continua |
+| [Actualización 2026-12-11](docs/actualizacion-2026-12-11.md) | PR, productos, restaurante y vigilantes de esa fecha |
+| [Estado de cola y decisiones 2026-12-12](docs/estado-cola-decisiones-2026-12-12.md) | Foto fechada de cola y decisiones |
+| [Estado e higiene de repos 2026-12-12](docs/estado-higiene-repos-2026-12-12.md) | Foto fechada de higiene de repositorios |
+| [Arranque: índice bajo demanda](docs/arranque-indice-bajo-demanda.md) | Índice fuera del arranque fijo, consulta bajo demanda |
+| [Borrado de 5 forks autorizado 2026-12-12](docs/borrado-5-forks-autorizado-2026-12-12.md) | Excepción puntual con respaldo, no regla general |
+| [Borrado gestion-sica y OpenMAIC 2026-12-13](docs/borrado-gestion-sica-openmaic-2026-12-13.md) | Repo viejo borrado con respaldo y fork actualizado |
 
 ## 🔀 Flujos de trabajo
 
@@ -172,8 +206,9 @@ flowchart TB
 - [agent-ops-verification](https://github.com/iglm/agent-ops-verification) — watchdog, leases y veredictos firmados
 - [cola-restaurante-misiones](https://github.com/iglm/cola-restaurante-misiones) — tablero visual de misiones
 - [gembridge-companion](https://github.com/iglm/gembridge-companion) — cola, prioridad y verificación
+- [gembridge-companion-go](https://github.com/iglm/gembridge-companion-go) — el mismo companion en Go, binario único
 - [GemBridge (fork)](https://github.com/iglm/GemBridge) — gateway MCP
-- [Catálogo de libros](https://github.com/iglm/lucas-mateo-books-catalog) — 115 libros con DOI
+- [Catálogo de libros](https://github.com/iglm/lucas-mateo-books-catalog) — 115 libros con DOI (corte 2026-12-11)
 - [agro-field-tools](https://github.com/iglm/agro-field-tools) — herramientas de campo
 - [finca-bean-ledger](https://github.com/iglm/finca-bean-ledger) — contabilidad de finca cafetera
 
@@ -188,15 +223,6 @@ Web: https://lucasmateo.cloud · GitHub: https://github.com/iglm
 
 MIT. Úsalo, adáptalo y cita la fuente. El método se comparte; los datos privados no.
 
+---
 
-## Estado, uso y privacidad (revisión 2026-12-13)
-
-**Qué hace:** Cerebro público alterno de Lucas Mateo Tabares Franco: método de delegación de agentes, errores, éxitos, soluciones, productos y PR verificables. Sin datos privados.
-
-**Estado:** activo y en mantenimiento por la casa; revisión de documentación del 2026-12-13.
-
-**Uso:** empezar por `OBEDECE-PRIMERO.md` y seguir solo los enlaces que la misión necesite; es la versión pública sanitizada del método.
-
-**Privacidad:** sin claves, tokens, credenciales ni datos personales u operativos privados en este README; los secretos viven fuera del repositorio, en el almacén seguro.
-
-**Autor:** Lucas Mateo Tabares Franco.
+*Cierre (revisión 2026-12-13): activo y en mantenimiento por la casa. Uso: empezar por `OBEDECE-PRIMERO.md` y seguir solo los enlaces que la misión necesite. Sin claves, tokens ni datos privados en este README; los secretos viven fuera del repositorio, en el almacén seguro. Autor: Lucas Mateo Tabares Franco.*
