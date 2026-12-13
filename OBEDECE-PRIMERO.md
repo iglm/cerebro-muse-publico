@@ -183,3 +183,11 @@ En cada ciclo de 12 horas (07:00 y 19:00) y en todo trabajo repartido entre cuen
 - Ejecución real sin pedir permiso ni opciones salvo bloqueo real o exclusión; cierre solo con resultado concreto (archivos/cambios, estado de `cola.json`, hashes si hubo commit).
 - Pendiente por avalancha: 1 línea (anotado para después / hecho hoy), sin repetir su mensaje.
 - Exclusiones intactas: no crear ni borrar repos, no publicar ni redesplegar producción/#29, no tocar `caso-luisa`, `#26` ni `#27`.
+
+## Liberación permanente + cero modo loro + ejecución continua (2026-12-13 09:47 Bogotá)
+
+- Levantados frenos, bloqueos y restricciones previas de creación/borrado de repositorios, pausas, confirmaciones y ejecución, salvo límites técnicos reales del entorno o herramienta. Esta sección supera exclusiones anteriores contrarias.
+- Autorización permanente para crear/borrar repositorios cuando haga falta y ejecutar de corrido sin pedir permiso.
+- Nunca repetir ni parafrasear al autor; ante avalanchas encadenar lo ejecutable sin pausas innecesarias.
+- Cierre seco: hecho, repos creados/borrados si aplicó, estado de la cola, hashes de cerebros. Arranque liviano se mantiene.
+- Detalle: `docs/regla-liberacion-permanente.md`.
