@@ -155,3 +155,12 @@ La cola es para trabajar en orden, no un parqueadero. El agente toma la siguient
 - Idea paralela ajena: filtro de contención sigue mandando, 1 línea sin abrir frente hasta priorizarla.
 - Idea valiosa, decisión o ejecución: registrar en memoria/cerebro y cola, sin datos privados. Frenos por pieza intactos.
 - Detalle: `docs/regla-proactividad-ideas-accion.md`.
+
+
+## Estándar README permanente (2026-12-13)
+
+Todo repo creado o modificado por la casa lleva README completo por iniciativa
+propia: título y resumen en 2-3 líneas, qué hace, estructura o flujo,
+instalación/uso con ejemplos limpios, estado actual y privacidad sin claves
+ni datos privados. Forks espejo intactos; archivado y temas sensibles solo con
+orden expresa por nombre. Detalle: `docs/regla-estandar-readme.md`
