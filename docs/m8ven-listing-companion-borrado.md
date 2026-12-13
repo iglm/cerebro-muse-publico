@@ -49,3 +49,7 @@ explícitos según su comportamiento real (32 de lectura, 5 destructivas,
 solo `workflow_queue_brief` puede salir a red con su sonda opcional de ruta).
 Prueba `TestToolAnnotationsComplete` lo exige en CI. Producción sigue en
 v0.9.0 hasta el próximo redespliegue verificado.
+
+## Actualización M-110 (2026-12-13)
+
+Correo enviado a support@m8ven.ai el 2026-12-13 14:55:49 America/Bogota por orden de Lucas, verificado en Enviados y sin rebote inmediato localizado. Asunto: Please remove/update listing iglm/gembridge-companion — repository deleted, successor is iglm/gembridge-companion-go. Se espera respuesta de M8ven.
