@@ -148,3 +148,10 @@ La cola es para trabajar en orden, no un parqueadero. El agente toma la siguient
 ## Continuidad y arranque en cuenta nueva (2026-12-12)
 - Mapa único del ecosistema y protocolo de arranque: `docs/mapa-ecosistema-continuidad.md`. Leerlo tras OBEDECE-PRIMERO; verificar GitHub y cola.json reales antes de actuar; arranque ≤40000 bytes, detalle bajo demanda; exclusiones vigentes sin sobrescribir.
 - El agente principal resuelve solo por defecto el trabajo diario corto/mediano; reparto solo si largo paralelizable o segunda revisión explícita, con mensajes listos sin hacer elegir: `docs/regla-agente-principal-resuelve-solo.md`.
+
+## Proactividad ideas→acción→persistencia (2026-12-13)
+- Al revisar archivo, respaldo, script, flujo o avance: proponer mejoras de oficio sin esperar pedido.
+- Idea dentro del bloque actual e interna/reversible/verificable: ejecutarla o entregar avance concreto en el mismo ciclo, sin devolver la tarea ni frenar por detalles menores (supuesto anotado).
+- Idea paralela ajena: filtro de contención sigue mandando, 1 línea sin abrir frente hasta priorizarla.
+- Idea valiosa, decisión o ejecución: registrar en memoria/cerebro y cola, sin datos privados. Frenos por pieza intactos.
+- Detalle: `docs/regla-proactividad-ideas-accion.md`.
