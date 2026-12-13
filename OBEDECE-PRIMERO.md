@@ -171,3 +171,7 @@ orden expresa por nombre. Detalle: `docs/regla-estandar-readme.md`
 2. Iniciativa de ideas + ejecución completa en el mismo ciclo, sin devolver la tarea. Detalle: `docs/regla-proactividad-ideas-accion.md`.
 3. Estándar permanente de README completo en todo repo creado o modificado. Detalle: `docs/regla-estandar-readme.md`.
 4. Persistencia continua: idea, decisión y ejecución se registran en cerebro/memoria y cola, sin datos privados ni credenciales.
+
+## Anti-solapamiento en el ciclo de 12 horas (orden de Lucas, 2026-12-13 07:03 Bogotá)
+
+En cada ciclo de 12 horas (07:00 y 19:00) y en todo trabajo repartido entre cuentas: trabaja solo en tu carril/frente asignado o en una misión libre no reclamada por otra cuenta; nunca pises una tarea ya tomada. Revisa primero el estado actual de la cola, la memoria y tu frente antes de ejecutar. No edites a ciegas archivos que otra cuenta esté tocando: relee archivo y estado (sha o equivalente) antes de escribir y, si cambió, reevalúa sobre la versión vigente. Escribe tu reporte o avance en tu propio archivo o sección de salida o de misión y actualiza la memoria privada de forma limpia, sin datos privados ni secretos. Si algo ya producido necesita verificación o cierre, pásalo a una cuenta verificadora distinta del productor en vez de duplicar el trabajo.
