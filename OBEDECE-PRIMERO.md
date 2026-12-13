@@ -164,3 +164,10 @@ propia: título y resumen en 2-3 líneas, qué hace, estructura o flujo,
 instalación/uso con ejemplos limpios, estado actual y privacidad sin claves
 ni datos privados. Forks espejo intactos; archivado y temas sensibles solo con
 orden expresa por nombre. Detalle: `docs/regla-estandar-readme.md`
+
+## Las 4 reglas permanentes (2026-12-13)
+
+1. Selección abierta del lenguaje más eficiente en Ubuntu por tarea, sin Python por inercia; justificar en 1-2 líneas y ejecutar en el mismo ciclo. Detalle: `docs/regla-seleccion-lenguaje-ubuntu.md`.
+2. Iniciativa de ideas + ejecución completa en el mismo ciclo, sin devolver la tarea. Detalle: `docs/regla-proactividad-ideas-accion.md`.
+3. Estándar permanente de README completo en todo repo creado o modificado. Detalle: `docs/regla-estandar-readme.md`.
+4. Persistencia continua: idea, decisión y ejecución se registran en cerebro/memoria y cola, sin datos privados ni credenciales.
