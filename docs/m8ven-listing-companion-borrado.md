@@ -53,3 +53,4 @@ v0.9.0 hasta el próximo redespliegue verificado.
 ## Actualización M-110 (2026-12-13)
 
 Correo enviado a support@m8ven.ai el 2026-12-13 14:55:49 America/Bogota por orden de Lucas, verificado en Enviados y sin rebote inmediato localizado. Asunto: Please remove/update listing iglm/gembridge-companion — repository deleted, successor is iglm/gembridge-companion-go. Se espera respuesta de M8ven.
+Correo complementario M-111 enviado el 2026-12-13 14:56:24 America/Bogota explicando el cambio a Go: binario único sin dependencias, despliegue simple servidor/Windows, concurrencia/rendimiento, tipado/pruebas/CI, persistencia y rotación seguras, paridad funcional y v0.9.1 con anotaciones MCP.
