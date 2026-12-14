@@ -19,6 +19,18 @@
 
 ---
 
+## Recupera tu Muse con tus propias memorias
+
+Este repositorio es el **companion de ideas** del fork de observación
+[iglm/MEIS](https://github.com/iglm/MEIS): el fork se deja limpio y se
+vigila; aquí vive el método propio para que cada persona recupere su Muse
+con sus propias memorias al cambiar de cuenta, máquina o agente. Método en
+[recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md),
+análisis en [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md)
+y herramienta propia en `recuperacion/recuperar_muse.py` (manifiesto con
+hashes, escaneo de secretos y plan de restauración en seco).
+
+---
 ## Qué es esto
 
 Este es el **cerebro público alterno** de un sistema real de trabajo con agentes de IA. Se actualiza a la par del cerebro privado, pero solo publica el método, la evidencia y las lecciones que pueden compartirse.
