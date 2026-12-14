@@ -38,3 +38,7 @@ método para que cada persona recupere su Muse con sus propias memorias.
 No se adopta MEIS entero ni se instala: se cosechan ideas, se implementan
 con código propio y el fork queda en observación para aprender de sus
 actualizaciones y, si aparece fricción real, aportar un PR con método casa.
+
+## Crédito y licencia de origen
+
+Gracias a **Armorys** y a los contribuidores de [MEIS](https://github.com/Armorys/MEIS), proyecto bajo licencia MIT, del que se cosecharon ideas para este companion. No se copió ni se ejecutó código de MEIS; la implementación aquí es propia. Aviso de origen: `Copyright (c) 2026 MEIS contributors`, licencia MIT.

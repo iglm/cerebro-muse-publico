@@ -238,3 +238,7 @@ MIT. Úsalo, adáptalo y cita la fuente. El método se comparte; los datos priva
 ---
 
 *Cierre (revisión 2026-12-13): activo y en mantenimiento por la casa. Uso: empezar por `OBEDECE-PRIMERO.md` y seguir solo los enlaces que la misión necesite. Sin claves, tokens ni datos privados en este README; los secretos viven fuera del repositorio, en el almacén seguro. Autor: Lucas Mateo Tabares Franco.*
+
+## Crédito y licencia de origen
+
+Gracias a **Armorys** y a los contribuidores de [MEIS](https://github.com/Armorys/MEIS), proyecto bajo licencia MIT, del que se cosecharon ideas para este companion. No se copió ni se ejecutó código de MEIS; la implementación aquí es propia. Aviso de origen: `Copyright (c) 2026 MEIS contributors`, licencia MIT.
