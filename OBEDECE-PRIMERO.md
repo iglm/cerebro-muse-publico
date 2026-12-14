@@ -191,3 +191,7 @@ En cada ciclo de 12 horas (07:00 y 19:00) y en todo trabajo repartido entre cuen
 - Nunca repetir ni parafrasear al autor; ante avalanchas encadenar lo ejecutable sin pausas innecesarias.
 - Cierre seco: hecho, repos creados/borrados si aplicó, estado de la cola, hashes de cerebros. Arranque liviano se mantiene.
 - Detalle: `docs/regla-liberacion-permanente.md`.
+
+## Texto público hacia repos ajenos, siempre humanizado (orden de Lucas, 2026-12-14)
+
+- Todo texto público hacia cualquier repo ajeno (PR, issues, comentarios, docs, whats-new) pasa por `humanizador-editorial-casa` antes de enviarse, en general para todos. Tono humano y directo, sin sonar a modelo; la divulgación de IA que pida cada proyecto se cumple igual. Detalle: `docs/regla-texto-publico-humanizado.md`.
