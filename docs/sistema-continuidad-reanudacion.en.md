@@ -14,3 +14,9 @@ A generic method to avoid losing context, agreements or tone after history compa
 - Separate generic public documentation from private operational state; never credentials or third-party data in public repos.
 - Verify by reading the real files from disk in the required order, simulating activation, and measure sizes with system tools.
 - Choose the most efficient language for each sub-task instead of a default one.
+
+## Multi-instance (up to 5 accounts or workers)
+- Each instance is identified by `MUSE_INSTANCE`; its isolated handoff lives in `memory/instances/<instance>/handoff_latest.md`.
+- Unique backups `memory/backup/YYYY-MM-DD-multi-instancia-<instance>-<pid>/`, never overwritten.
+- The shared letter is not rewritten when its hash has not changed.
+- Collision-free sync: a single `flock` lock with timeout; cron yields quickly without writing and never prompts, interactive sessions wait longer. Local clones use `git pull --rebase --autostash` with exponential backoff and a retry cap.
