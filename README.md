@@ -13,6 +13,8 @@
 [![Método](https://img.shields.io/badge/método-productor_≠_verificador-2563eb?style=for-the-badge)](#las-10-reglas)
 [![Web](https://img.shields.io/badge/web-lucasmateo.cloud-111827?style=for-the-badge)](https://lucasmateo.cloud)
 
+**Español · [English](README.en.md)**
+
 [Obedece primero](OBEDECE-PRIMERO.md) · [Veredicto](#veredicto-revisión-2026-12-13) · [Cómo funciona](#cómo-funciona) · [Errores y soluciones](docs/errores-exitos-soluciones.md) · [Productos y PR](docs/productos-y-pr.md) · [Sincronización](SINCRONIZACION.md)
 
 </div>
