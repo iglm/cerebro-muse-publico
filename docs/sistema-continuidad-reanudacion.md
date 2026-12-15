@@ -14,3 +14,9 @@ Método genérico para no perder contexto, acuerdos ni tono tras una compresión
 - Separar documentación pública genérica de estado privado operativo; jamás credenciales ni datos de terceros en repos públicos.
 - Verificar leyendo los archivos reales desde disco en el orden exigido, simulando la activación, y medir tamaños con herramientas del sistema.
 - Elegir el lenguaje más eficiente para cada sub-tarea en lugar de uno por defecto.
+
+## Multi-instancia (hasta 5 cuentas o workers)
+- Cada instancia se identifica con `MUSE_INSTANCE`; su relevo aislado vive en `memory/instances/<instancia>/handoff_latest.md`.
+- Respaldos únicos `memory/backup/AAAA-MM-DD-multi-instancia-<instancia>-<pid>/`, nunca sobrescritos.
+- La carta común no se reescribe si su hash no cambió.
+- Sincronización sin colisiones: un solo lock con `flock` y timeout; cron cede rápido sin escribir y nunca pide entrada, la sesión interactiva espera más. Clones locales con `git pull --rebase --autostash` y backoff exponencial con máximo de intentos.
