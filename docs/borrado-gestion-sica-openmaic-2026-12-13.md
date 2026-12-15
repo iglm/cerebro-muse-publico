@@ -1,5 +1,7 @@
 # Borrado gestion-sica y actualización fork OpenMAIC — 2026-12-13
 
+**Español · [English](borrado-gestion-sica-openmaic-2026-12-13.en.md)**
+
 Autor: Lucas Mateo Tabares Franco. Orden expresa de Lucas 2026-12-13 06:16 America/Bogota. Misión M-48.
 
 ## gestion-sica

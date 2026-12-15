@@ -1,5 +1,7 @@
 # Productos y campaña PR
 
+**Español · [English](productos-y-pr.en.md)**
+
 ## Ranking de lanzamiento
 
 | # | Producto | Precio | Neto 70 % | Estado |

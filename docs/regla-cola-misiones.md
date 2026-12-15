@@ -1,5 +1,7 @@
 # Sistema obligatorio de gestión de misiones en cola S/M/L
 
+**Español · [English](regla-cola-misiones.en.md)**
+
 Autor: Lucas Mateo Tabares Franco.
 
 Cuando llegan muchas misiones en avalancha, unas se completan y otras se

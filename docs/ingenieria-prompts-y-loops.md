@@ -1,5 +1,7 @@
 # Ingeniería de prompts y de loops
 
+**Español · [English](ingenieria-prompts-y-loops.en.md)**
+
 Autor: Lucas Mateo Tabares Franco.
 
 ## La idea en una frase

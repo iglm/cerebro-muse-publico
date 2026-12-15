@@ -1,5 +1,7 @@
 # Contrato de evidencia v0.9.0 en producción — aviso a Gemini y trabajadores
 
+**Español · [English](contrato-evidencia-v090-redespliegue.en.md)**
+
 Desde el redespliegue del 2026-12-13, el companion que sirve producción
 es `gembridge-companion-go` v0.9.0 (48 herramientas `workflow_*`,
 incluida `workflow_package_preflight`). GemBridge principal sigue

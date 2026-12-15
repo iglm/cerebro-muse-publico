@@ -1,5 +1,7 @@
 # Escoger un repo, usarlo, mejorarlo y mandar el pull request
 
+**Español · [English](sistema-repo-usar-mejorar-pr.en.md)**
+
 Método de Lucas Mateo Tabares Franco para contribuir a código abierto con
 aporte real. La idea en una frase: no se manda PR a un repo que no hemos
 usado.

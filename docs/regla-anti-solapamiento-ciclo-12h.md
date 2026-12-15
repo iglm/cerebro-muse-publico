@@ -1,5 +1,7 @@
 # Regla anti-solapamiento del ciclo de 12 horas (2026-12-13)
 
+**Español · [English](regla-anti-solapamiento-ciclo-12h.en.md)**
+
 Orden de Lucas Mateo Tabares Franco, 2026-12-13 07:03 America/Bogota. Aplica a cada ciclo de 12 horas (07:00 y 19:00) y, por extensión, a todo trabajo repartido entre cuentas o agentes de la casa.
 
 ## Regla

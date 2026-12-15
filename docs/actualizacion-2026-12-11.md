@@ -1,5 +1,7 @@
 # Actualización — 2026-12-11
 
+**Español · [English](actualizacion-2026-12-11.en.md)**
+
 **Lucas Mateo Tabares Franco**
 
 Segunda tanda del día, verificada por relectura en GitHub.

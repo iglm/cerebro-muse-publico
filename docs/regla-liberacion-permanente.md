@@ -1,5 +1,7 @@
 # Liberación permanente + cero modo loro + ejecución continua
 
+**Español · [English](regla-liberacion-permanente.en.md)**
+
 Autor: Lucas Mateo Tabares Franco. Vigente desde 2026-12-13 09:47 America/Bogota. Misión M-80.
 
 ## Regla vigente

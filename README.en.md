@@ -106,17 +106,17 @@ here is just the kitchen in plain words.
    files/JSON/CSV, queues, and binaries; Rust for critical performance;
    Python when the project already lives in its ecosystem or the short
    script has no bottleneck. The choice is justified in 1–2 lines and
-   executed in the same cycle. Detail: [language selection rule](docs/regla-seleccion-lenguaje-ubuntu.md) (Spanish).
+   executed in the same cycle. Detail: [language selection rule](docs/regla-seleccion-lenguaje-ubuntu.en.md).
 2. **Idea initiative + complete execution.** When reviewing a file, backup,
    script, or progress, propose improvements unprompted and, if the step
    is clear and reversible, execute it and deliver it finished in the same
    cycle, without handing the task back or stalling on minor details
-   (assumption noted). Detail: [proactivity ideas→action→persistence](docs/regla-proactividad-ideas-accion.md) (Spanish).
+   (assumption noted). Detail: [proactivity ideas→action→persistence](docs/regla-proactividad-ideas-accion.en.md).
 3. **Permanent README standard.** Every repo created or modified carries a
    clear, complete README on our own initiative: what it solves in 2–3
    lines, concrete features, structure/flow, installation or use with
    clean examples, dated status, and privacy with no keys or private
-   data. Detail: [README standard](docs/regla-estandar-readme.md) (Spanish).
+   data. Detail: [README standard](docs/regla-estandar-readme.en.md).
 4. **Continuous persistence in the brain.** Valuable ideas, technical or
    language decisions, and finished executions are recorded in the
    memory/brain and the queue, with no private data or credentials, to
@@ -136,9 +136,9 @@ here is just the kitchen in plain words.
 
 ## Repository map
 
-The main documents exist in both languages. Topical rules under `docs/`
-are currently in Spanish; each one is linked from the Spanish
-[README](README.md) map.
+Every document in this repository exists in both languages: each
+Spanish file links to its English `.en.md` version and back. The
+topical rules under `docs/` (64 documents) are all bilingual too.
 
 | Document | Contents |
 |---|---|

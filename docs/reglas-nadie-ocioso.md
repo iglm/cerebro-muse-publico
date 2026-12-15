@@ -1,5 +1,7 @@
 # Reglas de producción — nadie ocioso y aprovechar el día al máximo
 
+**Español · [English](reglas-nadie-ocioso.en.md)**
+
 **Autor:** Lucas Mateo Tabares Franco
 **Fecha:** 2026-12-11 (America/Bogota)
 **Origen:** órdenes de Lucas en chat, 2026-12-11 07:12–07:25 Bogotá: «YO NO SE NADA HAZ TOODO TU AUTOMATICAMETE», «ACEPTO TU RECOMENDACION, Y EJECUTALA, QUE NADIE SE QUEDE OSCIOSO ESTA EMPRESA ES PARA PRODUCIR, Y CUANDO ALGUNO ACABE ASIGNALE MAS TRABAJO», «EL OBJETIVO ES UNO Y ES APROVECHSA AL AMXIMO ESTE DIA», «Y GUARDA ESAS COSAS Y REGLAS EN EL GITHUB».

@@ -1,5 +1,7 @@
 # Regla: estándar README permanente (2026-12-13)
 
+**Español · [English](regla-estandar-readme.en.md)**
+
 Autor: Lucas Mateo Tabares Franco. Orden de Lucas del 2026-12-13 06:39 Bogotá.
 
 ## Qué hace esta regla

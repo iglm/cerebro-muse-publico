@@ -1,5 +1,7 @@
 # Mapa del ecosistema y protocolo de continuidad — 2026-12-12
 
+**Español · [English](mapa-ecosistema-continuidad.en.md)**
+
 Ecosistema de Lucas Mateo Tabares Franco, verificado por API GitHub 2026-12-12: 36 repositorios (27 públicos, 9 privados; 11 forks; 2 archivados). Versión sanitizada: sin datos privados, personales ni secretos.
 
 ## Núcleo y cerebros

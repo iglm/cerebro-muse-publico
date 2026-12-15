@@ -1,5 +1,7 @@
 # GemBridge companion Go: paridad completa (M-42, 2026-12-13)
 
+**Español · [English](gembridge-companion-go-paridad.en.md)**
+
 - Orden de Lucas (2026-12-13 05:39 America/Bogota): importar todo el companion Python a `gembridge-companion-go`, ya.
 - Repo publico independiente: https://github.com/iglm/gembridge-companion-go
 - Commit v0.2.0: `5617ca8cb4df45a210f30a48234a6f6450841580` (padre `905f7c01f76f3bd3b13b756bf7b63a8f5e5eafea`); 68/68 archivos byte-identicos local/remoto por hash de blob.

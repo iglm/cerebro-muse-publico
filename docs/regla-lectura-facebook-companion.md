@@ -1,5 +1,7 @@
 # Lectura de Facebook con companion propio
 
+**Español · [English](regla-lectura-facebook-companion.en.md)**
+
 Así como muse-xkit lee enlaces de X, `facebook-companion` lee los
 enlaces públicos de Facebook que comparte Lucas Mateo Tabares Franco:
 tú copias el enlace, el agente lo lee y trae el veredicto.

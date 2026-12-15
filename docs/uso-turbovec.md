@@ -1,5 +1,7 @@
 # Uso de turbovec: búsqueda semántica local con fork + companion
 
+**Español · [English](uso-turbovec.en.md)**
+
 turbovec es un índice vectorial local (Rust, bindings Python, MIT)
 para buscar embeddings comprimidos a 2 o 4 bits por dimensión sin
 mandar los datos a un servicio externo. Con ejemplo de finca: si

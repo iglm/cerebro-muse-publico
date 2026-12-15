@@ -1,5 +1,7 @@
 # gembridge-companion-go v0.3.1 — análisis profundo y resiliencia (2026-12-13)
 
+**Español · [English](gembridge-companion-go-v031.en.md)**
+
 Autor: Lucas Mateo Tabares Franco. GemBridge de mingzi206-gh (MIT), crédito siempre.
 Misión M-62. Análisis completo en el repo iglm/gembridge-companion-go,
 docs/analisis-mejoras-2026-12-13.md, HEAD 6b12509b79b33b68c95f070beeaee0a01640ebd3,

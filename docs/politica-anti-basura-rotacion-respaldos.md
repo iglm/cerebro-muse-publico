@@ -1,5 +1,7 @@
 # Política anti-basura: rotación de respaldos y presupuesto
 
+**Español · [English](politica-anti-basura-rotacion-respaldos.en.md)**
+
 Los respaldos con marca de tiempo sin poda crecen infinito: en un
 caso real llegaron a 428 archivos y ~347 MB frente a una cola viva
 de ~1,2 MB. Regla: conservar 20 recientes + 1 diario por 14 días +

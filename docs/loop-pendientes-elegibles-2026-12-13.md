@@ -1,5 +1,7 @@
 # Loop de pendientes elegibles — 2026-12-13
 
+**Español · [English](loop-pendientes-elegibles-2026-12-13.en.md)**
+
 Patrón sanitizado, sin datos privados ni internos.
 
 ## Qué se cerró

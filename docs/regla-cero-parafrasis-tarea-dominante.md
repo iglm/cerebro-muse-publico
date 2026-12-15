@@ -1,5 +1,7 @@
 # Regla cero paráfrasis + una tarea dominante por turno (2026-12-13)
 
+**Español · [English](regla-cero-parafrasis-tarea-dominante.en.md)**
+
 Orden de Lucas, 2026-12-13 09:09 America/Bogota. Aplica desde ese turno, sin excepciones dentro de las exclusiones vigentes.
 
 1. **Cero paráfrasis:** no repetir, resumir ni parafrasear lo que Lucas acaba de decir. Ir directo al grano o a la ejecución.

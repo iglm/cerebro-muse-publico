@@ -1,5 +1,7 @@
 # Errores, éxitos y soluciones
 
+**Español · [English](errores-exitos-soluciones.en.md)**
+
 ## Éxitos con evidencia
 
 - **Productos 5/5 a verificación** antes de la meta, con ranking, precios y pruebas.

@@ -1,5 +1,7 @@
 # Dieta de inicio y documentación limpia
 
+**Español · [English](regla-dieta-inicio-documentacion-limpia.en.md)**
+
 ## Dieta de inicio
 - Archivos fijos de inicio: máximo 40000 bytes en total y 0 truncamientos al inyectar.
 - Deben entrar completas siempre: cola S/M/L, auto-arranque/auto-avance, cero espejo/leer primero y anti-falso-registro.

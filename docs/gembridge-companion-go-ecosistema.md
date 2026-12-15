@@ -1,5 +1,7 @@
 # GemBridge companion Go v0.3.0 — mejoras de ecosistema (2026-12-13)
 
+**Español · [English](gembridge-companion-go-ecosistema.en.md)**
+
 Orden de Lucas 2026-12-13 06:04 Bogotá: implementar en el companion de Go las 5 mejoras del ecosistema.
 
 - Repo: https://github.com/iglm/gembridge-companion-go (público, MIT, autor Lucas Mateo Tabares Franco; crédito a mingzi206-gh por GemBridge).

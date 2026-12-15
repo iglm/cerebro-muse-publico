@@ -1,5 +1,7 @@
 # Corrección misión 120 PR — usar, mejorar, ahí sí PR
 
+**Español · [English](correccion-mision-120-pr.en.md)**
+
 Orden de Lucas Mateo Tabares Franco, 2026-12-11 12:36 Bogotá:
 «POR ESO LA MISION DE LOS 120 PULL REQUEST ESTA FALLANDO», tras definir
 el sistema bueno: escoger un repo interesante, usarlo, mejorarlo y ahí

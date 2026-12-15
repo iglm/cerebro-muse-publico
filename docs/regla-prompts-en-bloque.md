@@ -1,5 +1,7 @@
 # Regla: prompts en bloque de mensaje, no en documento
 
+**Español · [English](regla-prompts-en-bloque.en.md)**
+
 **Autor:** Lucas Mateo Tabares Franco
 **Fecha:** 2026-12-11
 

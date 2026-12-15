@@ -1,5 +1,7 @@
 # Vereda Viva — juego Xbox de agronomía (2026-12-13)
 
+**Español · [English](vereda-viva-juego-xbox-agronomia.en.md)**
+
 Corrección de Lucas Mateo Tabares Franco: nunca pidió Cereza Roja jugable ni
 terminar Biblioteca TV. Ambas ideas quedan borradas de pendientes y no se
 vuelven a proponer.

@@ -1,5 +1,7 @@
 # Estabilización GemBridge — diseño honesto (2026-12-12)
 
+**Español · [English](estabilizacion-gembridge-diseno-honesto.en.md)**
+
 Orden de Lucas 2026-12-12 15:50 Bogotá. Diagnóstico base: GemBridge es éxito como libro, cola, verificación y rama `casa` en v0.11.2; falla en despertar autónomo de Muse 6-10, verificaciones colgadas, avalancha de frentes, ruido de alertas y costo de verificar. Exclusiones vigentes: no borrar repos, no publicar, no redesplegar producción/#29, no crear repos nuevos, no tocar temas legales/personales reservados. Cola primero: misión registrada con ID en `cola.json` y verificada releyendo antes de ejecutar (esta: M-30; misión bloqueada previa se respeta).
 
 ## 1. Despertar: diseño honesto

@@ -1,5 +1,7 @@
 # Auditoría pydata — 29 repos — 2026-12-14
 
+**Español · [English](auditoria-pydata-29-repos.en.md)**
+
 Autor del método: Lucas Mateo Tabares Franco. Solo lectura hacia pydata: sin PR ni clones sin su palabra. Cero datos privados.
 
 ## Conteo verificado

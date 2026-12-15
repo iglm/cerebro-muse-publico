@@ -1,5 +1,7 @@
 # Regla de proactividad: ideas → acción → persistencia (2026-12-13)
 
+**Español · [English](regla-proactividad-ideas-accion.en.md)**
+
 Autor: Lucas Mateo Tabares Franco. Orden de Lucas del 2026-12-13 06:33
 America/Bogota. Vigente desde esa fecha; precisa el filtro de contención
 del 2026-12-12 sin derogarlo.

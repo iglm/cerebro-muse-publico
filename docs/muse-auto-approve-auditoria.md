@@ -1,5 +1,7 @@
 # muse-auto-approve — auditoría, veredicto y alternativa segura (2026-12-14)
 
+**Español · [English](muse-auto-approve-auditoria.en.md)**
+
 > Documento de criterio. No se instaló ni se ejecutó la extensión para esta actualización, y nada de lo aquí escrito autoriza automatizar ni mejorar el clic de aprobación. Las ideas cosechadas se acreditan a su proyecto de origen bajo licencia MIT; no se copia código en este documento.
 
 ## Qué es y qué se verificó

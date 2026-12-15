@@ -1,5 +1,7 @@
 # Regla de prompts autosuficientes
 
+**Español · [English](regla-prompts-autosuficientes.en.md)**
+
 Autor: Lucas Mateo Tabares Franco — 2026-12-11.
 
 Parte del fracaso de un sistema de agentes es que los prompts obliguen a preguntar cosas a quien encendió el trabajo, y el trabajo quede bloqueado esperando una respuesta que no llega a ese chat. Cada prompt debe hacerse con total claridad y suficiencia para que ningún agente tenga que preguntar nada a la persona que lo pegó. Si aparecen preguntas, van a un punto visible donde otro agente las pueda ver y responder.

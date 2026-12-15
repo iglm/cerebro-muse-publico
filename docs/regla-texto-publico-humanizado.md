@@ -1,5 +1,7 @@
 # Regla: texto público hacia repos ajenos, siempre humanizado (2026-12-14)
 
+**Español · [English](regla-texto-publico-humanizado.en.md)**
+
 Orden de Lucas Mateo Tabares Franco, 2026-12-14. Aplica en general a todos los repos ajenos, no solo a uno.
 
 ## Regla

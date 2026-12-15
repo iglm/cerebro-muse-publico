@@ -1,5 +1,7 @@
 # Regla: advertir, no bloquear de entrada
 
+**Español · [English](regla-advertir-no-bloquear-barreras.en.md)**
+
 Autor: Lucas Mateo Tabares Franco. Vigente: 2026-12-12.
 
 Cuando un trabajo legítimo choca con una barrera técnica —una

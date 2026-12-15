@@ -1,5 +1,7 @@
 # Regla: espacios vivos con actualización programada
 
+**Español · [English](regla-espacios-vivos.en.md)**
+
 Autor: Lucas Mateo Tabares Franco.
 
 Un espacio no se entrega como foto bonita. Todo espacio nace vivo, con cinco condiciones verificables:

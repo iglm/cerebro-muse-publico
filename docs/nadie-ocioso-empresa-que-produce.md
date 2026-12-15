@@ -1,5 +1,7 @@
 # Nadie ocioso: una empresa de agentes que produce
 
+**Español · [English](nadie-ocioso-empresa-que-produce.en.md)**
+
 **Fecha:** 2026-12-11
 **Autor:** Lucas Mateo Tabares Franco
 **Versión:** pública y saneada. Describe el método general; no contiene datos privados, credenciales, datos de terceros ni casos reservados.

@@ -1,5 +1,7 @@
 # Apps Windows y Android en Go + posibilidades GemBridge
 
+**Español · [English](apps-windows-android-go-gembridge.en.md)**
+
 **Autor:** Lucas Mateo Tabares Franco · **Fecha:** 2026-12-13 · **Estado:** capacidad probada en Windows y Android (APK firmado M-84)
 
 ## Qué quedó probado

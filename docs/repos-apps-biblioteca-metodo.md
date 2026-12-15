@@ -1,5 +1,7 @@
 # Repos de apps - Biblioteca Lucas y metodo de creacion (2026-12-13)
 
+**Español · [English](repos-apps-biblioteca-metodo.en.md)**
+
 Lucas confirmo que Biblioteca Lucas v2.3 sirvio en su celular y ordeno crear dos repos:
 
 - App: https://github.com/iglm/biblioteca-lucas-mateo (publico, MIT, main 58bfbbe2ac54ddce749e67f6575772d550408504, 14 archivos verificados byte-identicos por blob sha). Codigo Java puro, catalogo publico, build.sh con clave por entorno, assets/cola.json de ejemplo sanitizado (la foto real no se versiona).

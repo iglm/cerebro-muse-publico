@@ -1,5 +1,7 @@
 # Regla: respetar las políticas de Google en todo trabajo
 
+**Español · [English](regla-politicas-google.en.md)**
+
 Fecha: 2026-12-11. Autor: Lucas Mateo Tabares Franco.
 
 De ahora en adelante, todo trabajo de esta casa que tenga que ver con Google respeta todas sus políticas. Las misiones siguen produciendo; esta regla cambia el cómo, no detiene el trabajo.

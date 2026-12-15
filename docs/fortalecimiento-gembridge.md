@@ -1,5 +1,7 @@
 # Fortalecimiento GemBridge — 2026-12-12
 
+**Español · [English](fortalecimiento-gembridge.en.md)**
+
 Base: GemBridge `casa` v0.11.2, companion/adapters, cola local y ambos cerebros. Exclusiones: no crear/borrar repos, no publicar, no redesplegar producción/#29, no tocar temas reservados.
 
 1. **Trazabilidad cola:** registro previo en `cola.json` con ID, tamaño, motivo y criterio de cierre antes de ejecutar; prohibidos cierres retroactivos evitables y asumir registro sin releer. Estados separados: completadas, en progreso, pausadas, bloqueadas (la misión bloqueada) y verificaciones pendientes/reasignadas marcadas explícitamente sin cerrar ciclo incompleto. Reporte solo tras relectura.

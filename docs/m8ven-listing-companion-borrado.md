@@ -1,5 +1,7 @@
 # M8ven indexó el companion Python ya borrado (2026-12-13)
 
+**Español · [English](m8ven-listing-companion-borrado.en.md)**
+
 ## Hecho verificado
 
 - M8ven Trust Index publicó el listing `iglm/gembridge-companion` (grado C,

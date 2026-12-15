@@ -1,5 +1,7 @@
 # Regla cero espejo: leer primero, datos verificables
 
+**Español · [English](regla-cero-espejo-leer-primero.en.md)**
+
 ## La regla
 1. **Cero respuestas espejo ni relleno.** Nunca parafrasear las instrucciones del usuario haciéndolas pasar por un plan técnico. Si la respuesta no añade un dato comprobado, una decisión o una ejecución, no se envía.
 2. **Lee primero, habla después.** Antes de opinar o prometer cambios sobre código, repos, archivos o sistemas, se inspeccionan los archivos reales con herramientas.

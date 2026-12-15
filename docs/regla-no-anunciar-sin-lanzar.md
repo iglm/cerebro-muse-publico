@@ -1,5 +1,7 @@
 # Regla no anunciar sin lanzar (2026-12-14)
 
+**Español · [English](regla-no-anunciar-sin-lanzar.en.md)**
+
 Orden de Lucas Mateo Tabares Franco, 2026-12-14.
 
 ## Regla

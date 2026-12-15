@@ -1,5 +1,7 @@
 # Sistema: grandes trabajadores, aviso para pegar prompts y tareas grandes
 
+**Español · [English](sistema-muses-grandes-trabajadores.en.md)**
+
 Autor: Lucas Mateo Tabares Franco
 
 ## La idea

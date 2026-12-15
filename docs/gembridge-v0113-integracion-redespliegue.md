@@ -1,5 +1,7 @@
 # GemBridge v0.11.3 integrado y redesplegado — 2026-12-13
 
+**Español · [English](gembridge-v0113-integracion-redespliegue.en.md)**
+
 Lucas ordenó el 2026-12-13 05:23 Bogotá: «integra y redespliega». Misión M-40 registrada antes de ejecutar en `~/workspace/cola-misiones-viva-2026-12-12/cola.json`.
 
 ## Integración

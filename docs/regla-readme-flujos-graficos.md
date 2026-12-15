@@ -1,5 +1,7 @@
 # Regla de calidad — README con flujos de trabajo en gráfico
 
+**Español · [English](regla-readme-flujos-graficos.en.md)**
+
 **Orden de Lucas Mateo Tabares Franco, 2026-12-11:** todo repositorio suyo, ya hecho o por hacer, lleva README gráfico y profesional con flujos de trabajo en diagrama, al nivel visual de los README de referencia del ecosistema MCP (sin copiar texto ni código ajeno).
 
 ## Estándar mínimo por repo

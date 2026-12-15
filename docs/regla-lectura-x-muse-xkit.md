@@ -1,5 +1,7 @@
 # Lectura oficial de enlaces de X con muse-xkit — 2026-12-12
 
+**Español · [English](regla-lectura-x-muse-xkit.en.md)**
+
 Por decisión de Lucas Mateo Tabares Franco, muse-xkit es la ruta oficial
 de la casa para leer los enlaces de X que él comparte, con fork
 (https://github.com/iglm/muse-xkit) y companion propio

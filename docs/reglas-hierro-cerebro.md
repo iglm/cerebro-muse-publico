@@ -1,4 +1,7 @@
 # Reglas de hierro del cerebro
+
+**Español · [English](reglas-hierro-cerebro.en.md)**
+
 Autor: Lucas Mateo Tabares Franco. Vigente 2026-12-12. Detalle temático de la puerta [`OBEDECE-PRIMERO.md`](../OBEDECE-PRIMERO.md); si otro documento contradice la puerta, manda la puerta y la orden más reciente del autor.
 
 ## Arranque obligatorio

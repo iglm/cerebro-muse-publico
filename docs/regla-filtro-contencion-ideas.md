@@ -1,5 +1,7 @@
 # Regla filtro de contención de ideas — 2026-12-12
 
+**Español · [English](regla-filtro-contencion-ideas.en.md)**
+
 Autor: Lucas Mateo Tabares Franco.
 
 1. Idea nueva = captura sin ejecución: se anota en 1 línea, sin abrir frentes, ramas ni tocar repos hasta priorizarla.

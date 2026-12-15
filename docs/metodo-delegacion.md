@@ -1,5 +1,7 @@
 # Método de delegación verificable
 
+**Español · [English](metodo-delegacion.en.md)**
+
 ## Roles
 
 | Rol | Responsabilidad | No hace |

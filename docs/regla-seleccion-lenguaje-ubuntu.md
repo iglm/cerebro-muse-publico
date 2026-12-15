@@ -1,5 +1,7 @@
 # Regla permanente: selección abierta del lenguaje más eficiente en Ubuntu (2026-12-13)
 
+**Español · [English](regla-seleccion-lenguaje-ubuntu.en.md)**
+
 Autor: Lucas Mateo Tabares Franco.
 
 Antes de programar o reescribir una herramienta, script o proceso, se elige el

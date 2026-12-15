@@ -1,5 +1,7 @@
 # Simulación de Cultivos — repo y roadmap (2026-12-13)
 
+**Español · [English](simulacion-de-cultivos-repo.en.md)**
+
 - Juego agronómico tipo Cities: Skylines aprobado por Lucas; nombre visible oficial **Simulación de Cultivos**.
 - Repo público: https://github.com/iglm/simulacion-de-cultivos
 - v0.3.0 HEAD: `d6e36a70bc0e649664e9b41f570b084bf6de3e8e`; CI run `49156630853` success.

@@ -1,5 +1,7 @@
 # Aprendizaje consolidado
 
+**Español · [English](aprendizaje.en.md)**
+
 ## Veredicto
 
 Delegación útil en observación: sirve para producir y verificar en paralelo, pero la automatización completa exige vigilante y sonda por agente.

@@ -1,5 +1,7 @@
 # Plan aprobado M-64 — seguridad y respaldo (2026-12-13)
 
+**Español · [English](plan-seguridad-respaldo-m64.en.md)**
+
 Autor: Lucas Mateo Tabares Franco. Aprobado por Lucas 2026-12-13
 08:10 Bogotá. Sin valores de claves en este documento ni en chat.
 

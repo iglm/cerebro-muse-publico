@@ -1,5 +1,7 @@
 # GemBridge y restaurante
 
+**Español · [English](gembridge-y-restaurante.en.md)**
+
 ## Aportes a GemBridge
 
 | Aporte | Resultado |
