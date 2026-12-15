@@ -1,5 +1,7 @@
 # Recupera tu Muse con tus propias memorias
 
+**Español · [English](METODO-RECUPERAR-TU-MUSE.en.md)**
+
 Método público de **Lucas Mateo Tabares Franco**. Este repositorio es el
 companion de ideas del fork de observación
 [iglm/MEIS](https://github.com/iglm/MEIS) (upstream

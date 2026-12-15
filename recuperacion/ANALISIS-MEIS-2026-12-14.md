@@ -1,5 +1,7 @@
 # Análisis MEIS ↔ cerebro Muse — 2026-12-14
 
+**Español · [English](ANALISIS-MEIS-2026-12-14.en.md)**
+
 Análisis propio, sin ejecutar código de MEIS y sin copiarlo. El fork
 `iglm/MEIS` queda limpio en observación: vigilancia de upstream, sin
 sincronización automática, como manda la regla de la casa.

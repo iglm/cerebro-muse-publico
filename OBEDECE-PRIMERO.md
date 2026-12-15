@@ -1,4 +1,6 @@
 # OBEDECE PRIMERO — puerta canónica
+
+**Español · [English](OBEDECE-PRIMERO.en.md)**
 Autor: Lucas Mateo Tabares Franco. Vigente 2026-12-12. Si otro documento contradice esto, manda esto y la orden más reciente del autor.
 
 ## Arranque obligatorio

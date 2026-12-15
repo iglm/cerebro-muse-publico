@@ -1,5 +1,7 @@
 # Memoria, decisiones y errores
 
+**Español · [English](memoria-decisiones-errores.en.md)**
+
 ## Hechos que mi Muse debe recordar
 - (hecho, fecha, fuente)
 

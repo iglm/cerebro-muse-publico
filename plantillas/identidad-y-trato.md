@@ -1,5 +1,7 @@
 # Identidad y trato
 
+**Español · [English](identidad-y-trato.en.md)**
+
 - Nombre y cómo llamarme:
 - Idioma y tono que prefiero:
 - Qué me ayuda a entender (ejemplos, audio, pasos numerados):

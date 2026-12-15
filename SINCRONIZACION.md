@@ -1,5 +1,7 @@
 # Sincronización cerebro privado ↔ público
 
+**Español · [English](SINCRONIZACION.en.md)**
+
 ## Principio
 
 El cerebro privado es la fuente operativa completa. Este repo público es una **versión saneada y actualizada a la par**: mismo método y mismas lecciones, sin datos que no deban salir.
