@@ -165,6 +165,7 @@ El recorrido completo está en los tres diagramas de [Flujos de trabajo](#-flujo
 |---|---|
 | [Errores, éxitos y soluciones](docs/errores-exitos-soluciones.md) | Causa raíz y arreglo de cada falla real |
 | [Aprendizaje](docs/aprendizaje.md) | Lecciones consolidadas y reglas que quedan |
+| [Aprender de Chase](docs/aprender-de-chase.md) | Lecciones del agente liviano aplicadas a los cerebros: manos locales, contexto paginado, estado honesto y privacidad por construcción |
 | [Sincronización](SINCRONIZACION.md) | Cómo se mantiene a la par sin filtrar lo privado |
 | [Actualización 2026-12-11](docs/actualizacion-2026-12-11.md) | PR, productos, restaurante y vigilantes de esa fecha |
 | [Estado de cola y decisiones 2026-12-12](docs/estado-cola-decisiones-2026-12-12.md) | Foto fechada de cola y decisiones |
