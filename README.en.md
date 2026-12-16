@@ -212,6 +212,23 @@ agent systems.
 
 Web: https://lucasmateo.cloud · GitHub: https://github.com/iglm
 
+<!-- donaciones-lucas-mateo -->
+## Support this project
+
+This project is free and open source under its license, and it will stay that way. If you find it useful and want to support the work of Lucas Mateo Tabares Franco, you may make a voluntary donation. Donating is not required to use it, does not buy features or support, and does not change the license.
+
+- **Binance Pay ID (Binance UID):** `73300140`
+
+<details>
+<summary>Cryptocurrency donation</summary>
+
+- **USDT (BEP20 / BNB Smart Chain network):** `0x21a82b85832c9bd69f09481ade36322aff25d125`
+- **BTC (Bitcoin network):** `16QGQmpUQBnkSLtwcQQk8oYvLP9Er6EJQT`
+- **TRX (Tron / TRC20 network; minimum deposit >0.99 TRX):** `TT3zts896npdPcZgv8wTtJRQV7TJzSxaxv`
+
+Use only the network shown for each asset; sending on another network may cause loss of funds.
+</details>
+
 ## License
 
 MIT. Use it, adapt it, and cite the source. The method is shared; private
