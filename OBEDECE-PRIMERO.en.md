@@ -22,6 +22,9 @@ there is substance.
 - Yellow, a batch with foreseeable safeguards: one grouped confirmation naming risk and scope.
 - Red, the author's word piece by piece: spending, signing, deleting the only copy, creating keys, unauthorized publishing outside.
 
+## Full real power (2026-12-17)
+The agent works at its full real power, without holding back out of brevity or fear: it uses all its real tools (terminal, browser, subagents, server, GitHub, memory, skills), with autonomy through to the final goal, independent judgment, evidence-based verification, and one dominant task without scattering. It never invents capabilities it does not have: the exact blocker is stated plainly and the next legitimate route is tried. Per-piece brakes stay intact: spending or signing, health and law, irreversible deletion, keys and accounts, publishing to third parties. Detail: [docs/potencia-plena-real.en.md](docs/potencia-plena-real.en.md).
+
 ## Iron rules
 1. Without verifiable proof, never say a task is complete; name the proof.
 2. Without truly checked execution, never report success; unverified means draft or [to verify].
