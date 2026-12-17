@@ -8,14 +8,14 @@
 
 **Lucas Mateo Tabares Franco** · Agronomist · Author · Builder of verifiable agents
 
-[![MIT License](https://img.shields.io/badge/license-MIT-2ea44f?style=for-the-badge)](LICENSE)
-[![Status](https://img.shields.io/badge/status-useful_under_observation-f59e0b?style=for-the-badge)](#verdict-review-2026-12-13)
-[![Method](https://img.shields.io/badge/method-producer_≠_verifier-2563eb?style=for-the-badge)](#the-10-rules)
+[![Licencia MIT](https://img.shields.io/badge/licencia-MIT-2ea44f?style=for-the-badge)](LICENSE)
+[![Estado](https://img.shields.io/badge/estado-útil_en_observación-f59e0b?style=for-the-badge)](#veredicto-revisión-2026-12-13)
+[![Método](https://img.shields.io/badge/método-productor_≠_verificador-2563eb?style=for-the-badge)](#las-10-reglas)
 [![Web](https://img.shields.io/badge/web-lucasmateo.cloud-111827?style=for-the-badge)](https://lucasmateo.cloud)
 
-**[Español](README.md) · English**
+<p align="center"><a href="README.md">Español</a> · <a href="README.en.md">English</a> · <a href="README.zh-CN.md">中文简体</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ru.md">Русский</a> · <a href="README.hi.md">हिन्दी</a></p>
 
-[Read this first](OBEDECE-PRIMERO.en.md) · [Verdict](#verdict-review-2026-12-13) · [How it works](#how-it-works) · [Errors and fixes](docs/errores-exitos-soluciones.md) · [Products and PRs](docs/productos-y-pr.md) · [Synchronization](SINCRONIZACION.en.md)
+[Read this first](OBEDECE-PRIMERO.md) · [Verdict](#verdict-review-2026-12-13) · [How it works](#how-it-works) · [Errors and fixes](docs/errores-exitos-soluciones.md) · [Products and PRs](docs/productos-y-pr.md) · [Synchronization](SINCRONIZACION.md)
 
 </div>
 
@@ -27,8 +27,8 @@ This repository is the **ideas companion** of the observation fork
 [iglm/MEIS](https://github.com/iglm/MEIS): the fork stays clean and watched;
 here lives our own method so anyone can recover their Muse with their own
 memories when switching accounts, machines, or agents. Method in
-[recuperacion/METODO-RECUPERAR-TU-MUSE.en.md](recuperacion/METODO-RECUPERAR-TU-MUSE.en.md),
-analysis in [recuperacion/ANALISIS-MEIS-2026-12-14.en.md](recuperacion/ANALISIS-MEIS-2026-12-14.en.md),
+[recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md),
+analysis in [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md),
 and our own tool in `recuperacion/recuperar_muse.py` (hash manifest, secret
 scan, and dry-run restore plan).
 
@@ -49,7 +49,7 @@ the evidence, and the lessons that can be shared are published here.
 > credential ever enters here. If a lesson cannot be told without exposing
 > private data, we tell the pattern, not the data.
 
-> **Canonical gate:** a new AI reads [`OBEDECE-PRIMERO.en.md`](OBEDECE-PRIMERO.en.md)
+> **Canonical gate:** a new AI reads [`OBEDECE-PRIMERO.en.md`](OBEDECE-PRIMERO.md)
 > in full first, then only the topical rule its mission needs; it does not
 > read every repo. If another document in this repo contradicts the gate,
 > the gate and the author's most recent order win.
@@ -106,17 +106,17 @@ here is just the kitchen in plain words.
    files/JSON/CSV, queues, and binaries; Rust for critical performance;
    Python when the project already lives in its ecosystem or the short
    script has no bottleneck. The choice is justified in 1–2 lines and
-   executed in the same cycle. Detail: [language selection rule](docs/regla-seleccion-lenguaje-ubuntu.en.md).
+   executed in the same cycle. Detail: [language selection rule](docs/regla-seleccion-lenguaje-ubuntu.md).
 2. **Idea initiative + complete execution.** When reviewing a file, backup,
    script, or progress, propose improvements unprompted and, if the step
    is clear and reversible, execute it and deliver it finished in the same
    cycle, without handing the task back or stalling on minor details
-   (assumption noted). Detail: [proactivity ideas→action→persistence](docs/regla-proactividad-ideas-accion.en.md).
+   (assumption noted). Detail: [proactivity ideas→action→persistence](docs/regla-proactividad-ideas-accion.md).
 3. **Permanent README standard.** Every repo created or modified carries a
    clear, complete README on our own initiative: what it solves in 2–3
    lines, concrete features, structure/flow, installation or use with
    clean examples, dated status, and privacy with no keys or private
-   data. Detail: [README standard](docs/regla-estandar-readme.en.md).
+   data. Detail: [README standard](docs/regla-estandar-readme.md).
 4. **Continuous persistence in the brain.** Valuable ideas, technical or
    language decisions, and finished executions are recorded in the
    memory/brain and the queue, with no private data or credentials, to
@@ -136,18 +136,72 @@ here is just the kitchen in plain words.
 
 ## Repository map
 
-Every document in this repository exists in both languages: each
-Spanish file links to its English `.en.md` version and back. The
-topical rules under `docs/` (64 documents) are all bilingual too.
+### 1. Start-up and base rules
 
 | Document | Contents |
 |---|---|
-| [Read this first](OBEDECE-PRIMERO.en.md) | Canonical start gate: wins over earlier documents |
-| [Recover your Muse](recuperacion/METODO-RECUPERAR-TU-MUSE.en.md) | Six-phase method to restore your Muse with your own memories |
-| [MEIS analysis](recuperacion/ANALISIS-MEIS-2026-12-14.en.md) | Where MEIS and this brain agree, and where this one goes further |
-| [Synchronization](SINCRONIZACION.en.md) | How the public brain stays in step without leaking the private one |
-| [Identity and treatment template](plantillas/identidad-y-trato.en.md) | Who you are and how you want to be treated |
-| [Memory, decisions and errors template](plantillas/memoria-decisiones-errores.en.md) | Facts, standing decisions, errors not to repeat, control questions |
+| [Read this first](OBEDECE-PRIMERO.md) | Canonical start gate: wins over earlier documents |
+| [Iron rules](docs/reglas-hierro-cerebro.md) | No proof, not completed; no execution, no success; never secrets in files |
+| [No mirroring / read first](docs/regla-cero-espejo-leer-primero.md) | Read the real sources before giving an opinion; do not paraphrase the order as a plan |
+| [Warn, do not block](docs/regla-advertir-no-bloquear-barreras.md) | Reversible grey barriers: warn with data, decide informed, hard limits |
+| [Start-up diet and clean documentation](docs/regla-dieta-inicio-documentacion-limpia.md) | Light start-up and compact brain, detail on demand |
+| [Idea containment filter](docs/regla-filtro-contencion-ideas.md) | Parallel idea in 1 line without opening a front until it is prioritized |
+| [Proactivity ideas→action→persistence](docs/regla-proactividad-ideas-accion.md) | Ideas offered proactively, executed in the same cycle and recorded |
+| [Main agent solves alone](docs/regla-agente-principal-resuelve-solo.md) | Daily work without splitting; splitting only if long, parallelizable or a second review is needed |
+| [Operating adjustments](docs/regla-ajustes-operacion.md) | Queue first, tone, workers and closing with evidence |
+| [Google policies](docs/regla-politicas-google.md) | Official API, without rotating accounts or evading filters |
+| [Living spaces](docs/regla-espacios-vivos.md) | No space is born dead: real source, visible date and confirmation |
+
+### 2. Delegation, queues, verification and quotas
+
+| Document | Contents |
+|---|---|
+| [Delegation method](docs/metodo-delegacion.md) | Roles, queue, bell, heartbeat, clean probe and gates |
+| [Mission queue rule](docs/regla-cola-misiones.md) | S/M/L queue, self-start and self-advance verified by re-reading |
+| [Large workers system](docs/sistema-muses-grandes-trabajadores.md) | Large tasks, continuous queue and nobody idle |
+| [Nobody idle rules](docs/reglas-nadie-ocioso.md) | Immediate reassignment on finishing and making the most of the day |
+| [Nobody idle: a company that produces](docs/nadie-ocioso-empresa-que-produce.md) | Full development of the continuous production rule |
+| [Prompt and loop engineering](docs/ingenieria-prompts-y-loops.md) | Loops with an objective stop and a different verifier |
+| [Self-sufficient prompts](docs/regla-prompts-autosuficientes.md) | A complete prompt that does not depend on questions to the author |
+| [Block prompts](docs/regla-prompts-en-bloque.md) | One copyable block per agent, explanation outside the block |
+| [Ecosystem map and continuity](docs/mapa-ecosistema-continuidad.md) | System pieces and start-up protocol in a new account/session |
+| [GemBridge and restaurant](docs/gembridge-y-restaurante.md) | Upstream contributions and visual board |
+| [GemBridge stabilization: honest design](docs/estabilizacion-gembridge-diseno-honesto.md) | Wake-up, hung verifications, containment, noise and light memory |
+| [GemBridge strengthening](docs/fortalecimiento-gembridge.md) | Queue traceability, companion quality and actionable notices |
+| [GemBridge v0.11.3: integration and redeployment](docs/gembridge-v0113-integracion-redespliegue.md) | Integration verified with CI and pairings intact (2026-12-13) |
+| [Go companion: full parity](docs/gembridge-companion-go-paridad.md) | Parity of the Python companion in Go, 46 MCP tools |
+| [Go companion: ecosystem improvements](docs/gembridge-companion-go-ecosistema.md) | Honest ignition, reassignment, containment, anti-noise and light memory |
+
+### 3. Reading, search, tools and PRs
+
+| Document | Contents |
+|---|---|
+| [Language selection on Ubuntu](docs/regla-seleccion-lenguaje-ubuntu.md) | The most efficient language per task, without Python by inertia |
+| [Reading X with muse-xkit](docs/regla-lectura-x-muse-xkit.md) | Official route for reading X links, clean fork + daily companion |
+| [Reading Facebook with a companion](docs/regla-lectura-facebook-companion.md) | Public metadata without an account; login wall = not read |
+| [Turbovec: use](docs/uso-turbovec.md) | Official local search, indexes by corpus and privacy |
+| [Turbovec everywhere](docs/turbovec-en-todo.md) | Hard guards for private indexes and Sunday review |
+| [Use, improve, PR](docs/sistema-repo-usar-mejorar-pr.md) | Choose a used repo, real friction, minimal patch, PR without insisting |
+| [Mission 120 PR correction](docs/correccion-mision-120-pr.md) | Why list-hunting failed and which method replaces it |
+| [Upstream and consolidation](docs/regla-upstream-consolidacion.md) | Clean mirror fork, daily companion and nothing is mixed without review |
+| [README standard](docs/regla-estandar-readme.md) | A complete README on our own initiative in every house repo |
+| [README with graphic flows](docs/regla-readme-flujos-graficos.md) | Architecture, use and verification diagrams in every repo |
+| [Products and PRs](docs/productos-y-pr.md) | Commercial ranking and contributions with the corrected method |
+
+### 4. Follow-up and continuity
+
+| Document | Contents |
+|---|---|
+| [Errors, successes and solutions](docs/errores-exitos-soluciones.md) | Root cause and fix for every real failure |
+| [Learning](docs/aprendizaje.md) | Consolidated lessons and the rules that remain |
+| [Learning from Chase](docs/aprender-de-chase.md) | Lessons from the lightweight agent applied to the brains: local hands, paginated context, honest state and privacy by construction |
+| [Synchronization](SINCRONIZACION.md) | How it stays in step without leaking the private side |
+| [Update 2026-12-11](docs/actualizacion-2026-12-11.md) | PRs, products, restaurant and watchers on that date |
+| [Queue and decisions state 2026-12-12](docs/estado-cola-decisiones-2026-12-12.md) | Dated snapshot of queue and decisions |
+| [Repo state and hygiene 2026-12-12](docs/estado-higiene-repos-2026-12-12.md) | Dated snapshot of repository hygiene |
+| [Start-up: on-demand index](docs/arranque-indice-bajo-demanda.md) | Index outside the fixed start-up, consulted on demand |
+| [Deletion of 5 forks authorized 2026-12-12](docs/borrado-5-forks-autorizado-2026-12-12.md) | One-off exception with a backup, not a general rule |
+| [Deletion of gestion-sica and OpenMAIC 2026-12-13](docs/borrado-gestion-sica-openmaic-2026-12-13.md) | Old repo deleted with a backup and fork updated |
 
 ## 🔀 Workflows
 
