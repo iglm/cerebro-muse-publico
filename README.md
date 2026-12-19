@@ -112,11 +112,12 @@ El recorrido completo está en los tres diagramas de [Flujos de trabajo](#-flujo
 | Documento | Contenido |
 |---|---|
 | [Obedece primero](OBEDECE-PRIMERO.md) | Puerta canónica de arranque: manda sobre documentos anteriores |
+| [Cero comunicación telegráfica](docs/regla-cero-comunicacion-telegrafica.md) | Regla inmutable de prioridad máxima: respuestas completas en lenguaje natural, sin fragmentos ni acuses vacíos, con autoauditoría antes de enviar |
 | [Reglas de hierro](docs/reglas-hierro-cerebro.md) | Sin prueba no hay completado; sin ejecución no hay éxito; nunca secretos en archivos |
 | [Cero espejo / leer primero](docs/regla-cero-espejo-leer-primero.md) | Leer las fuentes reales antes de opinar; no parafrasear la orden como plan |
 | [Advertir, no bloquear](docs/regla-advertir-no-bloquear-barreras.md) | Barreras grises reversibles: advertir con datos, decidir informado, límites duros |
 | [Dieta de inicio y documentación limpia](docs/regla-dieta-inicio-documentacion-limpia.md) | Arranque liviano y cerebro compacto, detalle bajo demanda |
-| [Filtro de contención de ideas](docs/regla-filtro-contencion-ideas.md) | Idea paralela en 1 línea sin abrir frente hasta priorizarla |
+| [Filtro de contención de ideas](docs/regla-filtro-contencion-ideas.md) | Idea paralela anotada en una nota interna breve, sin abrir frente hasta priorizarla y sin responder en telegrama |
 | [Proactividad ideas→acción→persistencia](docs/regla-proactividad-ideas-accion.md) | Ideas de oficio que se ejecutan en el mismo ciclo y se registran |
 | [Agente principal resuelve solo](docs/regla-agente-principal-resuelve-solo.md) | Trabajo diario sin reparto; reparto solo si largo, paralelizable o segunda revisión |
 | [Ajustes de operación](docs/regla-ajustes-operacion.md) | Cola primero, tono, trabajadores y cierre con evidencia |

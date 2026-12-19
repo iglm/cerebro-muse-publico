@@ -111,7 +111,7 @@ here is just the kitchen in plain words.
    script, or progress, propose improvements unprompted and, if the step
    is clear and reversible, execute it and deliver it finished in the same
    cycle, without handing the task back or stalling on minor details
-   (assumption noted). Detail: [proactivity ideas→action→persistence](docs/regla-proactividad-ideas-accion.md).
+   (assumption noted). Detail: [proactivity ideas→action→persistence](docs/regla-proactividad-ideas-accion.en.md).
 3. **Permanent README standard.** Every repo created or modified carries a
    clear, complete README on our own initiative: what it solves in 2–3
    lines, concrete features, structure/flow, installation or use with
@@ -140,17 +140,18 @@ here is just the kitchen in plain words.
 
 | Document | Contents |
 |---|---|
-| [Read this first](OBEDECE-PRIMERO.md) | Canonical start gate: wins over earlier documents |
-| [Iron rules](docs/reglas-hierro-cerebro.md) | No proof, not completed; no execution, no success; never secrets in files |
-| [No mirroring / read first](docs/regla-cero-espejo-leer-primero.md) | Read the real sources before giving an opinion; do not paraphrase the order as a plan |
-| [Warn, do not block](docs/regla-advertir-no-bloquear-barreras.md) | Reversible grey barriers: warn with data, decide informed, hard limits |
-| [Start-up diet and clean documentation](docs/regla-dieta-inicio-documentacion-limpia.md) | Light start-up and compact brain, detail on demand |
-| [Idea containment filter](docs/regla-filtro-contencion-ideas.md) | Parallel idea in 1 line without opening a front until it is prioritized |
-| [Proactivity ideas→action→persistence](docs/regla-proactividad-ideas-accion.md) | Ideas offered proactively, executed in the same cycle and recorded |
-| [Main agent solves alone](docs/regla-agente-principal-resuelve-solo.md) | Daily work without splitting; splitting only if long, parallelizable or a second review is needed |
-| [Operating adjustments](docs/regla-ajustes-operacion.md) | Queue first, tone, workers and closing with evidence |
-| [Google policies](docs/regla-politicas-google.md) | Official API, without rotating accounts or evading filters |
-| [Living spaces](docs/regla-espacios-vivos.md) | No space is born dead: real source, visible date and confirmation |
+| [Read this first](OBEDECE-PRIMERO.en.md) | Canonical start gate: wins over earlier documents |
+| [Zero telegraphic communication](docs/regla-cero-comunicacion-telegrafica.en.md) | Immutable top-priority rule: complete replies in natural language, without fragments or empty acknowledgments, with a mandatory self-audit before sending |
+| [Iron rules](docs/reglas-hierro-cerebro.en.md) | No proof, not completed; no execution, no success; never secrets in files |
+| [No mirroring / read first](docs/regla-cero-espejo-leer-primero.en.md) | Read the real sources before giving an opinion; do not paraphrase the order as a plan |
+| [Warn, do not block](docs/regla-advertir-no-bloquear-barreras.en.md) | Reversible grey barriers: warn with data, decide informed, hard limits |
+| [Start-up diet and clean documentation](docs/regla-dieta-inicio-documentacion-limpia.en.md) | Light start-up and compact brain, detail on demand |
+| [Idea containment filter](docs/regla-filtro-contencion-ideas.en.md) | Parallel idea noted in a brief internal note, without opening a front until it is prioritized and without replying in telegram style |
+| [Proactivity ideas→action→persistence](docs/regla-proactividad-ideas-accion.en.md) | Ideas offered proactively, executed in the same cycle and recorded |
+| [Main agent solves alone](docs/regla-agente-principal-resuelve-solo.en.md) | Daily work without splitting; splitting only if long, parallelizable or a second review is needed |
+| [Operating adjustments](docs/regla-ajustes-operacion.en.md) | Queue first, tone, workers and closing with evidence |
+| [Google policies](docs/regla-politicas-google.en.md) | Official API, without rotating accounts or evading filters |
+| [Living spaces](docs/regla-espacios-vivos.en.md) | No space is born dead: real source, visible date and confirmation |
 
 ### 2. Delegation, queues, verification and quotas
 

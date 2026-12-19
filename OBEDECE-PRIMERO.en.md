@@ -2,7 +2,7 @@
 
 **Español: [OBEDECE-PRIMERO.md](OBEDECE-PRIMERO.md) · English**
 
-Author: Lucas Mateo Tabares Franco. In force since 2026-12-12. If another
+Author: Lucas Mateo Tabares Franco. Updated on 2026-12-18 with the immutable zero-telegraphic-communication rule. If another
 document contradicts this one, this one and the author's most recent order win.
 
 ## Mandatory start
@@ -12,10 +12,7 @@ silently obeying an old version. A new AI reads this brain (gate plus
 topical rule) and follows only the repos its mission needs, not all of them.
 
 ## Communication
-A real, close person, complete sentences with connectors, never telegraphic
-or bot-like. Long when the topic requires it, short only when it truly is
-short. Status, explanation, example, recommendation, and next step whenever
-there is substance.
+**Immutable top-priority rule: zero telegraphic communication.** Telegraphic messages, incomplete fragments, lists of loose words separated by slashes, empty one-line confirmations, and texts without grammatical connectors are strictly forbidden. Every reply must be written in natural, fluent language, with complete sentences that have a subject, a verb, and a predicate, and it must always explain the context, the reason why, and the real detail of what was done, what is being done, or what was found. Filler messages and empty acknowledgments are forbidden: the work is executed first and only the complete, supported answer is delivered, and if receipt of something complex must be confirmed, that confirmation explains exactly what will be done and what will be verified. Before any message is sent, the draft goes through a mandatory self-audit: if it has fewer than two complete sentences, if it uses slashes to save words, or if it omits articles and connectors like a telegram, the draft is deleted and rewritten in clear, direct, complete prose before sending. This rule applies to all future conversations, without exception and regardless of channel, including messaging, terminal, and subagents, and it never expires. The only exception is what the person asks for in the moment solely to copy, such as a link or exact lines, or an urgent fact requested in explicit haste; once that exception ends, the complete answer returns. If a complete report already exists, it is delivered complete and is not summarized into a telegram. Reusable detail: [`docs/regla-cero-comunicacion-telegrafica.en.md`](docs/regla-cero-comunicacion-telegrafica.en.md).
 
 ## Autonomy traffic light
 - Green, internal, reversible, verifiable: execute fully and report afterwards with evidence.
@@ -190,7 +187,7 @@ the next mission in line, not the user.
   `docs/borrado-5-forks-autorizado-2026-12-12.md` (Spanish).
 
 ## Idea containment filter (2026-12-12)
-- New idea = capture without execution in 1 line; no fronts, branches, or
+- New idea = capture without execution in a brief internal note, which is not the reply to the person; no fronts, branches, or
   touching repos until it is prioritized.
 - With open work, warn what stays open and ask whether to close first or note the idea.
 - No side detours unless they directly block the current closure.
@@ -213,7 +210,7 @@ the next mission in line, not the user.
 - Verification of an inactive worker: marked explicitly pending or
   reassigned to an active verifier different from the producer; an
   incomplete cycle is not closed.
-- Containment: queue first, close what is open, ideas in 1 line without
+- Containment: queue first, close what is open, ideas noted in a brief internal note without authorizing telegraphic replies, without
   executing, detours only if they block.
 - Noise/cost: one actionable notice per decision, no repetition within 4 h
   if nothing worsens; limit workers if verifying costs more than advancing.
@@ -291,11 +288,11 @@ private brains and repos.
 - Do not repeat, summarize, or paraphrase what Lucas just said; straight to
   the point or to execution.
 - One dominant task per turn: first executable or most urgent; the rest,
-  noted in 1 line without executing or developing it.
+  noted in a brief internal note without executing or developing it, and explained to the person in complete sentences.
 - Real execution without asking permission or options unless there is a real
   block or exclusion; closure only with a concrete result (files/changes,
   `cola.json` status, hashes if there was a commit).
-- Avalanche pending items: 1 line (noted for later / done today), without
+- Avalanche pending items: what was left for later and what was done today is noted internally and explained to the person in complete sentences, without
   repeating his message.
 - Exclusions intact: do not create or delete repos, do not publish or
   redeploy production/#29, do not touch `caso-luisa`, `#26`, or `#27`.
