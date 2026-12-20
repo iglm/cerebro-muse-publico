@@ -23,7 +23,7 @@
 
 ## Восстановите свой Muse с помощью собственных воспоминаний
 
-Эта теория repos является **Разработчик: companion** Вилка наблюдения [iglm/MEIS](https://github.com/iglm/MEIS)Вилка остается чистой и контролируемой; здесь живет наш собственный метод, поэтому каждый может восстановить свой Muse с помощью своих собственных воспоминаний при переключении учетных записей, машин или агентов. Метод в [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md)Анализ в [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md)И наш собственный инструмент в `recuperacion/recuperar_muse.py` (хеш-манифест, секретное сканирование и сухой план восстановления).
+Эта теория repos является **Разработчик: companion** Вилка наблюдения [iglm/MEIS](https://github.com/iglm/MEIS)Вилка остается чистой и контролируемой; здесь живет наш собственный метод, поэтому каждый может восстановить свой Muse с помощью своих собственных воспоминаний при переключении учетных записей, машин или агентов. Метод в [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md)Анализ в [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md)И наш собственный инструмент в `recuperacion/main.go` (Go) (хеш-манифест, секретное сканирование и сухой план восстановления).
 
 ---
 ## Что это такое

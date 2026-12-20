@@ -23,7 +23,7 @@
 
 ## Récupérez votre Muse avec vos propres souvenirs
 
-Cette itorie repos est la **idées companion** de la fourche d'observation [iglm/MEIS](https://github.com/iglm/MEIS): la fourche reste propre et regardée; ici vit notre propre méthode pour que n'importe qui puisse récupérer son Muse avec ses propres souvenirs lors du changement de comptes, de machines ou d'agents. Méthode en [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md), analyse en [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md), et notre propre outil `recuperacion/recuperar_muse.py` (manifestation de hash, scan secret et plan de restauration à sec).
+Cette itorie repos est la **idées companion** de la fourche d'observation [iglm/MEIS](https://github.com/iglm/MEIS): la fourche reste propre et regardée; ici vit notre propre méthode pour que n'importe qui puisse récupérer son Muse avec ses propres souvenirs lors du changement de comptes, de machines ou d'agents. Méthode en [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md), analyse en [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md), et notre propre outil `recuperacion/main.go` (Go) (manifestation de hash, scan secret et plan de restauration à sec).
 
 ---
 ## Ce que c'est

@@ -23,7 +23,7 @@
 
 ## 자신의 기억으로 Muse 복원하기
 
-이 repos itory는 입니다 **아이디어 companion** 관찰 포크의 [iglm/MEIS](https://github.com/iglm/MEIS): 포크는 깨끗하고 시계를 유지; 여기에 우리 자신의 방법을 생활 그래서 누군가는 자신의 메모리를 사용하여 Muse를 복구 할 수 있습니다 계정, 기계, 또는 에이전트를 전환 할 때. 의 방법 [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md), 분석 [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md), 그리고 우리의 자신의 도구에 `recuperacion/recuperar_muse.py` (hash는, 비밀 검사 및 건조 실행 복원 계획).
+이 repos itory는 입니다 **아이디어 companion** 관찰 포크의 [iglm/MEIS](https://github.com/iglm/MEIS): 포크는 깨끗하고 시계를 유지; 여기에 우리 자신의 방법을 생활 그래서 누군가는 자신의 메모리를 사용하여 Muse를 복구 할 수 있습니다 계정, 기계, 또는 에이전트를 전환 할 때. 의 방법 [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md), 분석 [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md), 그리고 우리의 자신의 도구에 `recuperacion/main.go` (Go) (hash는, 비밀 검사 및 건조 실행 복원 계획).
 
 ---
 ## 이것은 무엇인가

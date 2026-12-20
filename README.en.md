@@ -29,8 +29,21 @@ here lives our own method so anyone can recover their Muse with their own
 memories when switching accounts, machines, or agents. Method in
 [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md),
 analysis in [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md),
-and our own tool in `recuperacion/recuperar_muse.py` (hash manifest, secret
-scan, and dry-run restore plan).
+and our own tool in Go under `recuperacion/` (hash manifest, secret
+scan, and dry-run restore plan). The tool was converted from Python to
+Go on 2026-12-19 with parity of inputs, outputs, and exit codes; it
+builds as a single dependency-free binary:
+
+```bash
+go build -o recuperar-muse ./recuperacion
+./recuperar-muse manifiesto ~/mi-memoria > manifiesto.json
+./recuperar-muse plan ~/mi-memoria manifiesto.json
+./recuperar-muse verificar ~/mi-memoria manifiesto.json
+go test ./...
+```
+
+The READMEs in the other eight languages already point at the Go code,
+but their full sync with this change is still pending.
 
 ---
 ## What this is

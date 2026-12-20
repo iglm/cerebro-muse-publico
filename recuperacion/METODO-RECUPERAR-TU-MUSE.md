@@ -20,7 +20,7 @@ tu memoria contigo y el Muse nuevo la adopta con verificación.
 1. **Respaldar antes de tocar.** El Muse nuevo se respalda tal como está.
    Sin respaldo verificable no hay restauración.
 2. **Manifiesto con hashes.** Toda la carpeta de memorias se inventaria con
-   SHA-256 por archivo (`recuperar_muse.py manifiesto`). Lo que no está en
+   SHA-256 por archivo (`recuperar-muse manifiesto`). Lo que no está en
    el manifiesto, no se restaura.
 3. **Secretos fuera.** El escaneo marca patrones de claves y tokens. Los
    secretos **nunca** viajan en la memoria: se vuelven a conectar por la
@@ -28,7 +28,7 @@ tu memoria contigo y el Muse nuevo la adopta con verificación.
 4. **Identidad primero.** Primero quién es la persona y cómo quiere el
    trato; después memoria, decisiones y reglas de trabajo.
 5. **Verificación hash por hash** contra el manifiesto
-   (`recuperar_muse.py verificar`). Un hash distinto detiene el proceso.
+   (`recuperar-muse verificar`). Un hash distinto detiene el proceso.
 6. **Prueba de control.** Tres preguntas cuya respuesta solo conste en la
    memoria restaurada. Tres aciertos = Muse recuperado. Un fallo =
    revertir al respaldo de la fase 1 y diagnosticar, sin fingir éxito.
@@ -47,10 +47,13 @@ tu memoria contigo y el Muse nuevo la adopta con verificación.
 ## Uso
 
 ```bash
-python3 recuperacion/recuperar_muse.py manifiesto ~/mi-memoria > manifiesto.json
-python3 recuperacion/recuperar_muse.py plan ~/mi-memoria manifiesto.json
-python3 recuperacion/recuperar_muse.py verificar ~/mi-memoria manifiesto.json
+go build -o recuperar-muse ./recuperacion
+./recuperar-muse manifiesto ~/mi-memoria > manifiesto.json
+./recuperar-muse plan ~/mi-memoria manifiesto.json
+./recuperar-muse verificar ~/mi-memoria manifiesto.json
 ```
 
-Solo biblioteca estándar de Python. No instala nada, no envía nada a la
-red y nunca sobrescribe: el plan es en seco y la persona aprueba.
+Herramienta en Go, solo biblioteca estándar, convertida de Python el
+2026-12-19 con paridad de entradas, salidas y códigos de salida
+(pruebas: `go test ./...`). No instala nada, no envía nada a la red y
+nunca sobrescribe: el plan es en seco y la persona aprueba.

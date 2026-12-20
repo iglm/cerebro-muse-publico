@@ -21,7 +21,7 @@ adopts it with verification.
 1. **Back up before touching.** The new Muse is backed up exactly as it
    is. Without a verifiable backup there is no restore.
 2. **Hash manifest.** The whole memory folder is inventoried with SHA-256
-   per file (`recuperar_muse.py manifiesto`). What is not in the manifest
+   per file (`recuperar-muse manifiesto`). What is not in the manifest
    does not get restored.
 3. **Secrets stay out.** The scan flags key and token patterns. Secrets
    **never** travel inside the memory: they are reconnected through each
@@ -29,7 +29,7 @@ adopts it with verification.
 4. **Identity first.** First who the person is and how they want to be
    treated; then memory, decisions, and working rules.
 5. **Hash-by-hash verification** against the manifest
-   (`recuperar_muse.py verificar`). A different hash stops the process.
+   (`recuperar-muse verificar`). A different hash stops the process.
 6. **Control test.** Three questions whose answers exist only in the
    restored memory. Three correct answers = Muse recovered. One failure =
    revert to the phase 1 backup and diagnose, without faking success.
@@ -48,10 +48,13 @@ adopts it with verification.
 ## Use
 
 ```bash
-python3 recuperacion/recuperar_muse.py manifiesto ~/mi-memoria > manifiesto.json
-python3 recuperacion/recuperar_muse.py plan ~/mi-memoria manifiesto.json
-python3 recuperacion/recuperar_muse.py verificar ~/mi-memoria manifiesto.json
+go build -o recuperar-muse ./recuperacion
+./recuperar-muse manifiesto ~/mi-memoria > manifiesto.json
+./recuperar-muse plan ~/mi-memoria manifiesto.json
+./recuperar-muse verificar ~/mi-memoria manifiesto.json
 ```
 
-Python standard library only. It installs nothing, sends nothing to the
-network, and never overwrites: the plan is a dry run and the person approves.
+Go tool, standard library only, converted from Python on 2026-12-19
+with parity of inputs, outputs, and exit codes (tests: `go test ./...`).
+It installs nothing, sends nothing to the network, and never
+overwrites: the plan is a dry run and the person approves.

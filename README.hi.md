@@ -23,7 +23,7 @@
 
 ## अपनी यादों से अपना Muse पुनः प्राप्त करें
 
-यह repos itory है **विचार companion** अवलोकन कांटा [iglm/MEIS](https://github.com/iglm/MEIS): कांटा साफ रहता है और देखता है; यहां हमारी अपनी विधि रहती है ताकि कोई भी अपने Muse को अपने स्वयं की यादों के साथ खाते, मशीनों या एजेंटों को स्विच कर सके। में विधि [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md)विश्लेषण [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md), और हमारे अपने उपकरण में `recuperacion/recuperar_muse.py` (हाश घोषणा, गुप्त स्कैन, और सूखी रन पुनर्स्थापना योजना)।
+यह repos itory है **विचार companion** अवलोकन कांटा [iglm/MEIS](https://github.com/iglm/MEIS): कांटा साफ रहता है और देखता है; यहां हमारी अपनी विधि रहती है ताकि कोई भी अपने Muse को अपने स्वयं की यादों के साथ खाते, मशीनों या एजेंटों को स्विच कर सके। में विधि [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md)विश्लेषण [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md), और हमारे अपने उपकरण में `recuperacion/main.go` (Go) (हाश घोषणा, गुप्त स्कैन, और सूखी रन पुनर्स्थापना योजना)।
 
 ---
 ## यह क्या है

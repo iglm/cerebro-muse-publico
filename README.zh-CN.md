@@ -23,7 +23,7 @@
 
 ## 用你自己的记忆恢复你的 Muse
 
-这是repos字形 **想法 companion** 观察叉 [iglm/MEIS](https://github.com/iglm/MEIS):叉子保持干净并被监视;在这里,我们使用自己的方法,这样任何人都可以在切换账户、机器或代理时用自己的记忆来恢复他们的Muse。 方法变化 [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md)中,分析 [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md),以及我们自己的工具 `recuperacion/recuperar_muse.py` (随机显示,秘密扫描, 和干线恢复计划).
+这是repos字形 **想法 companion** 观察叉 [iglm/MEIS](https://github.com/iglm/MEIS):叉子保持干净并被监视;在这里,我们使用自己的方法,这样任何人都可以在切换账户、机器或代理时用自己的记忆来恢复他们的Muse。 方法变化 [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md)中,分析 [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md),以及我们自己的工具 `recuperacion/main.go` (Go) (随机显示,秘密扫描, 和干线恢复计划).
 
 ---
 ## 这是什么

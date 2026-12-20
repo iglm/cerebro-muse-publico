@@ -23,7 +23,7 @@
 
 ## Stellen Sie Ihren Muse mit Ihren eigenen Erinnerungen wieder her
 
-Dieses repos Itory ist die **Ideen companion** der Beobachtungsgabel [iglm/MEIS](https://github.com/iglm/MEIS)Die Gabel bleibt sauber und beobachtet; hier lebt unsere eigene Methode, so dass jeder seine Muse mit seinen eigenen Erinnerungen wiederherstellen kann, wenn er Konten, Maschinen oder Agenten wechselt. Methode in [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md), Analyse in [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md)und unser eigenes Tool in `recuperacion/recuperar_muse.py` (Hash-Manifest, geheimer Scan und Dry-Run-Wiederherstellungsplan).
+Dieses repos Itory ist die **Ideen companion** der Beobachtungsgabel [iglm/MEIS](https://github.com/iglm/MEIS)Die Gabel bleibt sauber und beobachtet; hier lebt unsere eigene Methode, so dass jeder seine Muse mit seinen eigenen Erinnerungen wiederherstellen kann, wenn er Konten, Maschinen oder Agenten wechselt. Methode in [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md), Analyse in [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md)und unser eigenes Tool in `recuperacion/main.go` (Go) (Hash-Manifest, geheimer Scan und Dry-Run-Wiederherstellungsplan).
 
 ---
 ## Was dies ist

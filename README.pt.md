@@ -23,7 +23,7 @@
 
 ## Recupere seu Muse com suas próprias memórias
 
-Este repos itory é o **ideias companion** do garfo de observação [iglm/MEIS](https://github.com/iglm/MEIS): o garfo permanece limpo e vigiado; aqui vive o nosso próprio método para que qualquer pessoa possa recuperar o seu Muse com as suas próprias memórias ao mudar contas, máquinas ou agentes. Método em [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md), análise em [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md), e nossa própria ferramenta em `recuperacion/recuperar_muse.py` (manifesto hash, varredura secreta, e plano de restauração de corrida a seco).
+Este repos itory é o **ideias companion** do garfo de observação [iglm/MEIS](https://github.com/iglm/MEIS): o garfo permanece limpo e vigiado; aqui vive o nosso próprio método para que qualquer pessoa possa recuperar o seu Muse com as suas próprias memórias ao mudar contas, máquinas ou agentes. Método em [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md), análise em [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md), e nossa própria ferramenta em `recuperacion/main.go` (Go) (manifesto hash, varredura secreta, e plano de restauração de corrida a seco).
 
 ---
 ## O que é isto

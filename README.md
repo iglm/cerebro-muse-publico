@@ -29,8 +29,21 @@ vigila; aquí vive el método propio para que cada persona recupere su Muse
 con sus propias memorias al cambiar de cuenta, máquina o agente. Método en
 [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md),
 análisis en [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md)
-y herramienta propia en `recuperacion/recuperar_muse.py` (manifiesto con
-hashes, escaneo de secretos y plan de restauración en seco).
+y herramienta propia en Go en `recuperacion/` (manifiesto con hashes,
+escaneo de secretos y plan de restauración en seco). La herramienta se
+convirtió de Python a Go el 2026-12-19 con paridad de entradas, salidas
+y códigos de salida; se compila como binario único sin dependencias:
+
+```bash
+go build -o recuperar-muse ./recuperacion
+./recuperar-muse manifiesto ~/mi-memoria > manifiesto.json
+./recuperar-muse plan ~/mi-memoria manifiesto.json
+./recuperar-muse verificar ~/mi-memoria manifiesto.json
+go test ./...
+```
+
+Los README en los otros ocho idiomas ya apuntan al código Go, pero su
+sincronización completa con este cambio queda pendiente.
 
 ---
 ## Qué es esto

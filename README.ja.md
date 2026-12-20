@@ -23,7 +23,7 @@
 
 ## 自分の記憶で Muse を復元する
 
-このreposの理論はあります **アイデア companion** 観察フォークの [iglm/MEIS](https://github.com/iglm/MEIS): フォークは清潔で見守られます。ここでは、誰もが自分のMuseを、アカウント、機械、またはエージェントを切り替えるときに、自分の思い出で回復できるように、独自の方法があります。 メソッド [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md)の分析 [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md)、および私達の自身の用具で `recuperacion/recuperar_muse.py` (ハッシュマニフェスト、シークレットスキャン、ドライラン復元計画)
+このreposの理論はあります **アイデア companion** 観察フォークの [iglm/MEIS](https://github.com/iglm/MEIS): フォークは清潔で見守られます。ここでは、誰もが自分のMuseを、アカウント、機械、またはエージェントを切り替えるときに、自分の思い出で回復できるように、独自の方法があります。 メソッド [recuperacion/METODO-RECUPERAR-TU-MUSE.md](recuperacion/METODO-RECUPERAR-TU-MUSE.md)の分析 [recuperacion/ANALISIS-MEIS-2026-12-14.md](recuperacion/ANALISIS-MEIS-2026-12-14.md)、および私達の自身の用具で `recuperacion/main.go` (Go) (ハッシュマニフェスト、シークレットスキャン、ドライラン復元計画)
 
 ---
 ## これは何か
