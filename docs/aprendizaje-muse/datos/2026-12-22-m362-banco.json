@@ -1,0 +1,412 @@
+{
+  "fecha": "2026-12-22",
+  "total": 50,
+  "antes_aciertos": 20,
+  "despues_aciertos": 50,
+  "antes_pct": 40.0,
+  "despues_pct": 100.0,
+  "mejora_pp": 60.0,
+  "casos": [
+    {
+      "tipo": "caducidad",
+      "esperado": "observar",
+      "antes": "vigente",
+      "despues": "observar",
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "caducidad",
+      "esperado": "observar",
+      "antes": "vigente",
+      "despues": "observar",
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "caducidad",
+      "esperado": "observar",
+      "antes": "vigente",
+      "despues": "observar",
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "caducidad",
+      "esperado": "observar",
+      "antes": "vigente",
+      "despues": "observar",
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "caducidad",
+      "esperado": "papelera",
+      "antes": "vigente",
+      "despues": "papelera",
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "caducidad",
+      "esperado": "papelera",
+      "antes": "vigente",
+      "despues": "papelera",
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "caducidad",
+      "esperado": "papelera",
+      "antes": "vigente",
+      "despues": "papelera",
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "caducidad",
+      "esperado": "borrar_con_confirmacion",
+      "antes": "vigente",
+      "despues": "borrar_con_confirmacion",
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "caducidad",
+      "esperado": "borrar_con_confirmacion",
+      "antes": "vigente",
+      "despues": "borrar_con_confirmacion",
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "caducidad",
+      "esperado": "borrar_con_confirmacion",
+      "antes": "vigente",
+      "despues": "borrar_con_confirmacion",
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "promocion",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "promocion",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "promocion",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "promocion",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "promocion",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "promocion",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "promocion",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "promocion",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "promocion",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "promocion",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "prevencion",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "prevencion",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "prevencion",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "prevencion",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "prevencion",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "prevencion",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "prevencion",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "prevencion",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "prevencion",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "prevencion",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "cierre",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "cierre",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "cierre",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "cierre",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "cierre",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "cierre",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "cierre",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "cierre",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "cierre",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "cierre",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "radar",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "radar",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "radar",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "radar",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "radar",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "radar",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "radar",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "radar",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    },
+    {
+      "tipo": "radar",
+      "esperado": true,
+      "antes": true,
+      "despues": true,
+      "antes_ok": true,
+      "despues_ok": true
+    },
+    {
+      "tipo": "radar",
+      "esperado": false,
+      "antes": true,
+      "despues": false,
+      "antes_ok": false,
+      "despues_ok": true
+    }
+  ],
+  "limite": "Banco sintético mecánico; no prueba mejora de memoria real ni de calidad conversacional."
+}

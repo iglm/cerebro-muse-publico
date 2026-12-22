@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-22T12:25:00-05:00",
-  "mision": "M-360",
-  "nota": "Versión pública sanitizada: método y enlaces, sin datos personales ni secretos.",
+  "actualizado": "2026-12-22T12:53:00-05:00",
+  "mision": "M-362",
+  "nota": "X estricto 12h con ampliación marcada; Claude/Muse se interpreta como ecosistema Claude/Agent Skills por las palabras clave, sin asumir que todo aplica a Muse.",
   "categorias": [
     "automatizacion_modelos",
     "codigo_abierto_skills",
@@ -26,7 +26,7 @@
         "comparación de modelo para automatización agéntica",
         "costo por tarea como métrica"
       ],
-      "metodo_uso": "No adoptar por anuncio; incluir en banco propio de tareas agente liviano propio midiendo éxito, costo total, latencia y errores.",
+      "metodo_uso": "No adoptar por anuncio; incluir en banco propio de tareas Chase midiendo éxito, costo total, latencia y errores.",
       "estado_aprendizaje": "registrado_no_verificado",
       "verificacion": "Publicación real capturada por recolector X; afirmación comercial sin enlace a benchmark en el texto.",
       "version": "DeepSeek v4.1 Flash 1214 según publicación"
@@ -44,7 +44,7 @@
         "intentar romper la aplicación antes de publicar",
         "compatibilidad declarada Claude Code, Codex y Cursor"
       ],
-      "metodo_uso": "Patrón ya asimilado en verificador agente liviano propio; no instalar Canary sin auditoría y confirmación.",
+      "metodo_uso": "Patrón ya asimilado en verificador Chase; no instalar Canary sin auditoría y confirmación.",
       "estado_aprendizaje": "asimilado_como_patron",
       "verificacion": "Publicación real; eficacia y precio no verificados de forma independiente.",
       "version": "sin versión pública en publicación"
@@ -61,7 +61,7 @@
         "video programado",
         "simulaciones y escenas 3D editables por datos/código"
       ],
-      "metodo_uso": "Idea para piezas educativas de el usuario: escena parametrizada y regenerable, verificando salida visual antes de publicar.",
+      "metodo_uso": "Idea para piezas educativas de la persona usuaria: escena parametrizada y regenerable, verificando salida visual antes de publicar.",
       "estado_aprendizaje": "registrado_para_probar",
       "verificacion": "Publicación real en español; afirmaciones de capacidad no probadas por nosotros.",
       "version": "Claude Opus 5.6 según publicación"
@@ -228,7 +228,7 @@
         "empaquetar salida de forma fija",
         "cobrar instalación y mantenimiento"
       ],
-      "metodo_uso": "Para el usuario: piloto con un procedimiento agro/editorial repetido, precio tras validar demanda; no copiar cifras ajenas.",
+      "metodo_uso": "Para la persona usuaria: piloto con un procedimiento agro/editorial repetido, precio tras validar demanda; no copiar cifras ajenas.",
       "estado_aprendizaje": "hipotesis_comercial",
       "verificacion": "Cifras de terceros autodeclaradas y no verificadas; el propio artículo lo advierte.",
       "version": "sin versión"
@@ -249,10 +249,29 @@
         "Daming-OS memoria/hooks CC BY-NC-SA",
         "operations-kit libro prevención y puerta cierre"
       ],
-      "metodo_uso": "No instalar los seis. Combinación mínima segura: patrones propios de caducidad/aprendizaje, piloto aislado prevention-ledger/closure-gate, find-skills solo lectura con telemetría apagada; Mem0 y Daming-OS fuera hasta medición y confirmación separada.",
-      "estado_aprendizaje": "investigado_pendiente_confirmacion",
+      "metodo_uso": "Instalado solo lo confirmado: skill propia caducidad-aprendizaje-muse, piloto aislado prevención/cierre y find-skills radar lectura telemetría apagada. Mem0 y Daming-OS fuera.",
+      "estado_aprendizaje": "combinacion_minima_instalada_m362",
       "verificacion": "FxTwitter y GitHub API 2026-12-22; lectura de README, licencias, manifiestos, hooks, telemetría y scripts clave; sin ejecutar código externo. Informe informes/2026-12-22-seis-proyectos-x.md.",
       "version": "Mem0 01e7109; memory-curator 8d5eeb0; active-learning 368da72; vercel skills 248fea6; Daming-OS 4c43aa4; operations-kit 9e5c8a0"
+    },
+    {
+      "id": "m362-combinacion-minima-segura",
+      "categoria": "verificacion_agentes",
+      "titulo": "Combinación mínima segura M-362 instalada y medida",
+      "enlace_original": "https://x.com/lwssfxhj/status/2135068206767415556",
+      "fecha_publicacion": "2026-12-22",
+      "ventana": "instalacion_confirmada",
+      "idioma": "es",
+      "funciones": [
+        "caducidad memoria con observación/papelera/confirmación",
+        "promoción skill tras 5 usos buenos y 2 mejoras",
+        "libro prevención y puerta cierre piloto",
+        "find-skills radar lectura telemetría apagada"
+      ],
+      "metodo_uso": "Skill ~/workspace/custom-skills/caducidad-aprendizaje-muse/SKILL.md; piloto ~/workspace/aprendizaje-muse/piloto-operaciones; banco datos/2026-12-22-m362-banco.json.",
+      "estado_aprendizaje": "instalado_piloto",
+      "verificacion": "5 tests unittest OK; banco sintético 50 casos antes 20/50 40% después 50/50 100%; límite: no prueba memoria real.",
+      "version": "M-362 2026-12-22"
     }
   ]
 }
