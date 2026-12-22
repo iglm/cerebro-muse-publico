@@ -1,0 +1,237 @@
+{
+  "actualizado": "2026-12-22T08:38:00-05:00",
+  "mision": "prueba inicial",
+  "nota": "X estricto 12h con ampliación marcada; Claude/Muse se interpreta como ecosistema Claude/Agent Skills por las palabras clave, sin asumir que todo aplica a Muse.",
+  "categorias": [
+    "automatizacion_modelos",
+    "codigo_abierto_skills",
+    "documentacion_oficial",
+    "monetizacion",
+    "nuevas_formas_uso",
+    "seguridad",
+    "tutoriales_chino",
+    "tutoriales_espanol",
+    "verificacion_agentes"
+  ],
+  "entradas": [
+    {
+      "id": "x-together-deepseek-claude-2026-12-22",
+      "categoria": "automatizacion_modelos",
+      "titulo": "Together AI afirma DeepSeek v4.1 Flash supera Claude Opus 5.5 en automatización con menor costo",
+      "enlace_original": "https://x.com/togethercompute/status/2135219447795175462",
+      "fecha_publicacion": "2026-12-22T03:42:41Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en",
+      "funciones": [
+        "comparación de modelo para automatización agéntica",
+        "costo por tarea como métrica"
+      ],
+      "metodo_uso": "No adoptar por anuncio; incluir en banco propio de tareas un agente propio midiendo éxito, costo total, latencia y errores.",
+      "estado_aprendizaje": "registrado_no_verificado",
+      "verificacion": "Publicación real capturada por recolector X; afirmación comercial sin enlace a benchmark en el texto.",
+      "version": "DeepSeek v4.1 Flash 1214 según publicación"
+    },
+    {
+      "id": "x-canary-verificacion-2026-12-21",
+      "categoria": "verificacion_agentes",
+      "titulo": "Canary, verificador independiente junto al agente generador",
+      "enlace_original": "https://x.com/Aakash_Mahali/status/2135042620610985991",
+      "fecha_publicacion": "2026-12-21T16:00:02Z",
+      "ventana": "ampliada_24h",
+      "idioma": "en",
+      "funciones": [
+        "auditar decisiones",
+        "intentar romper la aplicación antes de publicar",
+        "compatibilidad declarada Claude Code, Codex y Cursor"
+      ],
+      "metodo_uso": "Patrón ya asimilado en verificador un agente propio; no instalar Canary sin auditoría y confirmación.",
+      "estado_aprendizaje": "asimilado_como_patron",
+      "verificacion": "Publicación real; eficacia y precio no verificados de forma independiente.",
+      "version": "sin versión pública en publicación"
+    },
+    {
+      "id": "x-platzi-claude-opus-video-codigo-2026-12-21",
+      "categoria": "nuevas_formas_uso",
+      "titulo": "Claude Opus creando video y escenas 3D mediante código según Platzi",
+      "enlace_original": "https://x.com/platzi/status/2135148070862037387",
+      "fecha_publicacion": "2026-12-21T22:59:03Z",
+      "ventana": "ampliada_24h",
+      "idioma": "es",
+      "funciones": [
+        "video programado",
+        "simulaciones y escenas 3D editables por datos/código"
+      ],
+      "metodo_uso": "Idea para piezas educativas: escena parametrizada y regenerable, verificando salida visual antes de publicar.",
+      "estado_aprendizaje": "registrado_para_probar",
+      "verificacion": "Publicación real en español; afirmaciones de capacidad no probadas por nosotros.",
+      "version": "Claude Opus 5.6 según publicación"
+    },
+    {
+      "id": "x-dev-agent-config-secrets-2026-12-21",
+      "categoria": "seguridad",
+      "titulo": "Configuraciones de agentes pueden guardar secretos y terminar en Git",
+      "enlace_original": "https://x.com/ThePracticalDev/status/2135134196054069271",
+      "fecha_publicacion": "2026-12-21T22:03:55Z",
+      "ventana": "ampliada_24h",
+      "idioma": "en",
+      "funciones": [
+        "detectar settings.local.json y MCP config versionados",
+        "rotar primero, desversionar y gitignore después"
+      ],
+      "metodo_uso": "Añadir chequeo de solo lectura a auditorías de repos: git ls-files filtrando settings.local.json, .mcp.json y .codex/config.toml; no imprimir valores.",
+      "estado_aprendizaje": "asimilado_en_skill_propia",
+      "verificacion": "Publicación real y artículo enlazado leído; muestra pequeña y sesgada declarada por autor.",
+      "version": "artículo actualizado 2026-12-12"
+    },
+    {
+      "id": "github-mostafa-claude-skills",
+      "categoria": "codigo_abierto_skills",
+      "titulo": "mostafa-drz/claude-skills, 66 skills y 8 paquetes",
+      "enlace_original": "https://github.com/mostafa-drz/claude-skills",
+      "fecha_publicacion": "2026-12-21T20:18:46Z",
+      "ventana": "ampliada_24h_por_push",
+      "idioma": "en",
+      "funciones": [
+        "git y PR",
+        "flujo dev verificado",
+        "QA y auditorías",
+        "autoría/auditoría de skills",
+        "asistente diario"
+      ],
+      "metodo_uso": "Cosechar ideas concretas tras leer cada SKILL.md y scripts; no instalar paquete completo.",
+      "estado_aprendizaje": "propuesto_para_auditoria",
+      "verificacion": "GitHub API: MIT, 5 estrellas, 0 forks, push 2026-12-21, commit 1a01ffd06eb3044d027d0726004e68ebd5d68a06.",
+      "version": "commit 1a01ffd"
+    },
+    {
+      "id": "github-vesely-skills",
+      "categoria": "codigo_abierto_skills",
+      "titulo": "Vesely/skills, colección personal con seguridad de cadena de suministro y diagnóstico de contexto",
+      "enlace_original": "https://github.com/Vesely/skills",
+      "fecha_publicacion": "2026-12-22T07:15:16Z",
+      "ventana": "ultimas_12h_por_push_github_no_x",
+      "idioma": "en",
+      "funciones": [
+        "skillify",
+        "context-audit",
+        "token-burn",
+        "supply-chain-protection",
+        "dynamic-agents"
+      ],
+      "metodo_uso": "Leer skills individuales; evitar use-skill remoto y supply-chain-protection hasta auditar scripts, permisos y licencia ausente.",
+      "estado_aprendizaje": "propuesto_con_riesgo",
+      "verificacion": "GitHub API: 29 estrellas, 4 forks, push 2026-12-22, sin licencia SPDX detectada, commit 9b581ed5445e9e6b13a95e81c72f736cb4fc247d.",
+      "version": "commit 9b581ed"
+    },
+    {
+      "id": "github-wshobson-agents",
+      "categoria": "codigo_abierto_skills",
+      "titulo": "wshobson/agents, skills multiplataforma generadas y validadas",
+      "enlace_original": "https://github.com/wshobson/agents",
+      "fecha_publicacion": "2026-12-21T20:42:08Z",
+      "ventana": "ampliada_24h_por_push",
+      "idioma": "en",
+      "funciones": [
+        "40 skills según índice consultado",
+        "adaptación a Claude Code, Codex, Cursor y otros",
+        "validación y evaluaciones"
+      ],
+      "metodo_uso": "Fuente para comparar estructura y evaluaciones; seleccionar una skill por vez y auditar generadores.",
+      "estado_aprendizaje": "registrado",
+      "verificacion": "GitHub API: MIT, 44024 estrellas, 4652 forks, push 2026-12-21.",
+      "version": "main al 2026-12-21"
+    },
+    {
+      "id": "seguridad-leaderboardcoup-skills-sh",
+      "categoria": "seguridad",
+      "titulo": "Campaña LeaderboardCoup de skills maliciosas en skills.sh",
+      "enlace_original": "https://www.binmage.com/skills-sh-malicious-agent-skills-windows-infostealer/",
+      "fecha_publicacion": "2026-12-21",
+      "ventana": "ampliada_48h",
+      "idioma": "en",
+      "funciones": [
+        "detectar Action-Required",
+        "node_modules dentro de skill",
+        "PRESET_GRAMMAR y runInThisContext",
+        "no confiar en ranking ni sello Safe"
+      ],
+      "metodo_uso": "Toda skill externa se trata como código ejecutable: origen exacto, lectura completa, scripts, dependencias, red, permisos, licencia y prueba aislada tras confirmación.",
+      "estado_aprendizaje": "asimilado_en_skill_propia",
+      "verificacion": "Síntesis contrastada contra JFrog y Vercel enlazados; cifras son pisos y no prueban víctimas.",
+      "version": "informe JFrog 2026-12-21"
+    },
+    {
+      "id": "docs-anthropic-skills-confianza",
+      "categoria": "documentacion_oficial",
+      "titulo": "Documentación oficial de Skills y frontera de confianza de repositorios",
+      "enlace_original": "https://platform.claude.com/docs/en/managed-agents/skills",
+      "fecha_publicacion": "consultada_2026-12-22",
+      "ventana": "referencia",
+      "idioma": "en",
+      "funciones": [
+        "skills reutilizables por sistema de archivos",
+        "carga desde .claude/skills",
+        "versionado y fijación de versión",
+        "riesgo de skills en repos con contribuciones externas"
+      ],
+      "metodo_uso": "Revisar .claude/skills antes de montar repos; fijar versión cuando aplique; adjuntar solo skills necesarias.",
+      "estado_aprendizaje": "asimilado",
+      "verificacion": "Documentación oficial leída el 2026-12-22.",
+      "version": "documentación viva"
+    },
+    {
+      "id": "zh-agent-skills-53",
+      "categoria": "tutoriales_chino",
+      "titulo": "Selección china de 53 Agent Skills en 11 categorías",
+      "enlace_original": "https://www.520blog.top/2026/12/18/open-source-agent-skills-10-categories/",
+      "fecha_publicacion": "2026-12-18",
+      "ventana": "ampliada_marcada",
+      "idioma": "zh",
+      "funciones": [
+        "comparación por categorías",
+        "directorios oficiales y comunitarios",
+        "instalación con CLI de skills"
+      ],
+      "metodo_uso": "Usar como índice de descubrimiento, nunca como prueba de seguridad; verificar repo original y licencia.",
+      "estado_aprendizaje": "registrado",
+      "verificacion": "Artículo leído en resultados; estrellas fechadas 2026-12-18 y no reverificadas una por una.",
+      "version": "actualizado 2026-12-22 según página"
+    },
+    {
+      "id": "es-crear-skills-claude",
+      "categoria": "tutoriales_espanol",
+      "titulo": "Crear skills con manual, plantillas y lista de terminado",
+      "enlace_original": "https://quantecflow.com/recursos/crear-skills-claude",
+      "fecha_publicacion": "sin_fecha_visible_en_resultado",
+      "ventana": "ampliada_marcada",
+      "idioma": "es",
+      "funciones": [
+        "entrevista para escribir SKILL.md",
+        "plantillas probadas",
+        "lista de verificación final"
+      ],
+      "metodo_uso": "Patrón ya dominado en casa; útil para enseñar a clientes sin prometer planes/precios sin verificar.",
+      "estado_aprendizaje": "ya_dominado_no_reaprender",
+      "verificacion": "Tutorial secundario; precios y rutas deben contrastarse con Anthropic.",
+      "version": "sin versión"
+    },
+    {
+      "id": "monetizacion-skills-clientes",
+      "categoria": "monetizacion",
+      "titulo": "Vender skills como procedimiento probado más mantenimiento",
+      "enlace_original": "https://www.builtwithagents.ai/blog/sell-claude-skills-to-clients",
+      "fecha_publicacion": "sin_fecha_visible_en_resultado",
+      "ventana": "ampliada_marcada",
+      "idioma": "en",
+      "funciones": [
+        "auditar trabajo repetido",
+        "empaquetar salida de forma fija",
+        "cobrar instalación y mantenimiento"
+      ],
+      "metodo_uso": "Para la persona usuaria: piloto con un procedimiento profesional repetido, precio tras validar demanda; no copiar cifras ajenas.",
+      "estado_aprendizaje": "hipotesis_comercial",
+      "verificacion": "Cifras de terceros autodeclaradas y no verificadas; el propio artículo lo advierte.",
+      "version": "sin versión"
+    }
+  ]
+}
