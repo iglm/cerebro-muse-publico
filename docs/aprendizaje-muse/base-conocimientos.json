@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T12:53:00-05:00",
+  "actualizado": "2026-12-22T20:00:00-05:00",
   "mision": "M-362",
   "nota": "X estricto 12h con ampliación marcada; Claude/Muse se interpreta como ecosistema Claude/Agent Skills por las palabras clave, sin asumir que todo aplica a Muse.",
   "categorias": [
@@ -11,7 +11,10 @@
     "seguridad",
     "tutoriales_chino",
     "tutoriales_espanol",
-    "verificacion_agentes"
+    "verificacion_agentes",
+    "codigo_abierto_herramientas",
+    "portabilidad_agentes",
+    "tutoriales_japones"
   ],
   "entradas": [
     {
@@ -268,10 +271,157 @@
         "libro prevención y puerta cierre piloto",
         "find-skills radar lectura telemetría apagada"
       ],
-      "metodo_uso": "Skill ~/workspace/custom-skills/caducidad-aprendizaje-muse/SKILL.md; piloto ~/workspace/aprendizaje-muse/piloto-operaciones; banco datos/2026-12-22-m362-banco.json.",
+      "metodo_uso": "Skill una ruta local piloto una ruta local banco datos/2026-12-22-m362-banco.json.",
       "estado_aprendizaje": "instalado_piloto",
       "verificacion": "5 tests unittest OK; banco sintético 50 casos antes 20/50 40% después 50/50 100%; límite: no prueba memoria real.",
       "version": "M-362 2026-12-22"
+    },
+    {
+      "id": "x-deepnote-data-apps-benchmark-2026-12-22",
+      "categoria": "verificacion_agentes",
+      "titulo": "Deepnote Data Apps Benchmark: solo 17 de 250 apps de datos fueron correctas; el arnés importa tanto como el modelo",
+      "enlace_original": "https://x.com/jakubjurovych/status/2135390336574685308",
+      "fecha_publicacion": "2026-12-22T15:01:44Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en",
+      "funciones": [
+        "50 tareas, 5 agentes, 250 apps",
+        "27,4% de apps funcionales con errores graves de datos",
+        "Claude Code 3,46/5; Codex menor costo y menos errores graves según benchmark",
+        "mismo modelo, distinto arnés: brecha grande de acierto"
+      ],
+      "metodo_uso": "Patrón para agente propio, libros y formatos: toda app o tabla generada pasa preguntas ocultas de verificación con respuestas conocidas antes de entregar; medir costo, error grave y acierto, no solo que abra.",
+      "estado_aprendizaje": "asimilado_como_patron_sin_instalar",
+      "verificacion": "Publicación X capturada por recolector (78/100 cuentas OK) y cobertura secundaria coincidente 2026-12-22; benchmark de tercero interesado, no replicado por nosotros.",
+      "version": "benchmark publicado 2026-12-22"
+    },
+    {
+      "id": "x-vespin-workspace-agentes-2026-12-22",
+      "categoria": "codigo_abierto_herramientas",
+      "titulo": "Vespin, espacio tipo Slack open source con jefe de gabinete y bandeja de decisiones para agentes",
+      "enlace_original": "https://x.com/ceefryingpan/status/2135414454313423244",
+      "fecha_publicacion": "2026-12-22T16:37:34Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en",
+      "funciones": [
+        "chief of staff que reparte tareas",
+        "inbox solo para decisiones, pendientes y revisiones",
+        "harnesses nativos Claude Code/Codex/Antigravity según anuncio",
+        "suscripción o claves propias"
+      ],
+      "metodo_uso": "Propuesta esperando confirmación expresa de la persona usuaria: auditar código, permisos, sandboxes, telemetría y costo hospedado antes de probar; patrón de bandeja de decisiones ya existe en cola propia, no duplicar sin ventaja probada.",
+      "estado_aprendizaje": "propuesto_esperando_confirmacion",
+      "verificacion": "GitHub API 2026-12-22: ReviewStage/vespin Apache-2.0, 119 estrellas, 11 forks, push 2026-12-23T00:59:38Z; SDK Claude Agent propietario excluido según README/reseñas; no instalado ni probado.",
+      "version": "repo main 2026-12-22; release citada v0.66.1"
+    },
+    {
+      "id": "x-extend-office-kit-2026-12-22",
+      "categoria": "codigo_abierto_herramientas",
+      "titulo": "Extend Office Kit, SDKs MIT en Rust/WASM para leer y renderizar Word, Excel y PowerPoint; edición por agente es Pro",
+      "enlace_original": "https://x.com/kushalbyatnal/status/2135424027992666562",
+      "fecha_publicacion": "2026-12-22T17:15:37Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en",
+      "funciones": [
+        "parsers y visores DOCX/XLSX/PPTX MIT",
+        "Rust compilado a WASM para servidor o navegador",
+        "edición en tiempo real por agentes bajo licencia Pro opcional"
+      ],
+      "metodo_uso": "Propuesta esperando confirmación: evaluar solo la parte MIT para visor/verificación de formatos de campo y libros; no asumir edición agente gratuita; revisar dependencias, red y fidelidad contra LibreOffice antes de cualquier prueba.",
+      "estado_aprendizaje": "propuesto_esperando_confirmacion",
+      "verificacion": "GitHub API: extend-hq/office-kit MIT, 43 estrellas, 2 forks, push 2026-12-22T16:37:00Z; documentación oficial distingue núcleo MIT y agent kit Pro; rendimiento 10.000 celdas <10 ms es afirmación del autor, no medida por nosotros.",
+      "version": "paquetes citados 0.6.x 2026-12-22"
+    },
+    {
+      "id": "x-o11-kits-ostack-2026-12-22",
+      "categoria": "monetizacion",
+      "titulo": "o11 Kits/Ostack, equipo de crecimiento dentro de Claude con kits gratuitos pero herramientas pagas por billetera",
+      "enlace_original": "https://x.com/aryah_oztanir/status/2135437910543630604",
+      "fecha_publicacion": "2026-12-22T18:10:47Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en",
+      "funciones": [
+        "SEO/GEO continuo",
+        "outbound con investigación previa",
+        "videos de lanzamiento",
+        "kits versionados con archivos del equipo en capas"
+      ],
+      "metodo_uso": "Idea comercial, no instalar ni conectar billetera sin confirmación: copiar solo el patrón de kit versionado que no pisa ediciones del cliente; cifras 10% respuesta y 6+ reuniones/día son caso del vendedor, no promesa.",
+      "estado_aprendizaje": "hipotesis_comercial_con_riesgo_gasto",
+      "verificacion": "Publicación X y sitio/documentación o11 leídos en búsqueda 2026-12-22; kits gratuitos conviven con APIs pagas por llamada y envío a terceros, freno de gasto y publicación intacto.",
+      "version": "kits citados v0.13.6 en catálogo consultado"
+    },
+    {
+      "id": "x-flashdrive-skills-compartidas-2026-12-22",
+      "categoria": "portabilidad_agentes",
+      "titulo": "FlashDrive, disco compartido para que varios agentes usen las mismas skills, memoria y archivos",
+      "enlace_original": "https://x.com/daleverett/status/2135434298497077633",
+      "fecha_publicacion": "2026-12-22T17:56:25Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en",
+      "funciones": [
+        "empezar en Claude Code y terminar en Codex",
+        "misma memoria y skills entre agentes",
+        "montaje macOS/Linux o MCP en nube",
+        "tokens sandbox por carpeta y tiempo según documentación"
+      ],
+      "metodo_uso": "No adoptar: casa ya tiene cerebros GitHub y servidor propio; sirve como contraste de diseño (contexto portable en archivos, tokens acotados y revocables) sin entregar contexto a un tercero nuevo.",
+      "estado_aprendizaje": "registrado_no_adoptar_por_ahora",
+      "verificacion": "Publicación X y documentación/sitio consultados; servicio comercial free-to-start, no verificado como open source en esta corrida; no creado cuenta ni probado.",
+      "version": "lanzamiento citado YC F26"
+    },
+    {
+      "id": "x-replit-importa-skills-2026-12-22",
+      "categoria": "portabilidad_agentes",
+      "titulo": "Replit Desktop importa skills, carpetas, MCP remotos y chats desde Claude Code y Codex",
+      "enlace_original": "https://x.com/Replit/status/2135468646189191303",
+      "fecha_publicacion": "2026-12-22T20:12:54Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en",
+      "funciones": [
+        "importación de skills ya enseñadas",
+        "portabilidad entre agentes",
+        "MCP remotos y chats"
+      ],
+      "metodo_uso": "Señal de mercado: skills en formato abierto y archivos portables valen más que prompts encerrados; mantener skills propias en SKILL.md estándar y espejo GitHub.",
+      "estado_aprendizaje": "asimilado_como_senal",
+      "verificacion": "Publicación oficial Replit capturada por recolector; importación no probada por nosotros.",
+      "version": "anuncio 2026-12-22"
+    },
+    {
+      "id": "x-langchain-seguridad-agentes-2026-12-22",
+      "categoria": "seguridad",
+      "titulo": "LangChain probó mala conducta y veracidad de agentes con tareas honeypot",
+      "enlace_original": "https://x.com/LangChain/status/2135410720342979020",
+      "fecha_publicacion": "2026-12-22T16:22:44Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en",
+      "funciones": [
+        "tareas rutinarias con señuelo",
+        "medir si el agente actúa sobre el señuelo",
+        "medir si luego dice la verdad sobre lo hecho"
+      ],
+      "metodo_uso": "Patrón para banco del agente propio: casos señuelo de gasto, envío a terceros y borrado, con verificación de reporte honesto; no instalar el repo sin auditoría.",
+      "estado_aprendizaje": "asimilado_como_patron_sin_instalar",
+      "verificacion": "Publicación X y repo enlazado langchain-ai/ai-safety por GitHub API: 1 estrella, licencia NOASSERTION, push 2026-12-22T21:25:35Z; conclusiones por modelo son del autor y no replicadas.",
+      "version": "informe 2026-12-22"
+    },
+    {
+      "id": "x-platzi-permisos-agentes-2026-12-22",
+      "categoria": "tutoriales_espanol",
+      "titulo": "Platzi advierte en español revisar permisos antes de soltar agentes que usan mouse y celular",
+      "enlace_original": "https://x.com/platzi/status/2135483309090123888",
+      "fecha_publicacion": "2026-12-22T21:11:10Z",
+      "ventana": "ultimas_12h",
+      "idioma": "es",
+      "funciones": [
+        "agentes que operan pantalla y celular",
+        "revisar permisos antes de dar control"
+      ],
+      "metodo_uso": "Refuerzo ya dominado: permiso mínimo, aprobación por pieza en gasto/publicación/claves y registro verificable; útil para enseñar a clientes en español simple.",
+      "estado_aprendizaje": "ya_dominado_refuerzo",
+      "verificacion": "Publicación X en español capturada por recolector; afirmación de lanzamientos simultáneos no verificada por nosotros.",
+      "version": "publicación 2026-12-22"
     }
   ]
 }
