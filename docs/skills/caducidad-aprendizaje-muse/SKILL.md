@@ -9,10 +9,10 @@ Skill propia de la casa, creada 2026-12-22 tras M-360/M-362. Inspiración de pat
 
 ## Caducidad segura
 1. Clasifica cada entrada como vigente, observar, papelera o borrar_con_confirmacion.
-2. Marca caducidad solo con evidencia: fecha vencida, fuente nueva que reemplaza, decisión posterior de la persona usuaria o contradicción verificada.
+2. Marca caducidad solo con evidencia: fecha vencida, fuente nueva que reemplaza, decisión posterior de Lucas o contradicción verificada.
 3. Observación: 7 días sin usar como verdad principal, dejando nota de por qué se duda.
 4. Papelera: otros 7 días fuera del índice activo, recuperable.
-5. Borrado: solo con confirmación expresa de la persona usuaria; nunca borrar recuerdos, caso privado, salud, derecho ni única copia por esta skill.
+5. Borrado: solo con confirmación expresa de Lucas; nunca borrar recuerdos, caso Luisa, salud, derecho ni única copia por esta skill.
 6. Conflicto viejo/nuevo: gana la evidencia más reciente y específica; el viejo queda marcado reemplazado, no mezclado.
 
 ## Aprendizaje y promoción a skill
@@ -29,4 +29,4 @@ Skill propia de la casa, creada 2026-12-22 tras M-360/M-362. Inspiración de pat
 - Ranking, instalaciones y sellos no prueban seguridad.
 
 ## Cierre
-Usa el piloto aislado en ~/workspace/aprendizaje-muse/piloto-operaciones para misiones M/L o repetidas: libro de prevención antes, puerta de cierre después. No aplicarlo como burocracia a tareas pequeñas.
+Usa el piloto aislado en [ruta interna omitida] para misiones M/L o repetidas: libro de prevención antes, puerta de cierre después. No aplicarlo como burocracia a tareas pequeñas.
