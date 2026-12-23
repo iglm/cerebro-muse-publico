@@ -1,0 +1,53 @@
+{
+  "version_capacidad": "1.0.0",
+  "entradas": [
+    {
+      "id": "C-001",
+      "titulo": "Hoja diaria única por delta",
+      "estado": "adoptada",
+      "motivo": "Adoptada tras auditoría; evita repetir listas conocidas"
+    },
+    {
+      "id": "C-002",
+      "titulo": "Contador de compactaciones con relevo de cinco campos",
+      "estado": "adoptada",
+      "motivo": "Adoptada tras auditoría; rotación visible antes de perder contexto"
+    },
+    {
+      "id": "C-003",
+      "titulo": "Simulacro periódico de restauración",
+      "estado": "adoptada",
+      "motivo": "Adoptada tras auditoría; respaldar sin probar restauración no prueba nada"
+    },
+    {
+      "id": "C-004",
+      "titulo": "Lista única de carencias con versión de capacidad",
+      "estado": "adoptada",
+      "motivo": "Adoptada tras auditoría; rechazos con motivo no se reproponen"
+    },
+    {
+      "id": "C-005",
+      "titulo": "Rotación de cuotas o cuentas gratuitas",
+      "estado": "rechazada",
+      "motivo": "Evadir límites o cosechar cuentas choca con frenos de seguridad"
+    },
+    {
+      "id": "C-006",
+      "titulo": "IP residencial y navegador persistente alineado",
+      "estado": "rechazada",
+      "motivo": "Puede parecer evasión de controles; no rotar cuentas ni claves"
+    },
+    {
+      "id": "C-007",
+      "titulo": "Correo temporal para cuentas o códigos de terceros",
+      "estado": "rechazada",
+      "motivo": "Solo tendría sentido probando aplicaciones propias"
+    },
+    {
+      "id": "C-008",
+      "titulo": "Voz externa gratuita para videos",
+      "estado": "rechazada",
+      "motivo": "Videos nuevos usan voz nativa del asistente salvo orden por pieza"
+    }
+  ]
+}
