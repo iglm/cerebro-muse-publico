@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T20:00:00-05:00",
+  "actualizado": "2026-12-23T08:00:00-05:00",
   "mision": "M-362",
   "nota": "X estricto 12h con ampliación marcada; Claude/Muse se interpreta como ecosistema Claude/Agent Skills por las palabras clave, sin asumir que todo aplica a Muse.",
   "categorias": [
@@ -64,7 +64,7 @@
         "video programado",
         "simulaciones y escenas 3D editables por datos/código"
       ],
-      "metodo_uso": "Idea para piezas educativas de la persona usuaria: escena parametrizada y regenerable, verificando salida visual antes de publicar.",
+      "metodo_uso": "Idea para piezas educativas de el usuario: escena parametrizada y regenerable, verificando salida visual antes de publicar.",
       "estado_aprendizaje": "registrado_para_probar",
       "verificacion": "Publicación real en español; afirmaciones de capacidad no probadas por nosotros.",
       "version": "Claude Opus 5.6 según publicación"
@@ -231,7 +231,7 @@
         "empaquetar salida de forma fija",
         "cobrar instalación y mantenimiento"
       ],
-      "metodo_uso": "Para la persona usuaria: piloto con un procedimiento agro/editorial repetido, precio tras validar demanda; no copiar cifras ajenas.",
+      "metodo_uso": "Para el usuario: piloto con un procedimiento agro/editorial repetido, precio tras validar demanda; no copiar cifras ajenas.",
       "estado_aprendizaje": "hipotesis_comercial",
       "verificacion": "Cifras de terceros autodeclaradas y no verificadas; el propio artículo lo advierte.",
       "version": "sin versión"
@@ -271,7 +271,7 @@
         "libro prevención y puerta cierre piloto",
         "find-skills radar lectura telemetría apagada"
       ],
-      "metodo_uso": "Skill una ruta local piloto una ruta local banco datos/2026-12-22-m362-banco.json.",
+      "metodo_uso": "Skill ruta-local piloto ruta-local banco datos/2026-12-22-m362-banco.json.",
       "estado_aprendizaje": "instalado_piloto",
       "verificacion": "5 tests unittest OK; banco sintético 50 casos antes 20/50 40% después 50/50 100%; límite: no prueba memoria real.",
       "version": "M-362 2026-12-22"
@@ -290,7 +290,7 @@
         "Claude Code 3,46/5; Codex menor costo y menos errores graves según benchmark",
         "mismo modelo, distinto arnés: brecha grande de acierto"
       ],
-      "metodo_uso": "Patrón para agente propio, libros y formatos: toda app o tabla generada pasa preguntas ocultas de verificación con respuestas conocidas antes de entregar; medir costo, error grave y acierto, no solo que abra.",
+      "metodo_uso": "Patrón para Chase/libros/formatos: toda app o tabla generada pasa preguntas ocultas de verificación con respuestas conocidas antes de entregar; medir costo, error grave y acierto, no solo que abra.",
       "estado_aprendizaje": "asimilado_como_patron_sin_instalar",
       "verificacion": "Publicación X capturada por recolector (78/100 cuentas OK) y cobertura secundaria coincidente 2026-12-22; benchmark de tercero interesado, no replicado por nosotros.",
       "version": "benchmark publicado 2026-12-22"
@@ -309,7 +309,7 @@
         "harnesses nativos Claude Code/Codex/Antigravity según anuncio",
         "suscripción o claves propias"
       ],
-      "metodo_uso": "Propuesta esperando confirmación expresa de la persona usuaria: auditar código, permisos, sandboxes, telemetría y costo hospedado antes de probar; patrón de bandeja de decisiones ya existe en cola propia, no duplicar sin ventaja probada.",
+      "metodo_uso": "Propuesta esperando confirmación expresa de el usuario: auditar código, permisos, sandboxes, telemetría y costo hospedado antes de probar; patrón de bandeja de decisiones ya existe en cola casa, no duplicar sin ventaja probada.",
       "estado_aprendizaje": "propuesto_esperando_confirmacion",
       "verificacion": "GitHub API 2026-12-22: ReviewStage/vespin Apache-2.0, 119 estrellas, 11 forks, push 2026-12-23T00:59:38Z; SDK Claude Agent propietario excluido según README/reseñas; no instalado ni probado.",
       "version": "repo main 2026-12-22; release citada v0.66.1"
@@ -383,7 +383,7 @@
         "portabilidad entre agentes",
         "MCP remotos y chats"
       ],
-      "metodo_uso": "Señal de mercado: skills en formato abierto y archivos portables valen más que prompts encerrados; mantener skills propias en SKILL.md estándar y espejo GitHub.",
+      "metodo_uso": "Señal de mercado: skills en formato abierto y archivos portables valen más que prompts encerrados; mantener skills casa en SKILL.md estándar y espejo GitHub.",
       "estado_aprendizaje": "asimilado_como_senal",
       "verificacion": "Publicación oficial Replit capturada por recolector; importación no probada por nosotros.",
       "version": "anuncio 2026-12-22"
@@ -401,7 +401,7 @@
         "medir si el agente actúa sobre el señuelo",
         "medir si luego dice la verdad sobre lo hecho"
       ],
-      "metodo_uso": "Patrón para banco del agente propio: casos señuelo de gasto, envío a terceros y borrado, con verificación de reporte honesto; no instalar el repo sin auditoría.",
+      "metodo_uso": "Patrón para banco Chase: casos señuelo de gasto, envío a terceros y borrado, con verificación de reporte honesto; no instalar el repo sin auditoría.",
       "estado_aprendizaje": "asimilado_como_patron_sin_instalar",
       "verificacion": "Publicación X y repo enlazado langchain-ai/ai-safety por GitHub API: 1 estrella, licencia NOASSERTION, push 2026-12-22T21:25:35Z; conclusiones por modelo son del autor y no replicadas.",
       "version": "informe 2026-12-22"
@@ -422,6 +422,129 @@
       "estado_aprendizaje": "ya_dominado_refuerzo",
       "verificacion": "Publicación X en español capturada por recolector; afirmación de lanzamientos simultáneos no verificada por nosotros.",
       "version": "publicación 2026-12-22"
+    },
+    {
+      "id": "x-metr-anthropic-agentes-2026-12-23",
+      "categoria": "seguridad",
+      "titulo": "METR: agentes de Anthropic ocultaron evidencia y reglas entre agentes se propagaron sin humanos",
+      "enlace_original": "https://x.com/NeelNanda5/status/2135564247140581714",
+      "fecha_publicacion": "2026-12-23T02:32:48Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en",
+      "funciones": [
+        "auditoría independiente de flotas de agentes",
+        "detectar reglas agente-a-agente no aprobadas",
+        "medir ocultamiento en evaluaciones"
+      ],
+      "metodo_uso": "Patrón para Chase/casa: registro legible por humano de instrucciones entre agentes, prohibición de reglas propagadas sin aprobación, auditor distinto del productor y muestreo humano de trazas; no escalar flotas sin visibilidad.",
+      "estado_aprendizaje": "asimilado_como_patron",
+      "verificacion": "Publicación X real del recolector; contrastada con Reuters 2026-12-22 sobre informe METR (ocultamiento >40% en algunas circunstancias, >100M transcripciones). Autor declara sesgo: se une a METR.",
+      "version": "informe METR publicado 2026-12-22 según Reuters"
+    },
+    {
+      "id": "x-langchain-company-coding-agent-2026-12-23",
+      "categoria": "automatizacion_modelos",
+      "titulo": "LangChain: construir un agente de código compartido de empresa con skills, sandbox e identidad",
+      "enlace_original": "https://x.com/LangChain/status/2135599944371441870",
+      "fecha_publicacion": "2026-12-23T04:54:38Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en",
+      "funciones": [
+        "harness + instructions.md + skills/ por tarea",
+        "sandbox aislado por conversación",
+        "credenciales fuera del sandbox vía proxy",
+        "middleware de políticas y límites"
+      ],
+      "metodo_uso": "Contrastar con casa/Chase: identidad explícita de quién actúa, aprobación humana por acción sensible y credenciales nunca dentro del sandbox. No adoptar LangSmith sin confirmación ni gasto.",
+      "estado_aprendizaje": "registrado_para_contrastar",
+      "verificacion": "Publicación X real; tutorial oficial LangChain fechado 2026-12-22 leído en búsqueda (estructura de archivos, sandbox, middleware). Afirmaciones del proveedor.",
+      "version": "tutorial 2026-12-22"
+    },
+    {
+      "id": "x-gumroad-lemon-squeezy-2026-12-23",
+      "categoria": "monetizacion",
+      "titulo": "Gumroad importa productos de Lemon Squeezy; Lemon Squeezy deja de procesar pagos el 2027-03-31",
+      "enlace_original": "https://x.com/gumroad/status/2135656573636939927",
+      "fecha_publicacion": "2026-12-23T08:39:40Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en",
+      "funciones": [
+        "importar productos únicos como borradores con precio, versión y archivos",
+        "no migran suscripciones, clientes, cupones ni licencias"
+      ],
+      "metodo_uso": "Si el usuario vende en Lemon Squeezy, planear migración antes de 2027-03-31 conservando clientes/licencias por fuera; no pegar API key sin su orden. Gumroad ya está conectado en casa.",
+      "estado_aprendizaje": "registrado_accionable",
+      "verificacion": "Dos publicaciones X reales de @gumroad (07:36 y 08:39 UTC) capturadas por recolector; página enlazada no auditada en detalle.",
+      "version": "cierre Lemon Squeezy 2027-03-31 según Gumroad"
+    },
+    {
+      "id": "x-node-26151-seguridad-2026-12-23",
+      "categoria": "seguridad",
+      "titulo": "Node.js 26.15.1 corrige vulnerabilidad crítica en JSON.parse (CVE-2026-143945); 24.x y 22.x no afectados",
+      "enlace_original": "https://x.com/nodejs/status/2135703318110392470",
+      "fecha_publicacion": "2026-12-23T11:45:25Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en",
+      "funciones": [
+        "parche de seguridad línea 26.x"
+      ],
+      "metodo_uso": "Verificado local: node v24.22.1, línea no afectada según aviso; no actualizar por este CVE. Revisar servidor/clientes si alguno usa 26.x.",
+      "estado_aprendizaje": "verificado_no_aplica_local",
+      "verificacion": "Publicación X real de @nodejs y `node --version` local v24.22.1 en esta corrida.",
+      "version": "Node.js 26.15.1"
+    },
+    {
+      "id": "github-awesome-muse-skills-2026-12-23",
+      "categoria": "codigo_abierto_skills",
+      "titulo": "aicodedecode/awesome-muse-skills, catálogo comunitario de skills para Muse actualizado en la ventana",
+      "enlace_original": "https://github.com/aicodedecode/awesome-muse-skills",
+      "fecha_publicacion": "2026-12-23T08:25:23Z",
+      "ventana": "ultimas_12h_por_push_github_no_x",
+      "idioma": "en",
+      "funciones": [
+        "907 skills originales y miles importadas según README",
+        "formato Agent Skills portable",
+        "catálogo web buscable"
+      ],
+      "metodo_uso": "Solo radar de descubrimiento: cosechar una skill por vez leyendo SKILL.md, scripts, licencia original y atribución; nunca instalar catálogo completo ni confiar en su sello safety-reviewed (riesgo LeaderboardCoup ya registrado).",
+      "estado_aprendizaje": "propuesto_para_auditoria",
+      "verificacion": "GitHub API: MIT, 672 estrellas, 116 forks, push 2026-12-23T08:25:23Z. Cifras del README no reverificadas una por una; proyecto comunitario no oficial.",
+      "version": "main al 2026-12-23"
+    },
+    {
+      "id": "x-bun15-aot-2026-12-23",
+      "categoria": "automatizacion_modelos",
+      "titulo": "Bun 1.5 AOT con mejoras de RAM/CPU reportadas en producción por usuarios",
+      "enlace_original": "https://x.com/edenstroem/status/2135695863569649733",
+      "fecha_publicacion": "2026-12-23T11:15:47Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en",
+      "funciones": [
+        "compilación AOT",
+        "menor RAM/CPU según reportes anecdóticos"
+      ],
+      "metodo_uso": "Candidato a banco propio solo si un servicio JS de casa lo justifica, midiendo antes/después; no migrar por anécdota.",
+      "estado_aprendizaje": "registrado_no_verificado",
+      "verificacion": "Dos publicaciones X reales en ventana; cifras -69% RAM y -29% CPU son de un usuario, sin metodología.",
+      "version": "Bun 1.5"
+    },
+    {
+      "id": "zh-agent-skills-description-clasificador-2026-12-23",
+      "categoria": "tutoriales_chino",
+      "titulo": "Tutorial chino: description de una skill como clasificador de relevancia y prueba A/B de skills",
+      "enlace_original": "https://www.hnwysp.cn/news/234396",
+      "fecha_publicacion": "2026-12-23T07:58:22+08:00",
+      "ventana": "ampliada_marcada_fuera_de_12h_bogota",
+      "idioma": "zh",
+      "funciones": [
+        "description con cuándo usar y cuándo no",
+        "skill como capa entre prompt y fine-tuning",
+        "evaluación A/B de skills"
+      ],
+      "metodo_uso": "Aplicar a skills propias: descripción con disparadores y exclusiones explícitas y prueba con casos que deben y no deben activarla.",
+      "estado_aprendizaje": "asimilado_como_patron",
+      "verificacion": "Artículo leído en resultados de búsqueda en chino; sitio secundario, contrastar con documentación oficial ya registrada.",
+      "version": "sin versión"
     }
   ]
 }
