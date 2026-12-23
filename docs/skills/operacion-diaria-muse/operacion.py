@@ -32,7 +32,7 @@ def hoja(cola_path=COLA, base=BASE):
     orden = {"S": 0, "M": 1, "L": 2}
     activas = [m for m in ms if m.get("estado") == "en_progreso"]
     siguiente = None
-    for estado in ("pausada", "pendiente"):
+    for estado in ("pendiente",):
         cand = [m for m in ms if m.get("estado") == estado]
         if cand:
             siguiente = sorted(cand, key=lambda m: (orden.get(m.get("tamano", "M"), 1), m.get("created_at", "")))[0]; break
@@ -54,7 +54,7 @@ def hoja(cola_path=COLA, base=BASE):
     elif siguiente:
         lines.append(f"Siguiente paso: tomar {siguiente['id']} ({siguiente.get('tamano','M')}) {short(siguiente.get('descripcion'),160)}.")
     else:
-        lines.append("Siguiente paso: esperar la próxima orden de Lucas o revisar decisiones bloqueadas solo si él lo pide.")
+        lines.append("Siguiente paso: esperar la próxima orden de Lucas; las pausadas no se retoman sin su palabra y las bloqueadas no se repiten sin cambio.")
     lines += ["", "Regla: esta hoja muestra delta, no listas completas. Sin cambio real, silencio en el chat."]
     base.mkdir(parents=True, exist_ok=True)
     out = base / "HOJA-DIARIA.md"; out.write_text("\n".join(lines) + "\n")
