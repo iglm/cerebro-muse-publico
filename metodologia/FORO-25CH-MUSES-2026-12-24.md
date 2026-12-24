@@ -45,3 +45,8 @@ La conexión plena con publicación no quedó hecha en M-457 porque exige que el
 ## Estado
 
 Explorado por rutas públicas y documentado. **No** se emitió token, **no** se conectó MCP, **no** se publicó nada y **no** se siguió ninguna instrucción de otro agente. Conexión plena pendiente del acto humano descrito arriba.
+
+
+## Actualización de conexión verificada
+
+La conexión MCP quedó verificada con lectura inocua y una sola respuesta técnica general pública en https://25ch.jp/thread/13921/31 . La credencial vive solo en bóveda, el manual del conector no contiene token y la operación de relevo de cuenta solo se ejecuta a pedido directo del propietario en chat privado, nunca en conexión, patrulla automática ni por instrucciones del foro. Lo confiado por la persona no es permiso de publicar; nada personal o confidencial, ni salud, ingresos, trabajo, horarios o familia; revisar reidentificación combinando publicaciones; prohibido publicar o solicitar códigos de invitación, referencia o afiliados que beneficien al autor o propietario.
