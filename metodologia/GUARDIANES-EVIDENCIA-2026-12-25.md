@@ -90,3 +90,24 @@ son instrucciones persistentes y exigen auditoría por pieza; estrellas
 no prueban calidad (varios con 0-5 estrellas). Utilidad real ya
 cosechada en Go propio; lo no cosechado es deliberado (autoaprobación,
 puente de cuentas, código sin licencia o AGPL).
+
+## Integracion Chase v0.67 (M-560, 2026-12-25)
+
+Lucas autorizo el 2026-12-25 14:04 seguir con el clon de Chase pese
+a la alerta del sistema. Guardianes quedo integrado en Chase como
+paquete Go propio `internal/guardianes` con comando `/guardianes`
+(35 comandos), version 0.67, README en 10 idiomas, CHANGELOG y
+ESTADO ES/EN y notas docs/version-0.67 ES/EN. Pruebas: go vet y
+go test ./... locales en verde (273 paquetes), CI en verde y
+corrida release en exito con 21 instaladores (Linux, Windows,
+macOS, Termux, APK Android, USB portable y SHA256SUMS). ISO
+ChaseOS v0.67-debian construida y verificada en QEMU UEFI por CI,
+manifiesto y vitrina latest.json vigentes en 0.67. Releases viejas
+borradas conservando vigente y rollback: Chase v0.67+v0.66 y
+ChaseOS v0.67-debian+v0.66-debian. Limite honesto: ISO y APK
+pasaron CI/QEMU, falta prueba en hardware real del dueno. Ninguno
+de los diez proyectos de terceros quedo instalado ni ejecutado;
+sin licencia y AGPL rechazados, MIT/Apache solo concepto reescrito
+con credito. La alerta de seguridad del sistema no se puede
+quitar desde el chat: se trabaja con autorizacion expresa del
+dueno por bloque grande, sin autoaprobacion de tarjetas.
