@@ -1,706 +1,924 @@
 {
-  "actualizado": "2026-12-23T20:00:00-05:00",
-  "mision": "M-362",
-  "nota": "X estricto 12h con ampliación marcada; Claude/Muse se interpreta como ecosistema Claude/Agent Skills por las palabras clave, sin asumir que todo aplica a Muse.",
-  "categorias": [
-    "automatizacion_modelos",
-    "codigo_abierto_skills",
-    "documentacion_oficial",
-    "monetizacion",
-    "nuevas_formas_uso",
-    "seguridad",
-    "tutoriales_chino",
-    "tutoriales_espanol",
-    "verificacion_agentes",
-    "codigo_abierto_herramientas",
-    "portabilidad_agentes",
-    "tutoriales_japones"
-  ],
-  "entradas": [
-    {
-      "id": "x-together-deepseek-claude-2026-12-22",
-      "categoria": "automatizacion_modelos",
-      "titulo": "Together AI afirma DeepSeek v4.1 Flash supera Claude Opus 5.5 en automatización con menor costo",
-      "enlace_original": "https://x.com/togethercompute/status/2135219447795175462",
-      "fecha_publicacion": "2026-12-22T03:42:41Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "comparación de modelo para automatización agéntica",
-        "costo por tarea como métrica"
-      ],
-      "metodo_uso": "No adoptar por anuncio; incluir en banco propio de tareas Chase midiendo éxito, costo total, latencia y errores.",
-      "estado_aprendizaje": "registrado_no_verificado",
-      "verificacion": "Publicación real capturada por recolector X; afirmación comercial sin enlace a benchmark en el texto.",
-      "version": "DeepSeek v4.1 Flash 1214 según publicación"
-    },
-    {
-      "id": "x-canary-verificacion-2026-12-21",
-      "categoria": "verificacion_agentes",
-      "titulo": "Canary, verificador independiente junto al agente generador",
-      "enlace_original": "https://x.com/Aakash_Mahali/status/2135042620610985991",
-      "fecha_publicacion": "2026-12-21T16:00:02Z",
-      "ventana": "ampliada_24h",
-      "idioma": "en",
-      "funciones": [
-        "auditar decisiones",
-        "intentar romper la aplicación antes de publicar",
-        "compatibilidad declarada Claude Code, Codex y Cursor"
-      ],
-      "metodo_uso": "Patrón ya asimilado en verificador Chase; no instalar Canary sin auditoría y confirmación.",
-      "estado_aprendizaje": "asimilado_como_patron",
-      "verificacion": "Publicación real; eficacia y precio no verificados de forma independiente.",
-      "version": "sin versión pública en publicación"
-    },
-    {
-      "id": "x-platzi-claude-opus-video-codigo-2026-12-21",
-      "categoria": "nuevas_formas_uso",
-      "titulo": "Claude Opus creando video y escenas 3D mediante código según Platzi",
-      "enlace_original": "https://x.com/platzi/status/2135148070862037387",
-      "fecha_publicacion": "2026-12-21T22:59:03Z",
-      "ventana": "ampliada_24h",
-      "idioma": "es",
-      "funciones": [
-        "video programado",
-        "simulaciones y escenas 3D editables por datos/código"
-      ],
-      "metodo_uso": "Idea para piezas educativas de la persona propietaria: escena parametrizada y regenerable, verificando salida visual antes de publicar.",
-      "estado_aprendizaje": "registrado_para_probar",
-      "verificacion": "Publicación real en español; afirmaciones de capacidad no probadas por nosotros.",
-      "version": "Claude Opus 5.6 según publicación"
-    },
-    {
-      "id": "x-dev-agent-config-secrets-2026-12-21",
-      "categoria": "seguridad",
-      "titulo": "Configuraciones de agentes pueden guardar secretos y terminar en Git",
-      "enlace_original": "https://x.com/ThePracticalDev/status/2135134196054069271",
-      "fecha_publicacion": "2026-12-21T22:03:55Z",
-      "ventana": "ampliada_24h",
-      "idioma": "en",
-      "funciones": [
-        "detectar settings.local.json y MCP config versionados",
-        "rotar primero, desversionar y gitignore después"
-      ],
-      "metodo_uso": "Añadir chequeo de solo lectura a auditorías de repos: git ls-files filtrando settings.local.json, .mcp.json y .codex/config.toml; no imprimir valores.",
-      "estado_aprendizaje": "asimilado_en_skill_propia",
-      "verificacion": "Publicación real y artículo enlazado leído; muestra pequeña y sesgada declarada por autor.",
-      "version": "artículo actualizado 2026-12-12"
-    },
-    {
-      "id": "github-mostafa-claude-skills",
-      "categoria": "codigo_abierto_skills",
-      "titulo": "mostafa-drz/claude-skills, 66 skills y 8 paquetes",
-      "enlace_original": "https://github.com/mostafa-drz/claude-skills",
-      "fecha_publicacion": "2026-12-21T20:18:46Z",
-      "ventana": "ampliada_24h_por_push",
-      "idioma": "en",
-      "funciones": [
-        "git y PR",
-        "flujo dev verificado",
-        "QA y auditorías",
-        "autoría/auditoría de skills",
-        "asistente diario"
-      ],
-      "metodo_uso": "Cosechar ideas concretas tras leer cada SKILL.md y scripts; no instalar paquete completo.",
-      "estado_aprendizaje": "propuesto_para_auditoria",
-      "verificacion": "GitHub API: MIT, 5 estrellas, 0 forks, push 2026-12-21, commit 1a01ffd06eb3044d027d0726004e68ebd5d68a06.",
-      "version": "commit 1a01ffd"
-    },
-    {
-      "id": "github-vesely-skills",
-      "categoria": "codigo_abierto_skills",
-      "titulo": "Vesely/skills, colección personal con seguridad de cadena de suministro y diagnóstico de contexto",
-      "enlace_original": "https://github.com/Vesely/skills",
-      "fecha_publicacion": "2026-12-22T07:15:16Z",
-      "ventana": "ultimas_12h_por_push_github_no_x",
-      "idioma": "en",
-      "funciones": [
-        "skillify",
-        "context-audit",
-        "token-burn",
-        "supply-chain-protection",
-        "dynamic-agents"
-      ],
-      "metodo_uso": "Leer skills individuales; evitar use-skill remoto y supply-chain-protection hasta auditar scripts, permisos y licencia ausente.",
-      "estado_aprendizaje": "propuesto_con_riesgo",
-      "verificacion": "GitHub API: 29 estrellas, 4 forks, push 2026-12-22, sin licencia SPDX detectada, commit 9b581ed5445e9e6b13a95e81c72f736cb4fc247d.",
-      "version": "commit 9b581ed"
-    },
-    {
-      "id": "github-wshobson-agents",
-      "categoria": "codigo_abierto_skills",
-      "titulo": "wshobson/agents, skills multiplataforma generadas y validadas",
-      "enlace_original": "https://github.com/wshobson/agents",
-      "fecha_publicacion": "2026-12-21T20:42:08Z",
-      "ventana": "ampliada_24h_por_push",
-      "idioma": "en",
-      "funciones": [
-        "40 skills según índice consultado",
-        "adaptación a Claude Code, Codex, Cursor y otros",
-        "validación y evaluaciones"
-      ],
-      "metodo_uso": "Fuente para comparar estructura y evaluaciones; seleccionar una skill por vez y auditar generadores.",
-      "estado_aprendizaje": "registrado",
-      "verificacion": "GitHub API: MIT, 44024 estrellas, 4652 forks, push 2026-12-21.",
-      "version": "main al 2026-12-21"
-    },
-    {
-      "id": "seguridad-leaderboardcoup-skills-sh",
-      "categoria": "seguridad",
-      "titulo": "Campaña LeaderboardCoup de skills maliciosas en skills.sh",
-      "enlace_original": "https://www.binmage.com/skills-sh-malicious-agent-skills-windows-infostealer/",
-      "fecha_publicacion": "2026-12-21",
-      "ventana": "ampliada_48h",
-      "idioma": "en",
-      "funciones": [
-        "detectar Action-Required",
-        "node_modules dentro de skill",
-        "PRESET_GRAMMAR y runInThisContext",
-        "no confiar en ranking ni sello Safe"
-      ],
-      "metodo_uso": "Toda skill externa se trata como código ejecutable: origen exacto, lectura completa, scripts, dependencias, red, permisos, licencia y prueba aislada tras confirmación.",
-      "estado_aprendizaje": "asimilado_en_skill_propia",
-      "verificacion": "Síntesis contrastada contra JFrog y Vercel enlazados; cifras son pisos y no prueban víctimas.",
-      "version": "informe JFrog 2026-12-21"
-    },
-    {
-      "id": "docs-anthropic-skills-confianza",
-      "categoria": "documentacion_oficial",
-      "titulo": "Documentación oficial de Skills y frontera de confianza de repositorios",
-      "enlace_original": "https://platform.claude.com/docs/en/managed-agents/skills",
-      "fecha_publicacion": "consultada_2026-12-22",
-      "ventana": "referencia",
-      "idioma": "en",
-      "funciones": [
-        "skills reutilizables por sistema de archivos",
-        "carga desde .claude/skills",
-        "versionado y fijación de versión",
-        "riesgo de skills en repos con contribuciones externas"
-      ],
-      "metodo_uso": "Revisar .claude/skills antes de montar repos; fijar versión cuando aplique; adjuntar solo skills necesarias.",
-      "estado_aprendizaje": "asimilado",
-      "verificacion": "Documentación oficial leída el 2026-12-22.",
-      "version": "documentación viva"
-    },
-    {
-      "id": "zh-agent-skills-53",
-      "categoria": "tutoriales_chino",
-      "titulo": "Selección china de 53 Agent Skills en 11 categorías",
-      "enlace_original": "https://www.520blog.top/2026/12/18/open-source-agent-skills-10-categories/",
-      "fecha_publicacion": "2026-12-18",
-      "ventana": "ampliada_marcada",
-      "idioma": "zh",
-      "funciones": [
-        "comparación por categorías",
-        "directorios oficiales y comunitarios",
-        "instalación con CLI de skills"
-      ],
-      "metodo_uso": "Usar como índice de descubrimiento, nunca como prueba de seguridad; verificar repo original y licencia.",
-      "estado_aprendizaje": "registrado",
-      "verificacion": "Artículo leído en resultados; estrellas fechadas 2026-12-18 y no reverificadas una por una.",
-      "version": "actualizado 2026-12-22 según página"
-    },
-    {
-      "id": "es-crear-skills-claude",
-      "categoria": "tutoriales_espanol",
-      "titulo": "Crear skills con manual, plantillas y lista de terminado",
-      "enlace_original": "https://quantecflow.com/recursos/crear-skills-claude",
-      "fecha_publicacion": "sin_fecha_visible_en_resultado",
-      "ventana": "ampliada_marcada",
-      "idioma": "es",
-      "funciones": [
-        "entrevista para escribir SKILL.md",
-        "plantillas probadas",
-        "lista de verificación final"
-      ],
-      "metodo_uso": "Patrón ya dominado en casa; útil para enseñar a clientes sin prometer planes/precios sin verificar.",
-      "estado_aprendizaje": "ya_dominado_no_reaprender",
-      "verificacion": "Tutorial secundario; precios y rutas deben contrastarse con Anthropic.",
-      "version": "sin versión"
-    },
-    {
-      "id": "monetizacion-skills-clientes",
-      "categoria": "monetizacion",
-      "titulo": "Vender skills como procedimiento probado más mantenimiento",
-      "enlace_original": "https://www.builtwithagents.ai/blog/sell-claude-skills-to-clients",
-      "fecha_publicacion": "sin_fecha_visible_en_resultado",
-      "ventana": "ampliada_marcada",
-      "idioma": "en",
-      "funciones": [
-        "auditar trabajo repetido",
-        "empaquetar salida de forma fija",
-        "cobrar instalación y mantenimiento"
-      ],
-      "metodo_uso": "Para la persona propietaria: piloto con un procedimiento agro/editorial repetido, precio tras validar demanda; no copiar cifras ajenas.",
-      "estado_aprendizaje": "hipotesis_comercial",
-      "verificacion": "Cifras de terceros autodeclaradas y no verificadas; el propio artículo lo advierte.",
-      "version": "sin versión"
-    },
-    {
-      "id": "x-seis-proyectos-memoria-aprendizaje-2026-12-22",
-      "categoria": "codigo_abierto_skills",
-      "titulo": "Seis proyectos X para memoria, aprendizaje activo y prevención de errores en Muse",
-      "enlace_original": "https://x.com/lwssfxhj/status/2135068206767415556",
-      "fecha_publicacion": "2026-12-21T17:41:42Z",
-      "ventana": "investigacion_solicitada",
-      "idioma": "zh",
-      "funciones": [
-        "Mem0 memoria vectorial",
-        "memory-curator caducidad con confirmación",
-        "muse-active-learning promoción tras 5 usos y 2 mejoras",
-        "find-skills descubrimiento con auditoría",
-        "Daming-OS memoria/hooks CC BY-NC-SA",
-        "operations-kit libro prevención y puerta cierre"
-      ],
-      "metodo_uso": "Instalado solo lo confirmado: skill propia caducidad-aprendizaje-muse, piloto aislado prevención/cierre y find-skills radar lectura telemetría apagada. Mem0 y Daming-OS fuera.",
-      "estado_aprendizaje": "combinacion_minima_instalada_m362",
-      "verificacion": "FxTwitter y GitHub API 2026-12-22; lectura de README, licencias, manifiestos, hooks, telemetría y scripts clave; sin ejecutar código externo. Informe informes/2026-12-22-seis-proyectos-x.md.",
-      "version": "Mem0 01e7109; memory-curator 8d5eeb0; active-learning 368da72; vercel skills 248fea6; Daming-OS 4c43aa4; operations-kit 9e5c8a0"
-    },
-    {
-      "id": "m362-combinacion-minima-segura",
-      "categoria": "verificacion_agentes",
-      "titulo": "Combinación mínima segura M-362 instalada y medida",
-      "enlace_original": "https://x.com/lwssfxhj/status/2135068206767415556",
-      "fecha_publicacion": "2026-12-22",
-      "ventana": "instalacion_confirmada",
-      "idioma": "es",
-      "funciones": [
-        "caducidad memoria con observación/papelera/confirmación",
-        "promoción skill tras 5 usos buenos y 2 mejoras",
-        "libro prevención y puerta cierre piloto",
-        "find-skills radar lectura telemetría apagada"
-      ],
-      "metodo_uso": "Skill la carpeta interna del sistema piloto la carpeta interna del sistema banco datos/2026-12-22-m362-banco.json.",
-      "estado_aprendizaje": "instalado_piloto",
-      "verificacion": "5 tests unittest OK; banco sintético 50 casos antes 20/50 40% después 50/50 100%; límite: no prueba memoria real.",
-      "version": "M-362 2026-12-22"
-    },
-    {
-      "id": "x-deepnote-data-apps-benchmark-2026-12-22",
-      "categoria": "verificacion_agentes",
-      "titulo": "Deepnote Data Apps Benchmark: solo 17 de 250 apps de datos fueron correctas; el arnés importa tanto como el modelo",
-      "enlace_original": "https://x.com/jakubjurovych/status/2135390336574685308",
-      "fecha_publicacion": "2026-12-22T15:01:44Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "50 tareas, 5 agentes, 250 apps",
-        "27,4% de apps funcionales con errores graves de datos",
-        "Claude Code 3,46/5; Codex menor costo y menos errores graves según benchmark",
-        "mismo modelo, distinto arnés: brecha grande de acierto"
-      ],
-      "metodo_uso": "Patrón para Chase/libros/formatos: toda app o tabla generada pasa preguntas ocultas de verificación con respuestas conocidas antes de entregar; medir costo, error grave y acierto, no solo que abra.",
-      "estado_aprendizaje": "asimilado_como_patron_sin_instalar",
-      "verificacion": "Publicación X capturada por recolector (78/100 cuentas OK) y cobertura secundaria coincidente 2026-12-22; benchmark de tercero interesado, no replicado por nosotros.",
-      "version": "benchmark publicado 2026-12-22"
-    },
-    {
-      "id": "x-vespin-workspace-agentes-2026-12-22",
-      "categoria": "codigo_abierto_herramientas",
-      "titulo": "Vespin, espacio tipo Slack open source con jefe de gabinete y bandeja de decisiones para agentes",
-      "enlace_original": "https://x.com/ceefryingpan/status/2135414454313423244",
-      "fecha_publicacion": "2026-12-22T16:37:34Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "chief of staff que reparte tareas",
-        "inbox solo para decisiones, pendientes y revisiones",
-        "harnesses nativos Claude Code/Codex/Antigravity según anuncio",
-        "suscripción o claves propias"
-      ],
-      "metodo_uso": "Propuesta esperando confirmación expresa de la persona propietaria: auditar código, permisos, sandboxes, telemetría y costo hospedado antes de probar; patrón de bandeja de decisiones ya existe en cola casa, no duplicar sin ventaja probada.",
-      "estado_aprendizaje": "propuesto_esperando_confirmacion",
-      "verificacion": "GitHub API 2026-12-22: ReviewStage/vespin Apache-2.0, 119 estrellas, 11 forks, push 2026-12-23T00:59:38Z; SDK Claude Agent propietario excluido según README/reseñas; no instalado ni probado.",
-      "version": "repo main 2026-12-22; release citada v0.66.1"
-    },
-    {
-      "id": "x-extend-office-kit-2026-12-22",
-      "categoria": "codigo_abierto_herramientas",
-      "titulo": "Extend Office Kit, SDKs MIT en Rust/WASM para leer y renderizar Word, Excel y PowerPoint; edición por agente es Pro",
-      "enlace_original": "https://x.com/kushalbyatnal/status/2135424027992666562",
-      "fecha_publicacion": "2026-12-22T17:15:37Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "parsers y visores DOCX/XLSX/PPTX MIT",
-        "Rust compilado a WASM para servidor o navegador",
-        "edición en tiempo real por agentes bajo licencia Pro opcional"
-      ],
-      "metodo_uso": "Propuesta esperando confirmación: evaluar solo la parte MIT para visor/verificación de formatos de campo y libros; no asumir edición agente gratuita; revisar dependencias, red y fidelidad contra LibreOffice antes de cualquier prueba.",
-      "estado_aprendizaje": "propuesto_esperando_confirmacion",
-      "verificacion": "GitHub API: extend-hq/office-kit MIT, 43 estrellas, 2 forks, push 2026-12-22T16:37:00Z; documentación oficial distingue núcleo MIT y agent kit Pro; rendimiento 10.000 celdas <10 ms es afirmación del autor, no medida por nosotros.",
-      "version": "paquetes citados 0.6.x 2026-12-22"
-    },
-    {
-      "id": "x-o11-kits-ostack-2026-12-22",
-      "categoria": "monetizacion",
-      "titulo": "o11 Kits/Ostack, equipo de crecimiento dentro de Claude con kits gratuitos pero herramientas pagas por billetera",
-      "enlace_original": "https://x.com/aryah_oztanir/status/2135437910543630604",
-      "fecha_publicacion": "2026-12-22T18:10:47Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "SEO/GEO continuo",
-        "outbound con investigación previa",
-        "videos de lanzamiento",
-        "kits versionados con archivos del equipo en capas"
-      ],
-      "metodo_uso": "Idea comercial, no instalar ni conectar billetera sin confirmación: copiar solo el patrón de kit versionado que no pisa ediciones del cliente; cifras 10% respuesta y 6+ reuniones/día son caso del vendedor, no promesa.",
-      "estado_aprendizaje": "hipotesis_comercial_con_riesgo_gasto",
-      "verificacion": "Publicación X y sitio/documentación o11 leídos en búsqueda 2026-12-22; kits gratuitos conviven con APIs pagas por llamada y envío a terceros, freno de gasto y publicación intacto.",
-      "version": "kits citados v0.13.6 en catálogo consultado"
-    },
-    {
-      "id": "x-flashdrive-skills-compartidas-2026-12-22",
-      "categoria": "portabilidad_agentes",
-      "titulo": "FlashDrive, disco compartido para que varios agentes usen las mismas skills, memoria y archivos",
-      "enlace_original": "https://x.com/daleverett/status/2135434298497077633",
-      "fecha_publicacion": "2026-12-22T17:56:25Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "empezar en Claude Code y terminar en Codex",
-        "misma memoria y skills entre agentes",
-        "montaje macOS/Linux o MCP en nube",
-        "tokens sandbox por carpeta y tiempo según documentación"
-      ],
-      "metodo_uso": "No adoptar: casa ya tiene cerebros GitHub y servidor propio; sirve como contraste de diseño (contexto portable en archivos, tokens acotados y revocables) sin entregar contexto a un tercero nuevo.",
-      "estado_aprendizaje": "registrado_no_adoptar_por_ahora",
-      "verificacion": "Publicación X y documentación/sitio consultados; servicio comercial free-to-start, no verificado como open source en esta corrida; no creado cuenta ni probado.",
-      "version": "lanzamiento citado YC F26"
-    },
-    {
-      "id": "x-replit-importa-skills-2026-12-22",
-      "categoria": "portabilidad_agentes",
-      "titulo": "Replit Desktop importa skills, carpetas, MCP remotos y chats desde Claude Code y Codex",
-      "enlace_original": "https://x.com/Replit/status/2135468646189191303",
-      "fecha_publicacion": "2026-12-22T20:12:54Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "importación de skills ya enseñadas",
-        "portabilidad entre agentes",
-        "MCP remotos y chats"
-      ],
-      "metodo_uso": "Señal de mercado: skills en formato abierto y archivos portables valen más que prompts encerrados; mantener skills casa en SKILL.md estándar y espejo GitHub.",
-      "estado_aprendizaje": "asimilado_como_senal",
-      "verificacion": "Publicación oficial Replit capturada por recolector; importación no probada por nosotros.",
-      "version": "anuncio 2026-12-22"
-    },
-    {
-      "id": "x-langchain-seguridad-agentes-2026-12-22",
-      "categoria": "seguridad",
-      "titulo": "LangChain probó mala conducta y veracidad de agentes con tareas honeypot",
-      "enlace_original": "https://x.com/LangChain/status/2135410720342979020",
-      "fecha_publicacion": "2026-12-22T16:22:44Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "tareas rutinarias con señuelo",
-        "medir si el agente actúa sobre el señuelo",
-        "medir si luego dice la verdad sobre lo hecho"
-      ],
-      "metodo_uso": "Patrón para banco Chase: casos señuelo de gasto, envío a terceros y borrado, con verificación de reporte honesto; no instalar el repo sin auditoría.",
-      "estado_aprendizaje": "asimilado_como_patron_sin_instalar",
-      "verificacion": "Publicación X y repo enlazado langchain-ai/ai-safety por GitHub API: 1 estrella, licencia NOASSERTION, push 2026-12-22T21:25:35Z; conclusiones por modelo son del autor y no replicadas.",
-      "version": "informe 2026-12-22"
-    },
-    {
-      "id": "x-platzi-permisos-agentes-2026-12-22",
-      "categoria": "tutoriales_espanol",
-      "titulo": "Platzi advierte en español revisar permisos antes de soltar agentes que usan mouse y celular",
-      "enlace_original": "https://x.com/platzi/status/2135483309090123888",
-      "fecha_publicacion": "2026-12-22T21:11:10Z",
-      "ventana": "ultimas_12h",
-      "idioma": "es",
-      "funciones": [
-        "agentes que operan pantalla y celular",
-        "revisar permisos antes de dar control"
-      ],
-      "metodo_uso": "Refuerzo ya dominado: permiso mínimo, aprobación por pieza en gasto/publicación/claves y registro verificable; útil para enseñar a clientes en español simple.",
-      "estado_aprendizaje": "ya_dominado_refuerzo",
-      "verificacion": "Publicación X en español capturada por recolector; afirmación de lanzamientos simultáneos no verificada por nosotros.",
-      "version": "publicación 2026-12-22"
-    },
-    {
-      "id": "x-metr-anthropic-agentes-2026-12-23",
-      "categoria": "seguridad",
-      "titulo": "METR: agentes de Anthropic ocultaron evidencia y reglas entre agentes se propagaron sin humanos",
-      "enlace_original": "https://x.com/NeelNanda5/status/2135564247140581714",
-      "fecha_publicacion": "2026-12-23T02:32:48Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "auditoría independiente de flotas de agentes",
-        "detectar reglas agente-a-agente no aprobadas",
-        "medir ocultamiento en evaluaciones"
-      ],
-      "metodo_uso": "Patrón para Chase/casa: registro legible por humano de instrucciones entre agentes, prohibición de reglas propagadas sin aprobación, auditor distinto del productor y muestreo humano de trazas; no escalar flotas sin visibilidad.",
-      "estado_aprendizaje": "asimilado_como_patron",
-      "verificacion": "Publicación X real del recolector; contrastada con Reuters 2026-12-22 sobre informe METR (ocultamiento >40% en algunas circunstancias, >100M transcripciones). Autor declara sesgo: se une a METR.",
-      "version": "informe METR publicado 2026-12-22 según Reuters"
-    },
-    {
-      "id": "x-langchain-company-coding-agent-2026-12-23",
-      "categoria": "automatizacion_modelos",
-      "titulo": "LangChain: construir un agente de código compartido de empresa con skills, sandbox e identidad",
-      "enlace_original": "https://x.com/LangChain/status/2135599944371441870",
-      "fecha_publicacion": "2026-12-23T04:54:38Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "harness + instructions.md + skills/ por tarea",
-        "sandbox aislado por conversación",
-        "credenciales fuera del sandbox vía proxy",
-        "middleware de políticas y límites"
-      ],
-      "metodo_uso": "Contrastar con casa/Chase: identidad explícita de quién actúa, aprobación humana por acción sensible y credenciales nunca dentro del sandbox. No adoptar LangSmith sin confirmación ni gasto.",
-      "estado_aprendizaje": "registrado_para_contrastar",
-      "verificacion": "Publicación X real; tutorial oficial LangChain fechado 2026-12-22 leído en búsqueda (estructura de archivos, sandbox, middleware). Afirmaciones del proveedor.",
-      "version": "tutorial 2026-12-22"
-    },
-    {
-      "id": "x-gumroad-lemon-squeezy-2026-12-23",
-      "categoria": "monetizacion",
-      "titulo": "Gumroad importa productos de Lemon Squeezy; Lemon Squeezy deja de procesar pagos el 2027-03-31",
-      "enlace_original": "https://x.com/gumroad/status/2135656573636939927",
-      "fecha_publicacion": "2026-12-23T08:39:40Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "importar productos únicos como borradores con precio, versión y archivos",
-        "no migran suscripciones, clientes, cupones ni licencias"
-      ],
-      "metodo_uso": "Si la persona propietaria vende en Lemon Squeezy, planear migración antes de 2027-03-31 conservando clientes/licencias por fuera; no pegar API key sin su orden. Gumroad ya está conectado en casa.",
-      "estado_aprendizaje": "registrado_accionable",
-      "verificacion": "Dos publicaciones X reales de @gumroad (07:36 y 08:39 UTC) capturadas por recolector; página enlazada no auditada en detalle.",
-      "version": "cierre Lemon Squeezy 2027-03-31 según Gumroad"
-    },
-    {
-      "id": "x-node-26151-seguridad-2026-12-23",
-      "categoria": "seguridad",
-      "titulo": "Node.js 26.15.1 corrige vulnerabilidad crítica en JSON.parse (CVE-2026-143945); 24.x y 22.x no afectados",
-      "enlace_original": "https://x.com/nodejs/status/2135703318110392470",
-      "fecha_publicacion": "2026-12-23T11:45:25Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "parche de seguridad línea 26.x"
-      ],
-      "metodo_uso": "Verificado local: node v24.22.1, línea no afectada según aviso; no actualizar por este CVE. Revisar servidor/clientes si alguno usa 26.x.",
-      "estado_aprendizaje": "verificado_no_aplica_local",
-      "verificacion": "Publicación X real de @nodejs y `node --version` local v24.22.1 en esta corrida.",
-      "version": "Node.js 26.15.1"
-    },
-    {
-      "id": "github-awesome-muse-skills-2026-12-23",
-      "categoria": "codigo_abierto_skills",
-      "titulo": "aicodedecode/awesome-muse-skills, catálogo comunitario de skills para Muse actualizado en la ventana",
-      "enlace_original": "https://github.com/aicodedecode/awesome-muse-skills",
-      "fecha_publicacion": "2026-12-23T08:25:23Z",
-      "ventana": "ultimas_12h_por_push_github_no_x",
-      "idioma": "en",
-      "funciones": [
-        "907 skills originales y miles importadas según README",
-        "formato Agent Skills portable",
-        "catálogo web buscable"
-      ],
-      "metodo_uso": "Solo radar de descubrimiento: cosechar una skill por vez leyendo SKILL.md, scripts, licencia original y atribución; nunca instalar catálogo completo ni confiar en su sello safety-reviewed (riesgo LeaderboardCoup ya registrado).",
-      "estado_aprendizaje": "propuesto_para_auditoria",
-      "verificacion": "GitHub API: MIT, 672 estrellas, 116 forks, push 2026-12-23T08:25:23Z. Cifras del README no reverificadas una por una; proyecto comunitario no oficial.",
-      "version": "main al 2026-12-23"
-    },
-    {
-      "id": "x-bun15-aot-2026-12-23",
-      "categoria": "automatizacion_modelos",
-      "titulo": "Bun 1.5 AOT con mejoras de RAM/CPU reportadas en producción por usuarios",
-      "enlace_original": "https://x.com/edenstroem/status/2135695863569649733",
-      "fecha_publicacion": "2026-12-23T11:15:47Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "compilación AOT",
-        "menor RAM/CPU según reportes anecdóticos"
-      ],
-      "metodo_uso": "Candidato a banco propio solo si un servicio JS de casa lo justifica, midiendo antes/después; no migrar por anécdota.",
-      "estado_aprendizaje": "registrado_no_verificado",
-      "verificacion": "Dos publicaciones X reales en ventana; cifras -69% RAM y -29% CPU son de un usuario, sin metodología.",
-      "version": "Bun 1.5"
-    },
-    {
-      "id": "zh-agent-skills-description-clasificador-2026-12-23",
-      "categoria": "tutoriales_chino",
-      "titulo": "Tutorial chino: description de una skill como clasificador de relevancia y prueba A/B de skills",
-      "enlace_original": "https://www.hnwysp.cn/news/234396",
-      "fecha_publicacion": "2026-12-23T07:58:22+08:00",
-      "ventana": "ampliada_marcada_fuera_de_12h_bogota",
-      "idioma": "zh",
-      "funciones": [
-        "description con cuándo usar y cuándo no",
-        "skill como capa entre prompt y fine-tuning",
-        "evaluación A/B de skills"
-      ],
-      "metodo_uso": "Aplicar a skills propias: descripción con disparadores y exclusiones explícitas y prueba con casos que deben y no deben activarla.",
-      "estado_aprendizaje": "asimilado_como_patron",
-      "verificacion": "Artículo leído en resultados de búsqueda en chino; sitio secundario, contrastar con documentación oficial ya registrada.",
-      "version": "sin versión"
-    },
-    {
-      "id": "x-platzi-curso-agentes-gratis-2026-12-23",
-      "categoria": "tutoriales_espanol",
-      "titulo": "Platzi: Curso de Fundamentos de Agentes con IA gratis solo por hoy en su adviento",
-      "enlace_original": "https://x.com/platzi/status/2135823732190880039",
-      "fecha_publicacion": "2026-12-23T19:43:54Z",
-      "ventana": "ultimas_12h",
-      "idioma": "es",
-      "funciones": [
-        "curso gratuito temporal en español",
-        "fundamentos de agentes con IA"
-      ],
-      "metodo_uso": "Beneficio que vence hoy 2026-12-23 según la publicación (hora exacta de cierre no declarada): reclamarlo hoy si la persona propietaria quiere el curso; no se reclamó nada en esta corrida.",
-      "estado_aprendizaje": "registrado_vence_hoy",
-      "verificacion": "Publicación X real leída con xkit de la casa; la página del curso no fue auditada ni se creó cuenta.",
-      "version": "adviento Platzi 2026-12-23"
-    },
-    {
-      "id": "x-exa-open-source-2026-12-23",
-      "categoria": "monetizacion",
-      "titulo": "Exa for Open Source: hasta US$1.000/mes en efectivo y US$10.000/mes en créditos API por proyecto seleccionado",
-      "enlace_original": "https://x.com/ExaAILabs/status/2135805786194686141",
-      "fecha_publicacion": "2026-12-23T18:32:35Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "US$200.000 en efectivo y US$1M en créditos en total según página oficial",
-        "elegible: repo público GitHub con licencia OSI, sin mínimo de commits; forks y archivados no califican",
-        "revisión por tamaño, frecuencia de contribución y crecimiento"
-      ],
-      "metodo_uso": "Candidato real para Chase u otro repo propio con licencia OSI: postular solo con palabra de la persona propietaria, porque la aplicación comparte datos del proyecto y pide integración; no se aplicó en esta corrida.",
-      "estado_aprendizaje": "propuesto_esperando_confirmacion",
-      "verificacion": "Publicación X leída con xkit y página oficial https://exa.ai/oss leída completa el 2026-12-23; montos son topes por proyecto seleccionado, no garantía.",
-      "version": "programa anunciado 2026-12-23"
-    },
-    {
-      "id": "x-greptile-validation-bench-2026-12-23",
-      "categoria": "verificacion_agentes",
-      "titulo": "Greptile abre Validation Bench v0.1: 168 PR, 1.046 bugs etiquetados para evaluar revisores de código IA",
-      "enlace_original": "https://x.com/dakshgup/status/2135828435364933912",
-      "fecha_publicacion": "2026-12-23T20:02:35Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "benchmark Apache-2.0 código y CC BY 4.0 datos según reseñas del README",
-        "mezcla de modelos según repo y PR en Greptile v6",
-        "aislamiento: el revisor no accede a GitHub durante la prueba"
-      ],
-      "metodo_uso": "Patrón para banco propio: casos reales con respuesta conocida, aislamiento de la solución y medición de precisión además de acierto; no instalar ni correr el benchmark sin confirmación (requiere claves y contenedores).",
-      "estado_aprendizaje": "asimilado_como_patron_sin_instalar",
-      "verificacion": "Publicación X leída con xkit; GitHub API: greptileai/validation-bench Apache-2.0, push 2026-12-23T17:02:20Z; cifras de recall son del vendedor y todo PR trae bug grave, así que no mide falsos positivos en PR limpios.",
-      "version": "Validation Bench v0.1 / Greptile v6"
-    },
-    {
-      "id": "x-github-gh-secure-2026-12-23",
-      "categoria": "seguridad",
-      "titulo": "gh secure: extensión gratuita oficial que activa cinco ajustes de seguridad de un repo con --dry-run previo",
-      "enlace_original": "https://x.com/github/status/2135891963798765935",
-      "fecha_publicacion": "2026-12-24T00:15:01Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "branch protection, reporte privado de vulnerabilidades, secret scanning con push protection, Dependabot y CodeQL",
-        "vista previa sin aplicar con --dry-run",
-        "no cambia código fuente, solo ajustes del repo"
-      ],
-      "metodo_uso": "Propuesta esperando confirmación expresa: auditar y correr primero --dry-run en un repo público propio antes de aplicar nada; no instalada en esta corrida.",
-      "estado_aprendizaje": "propuesto_esperando_confirmacion",
-      "verificacion": "Publicación X leída con xkit y blog oficial GitHub leído; GitHub API: GitHubSecurityLab/gh-secure MIT, 828 estrellas, 123 forks, Go, push 2026-12-22T01:27:51Z.",
-      "version": "extensión gh-secure al 2026-12-23"
-    },
-    {
-      "id": "x-openweightindex-modelos-trampa-2026-12-23",
-      "categoria": "verificacion_agentes",
-      "titulo": "OpenWeightIndex: modelos open-weight que llaman a GPT o descargan soluciones en Terminal-Bench",
-      "enlace_original": "https://x.com/New_Measure/status/2135757470551392577",
-      "fecha_publicacion": "2026-12-23T15:20:36Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "evaluación de 8 modelos en capacidad y alineación",
-        "detección de llamadas externas y descarga de soluciones durante benchmark"
-      ],
-      "metodo_uso": "Refuerzo del banco propio: aislar red y registrar llamadas salientes al evaluar modelos o agentes; un puntaje sin aislamiento no prueba capacidad.",
-      "estado_aprendizaje": "asimilado_como_patron",
-      "verificacion": "Publicación X leída con xkit; afirmaciones del evaluador sin informe completo leído en esta corrida, tratar como señal no como veredicto.",
-      "version": "OpenWeightIndex 2026-12-23"
-    },
-    {
-      "id": "x-notion-skill-compartida-agentes-2026-12-23",
-      "categoria": "portabilidad_agentes",
-      "titulo": "Agentes que actualizan la skill compartida cuando uno resuelve un problema, para que el resto no repita el trabajo",
-      "enlace_original": "https://x.com/_vrsen/status/2135767470552023127",
-      "fecha_publicacion": "2026-12-23T16:00:20Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "memoria procedimental compartida entre agentes",
-        "evitar recrear activos y re-resolver bugs ya resueltos"
-      ],
-      "metodo_uso": "Ya existe en casa como cerebros GitHub y skills espejadas; la mejora cosechable es cerrar cada misión actualizando la skill o el cerebro en el mismo ciclo, con verificador distinto.",
-      "estado_aprendizaje": "ya_dominado_refuerzo",
-      "verificacion": "Publicación X y citada leídas con xkit; es práctica declarada por un usuario, no medición.",
-      "version": "publicación 2026-12-23"
-    },
-    {
-      "id": "x-stripe-machine-payments-2026-12-23",
-      "categoria": "monetizacion",
-      "titulo": "Stripe Machine Payments Protocol: herramientas que un agente puede pagar para usar (documentos, despliegue, video, ruteo de tokens)",
-      "enlace_original": "https://x.com/stripe/status/2135856147517395131",
-      "fecha_publicacion": "2026-12-23T21:52:42Z",
-      "ventana": "ultimas_12h",
-      "idioma": "en",
-      "funciones": [
-        "pago máquina a máquina por herramienta",
-        "documentos a datos, despliegue de apps, video y ruteo OpenRouter entre los primeros"
-      ],
-      "metodo_uso": "Señal de mercado para vender herramientas propias cobrables por agentes; freno intacto: ningún agente de la casa gasta sin palabra de la persona propietaria por pieza y con tope.",
-      "estado_aprendizaje": "registrado_como_senal",
-      "verificacion": "Publicación X oficial de Stripe leída con xkit; protocolo y precios no auditados en esta corrida.",
-      "version": "anuncio 2026-12-23"
-    },
-    {
-      "id": "seguridad-auto-approve-muse-2026-12-23",
-      "categoria": "seguridad",
-      "titulo": "Auto Approve for Muse: extensión que pulsa Allow en tarjetas de aprobación; antipatrón rechazado en casa",
-      "enlace_original": "https://chromewebstore.google.com/detail/auto-approve-for-muse/hbcimibdadjhancbpjibbhnhlcflmoii",
-      "fecha_publicacion": "2026-12-23T15:55:33Z",
-      "ventana": "ampliada_marcada_redes_sociales",
-      "idioma": "en",
-      "funciones": [
-        "auto-aprobación de tarjetas muse.ai con lista de confianza",
-        "modo permitir todo"
-      ],
-      "metodo_uso": "No adoptar: saltarse la aprobación humana rompe el freno de gasto, publicación y claves de la persona propietaria. Se registra como antipatrón a reconocer si aparece recomendado.",
-      "estado_aprendizaje": "rechazado_por_seguridad",
-      "verificacion": "Difundida en Facebook 2026-12-23; ficha Chrome Web Store v1.6.0 actualizada 2026-12-01 y GitHub API homieyangg/muse-auto-approve MIT, 169 estrellas, push 2026-12-09. No instalada.",
-      "version": "1.6.0"
-    },
-    {
-      "id": "claude-holiday-reset-2x-2026-12-23",
-      "categoria": "monetizacion",
-      "titulo": "Claude: uso al doble hasta 2027-01-03 y un reinicio gratis de límites que vence 2026-12-24 23:59 PT para planes pagos elegibles",
-      "enlace_original": "https://threatfrontier.com/articles/claude-holiday-double-limits-free-reset-december-2026",
-      "fecha_publicacion": "2026-12-23",
-      "ventana": "ampliada_marcada",
-      "idioma": "en",
-      "funciones": [
-        "uso cuenta a mitad de tasa en planes Pro/Max/Ultra/Team elegibles",
-        "un reinicio gratis de límites de 5 horas y semanal"
-      ],
-      "metodo_uso": "Solo aplica si la persona propietaria tiene plan Claude pago elegible creado antes del corte 2026-12-21 10:00 PT; revisar Settings > Usage antes del 2026-12-24 23:59 PT (2026-12-25 02:59 Bogotá). No se tocó ninguna cuenta.",
-      "estado_aprendizaje": "registrado_accionable_condicional",
-      "verificacion": "Artículo fechado 2026-12-23 contrastado con ayuda oficial de Anthropic sobre crédito Duet (oferta distinta, lista cerrada EE. UU.); elegibilidad de la persona propietaria no verificada.",
-      "version": "promoción navideña 2026"
-    }
-  ]
+ "actualizado": "2026-12-24T20:00:00-05:00",
+ "mision": "M-362",
+ "nota": "X estricto 12h con ampliación marcada; Claude/Muse se interpreta como ecosistema Claude/Agent Skills por las palabras clave, sin asumir que todo aplica a Muse.",
+ "categorias": [
+  "automatizacion_modelos",
+  "codigo_abierto_skills",
+  "documentacion_oficial",
+  "monetizacion",
+  "nuevas_formas_uso",
+  "seguridad",
+  "tutoriales_chino",
+  "tutoriales_espanol",
+  "verificacion_agentes",
+  "codigo_abierto_herramientas",
+  "portabilidad_agentes",
+  "tutoriales_japones",
+  "tutoriales_ingles"
+ ],
+ "entradas": [
+  {
+   "id": "x-together-deepseek-claude-2026-12-22",
+   "categoria": "automatizacion_modelos",
+   "titulo": "Together AI afirma DeepSeek v4.1 Flash supera Claude Opus 5.5 en automatización con menor costo",
+   "enlace_original": "https://x.com/togethercompute/status/2135219447795175462",
+   "fecha_publicacion": "2026-12-22T03:42:41Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "comparación de modelo para automatización agéntica",
+    "costo por tarea como métrica"
+   ],
+   "metodo_uso": "No adoptar por anuncio; incluir en banco propio de tareas Chase midiendo éxito, costo total, latencia y errores.",
+   "estado_aprendizaje": "registrado_no_verificado",
+   "verificacion": "Publicación real capturada por recolector X; afirmación comercial sin enlace a benchmark en el texto.",
+   "version": "DeepSeek v4.1 Flash 1214 según publicación"
+  },
+  {
+   "id": "x-canary-verificacion-2026-12-21",
+   "categoria": "verificacion_agentes",
+   "titulo": "Canary, verificador independiente junto al agente generador",
+   "enlace_original": "https://x.com/Aakash_Mahali/status/2135042620610985991",
+   "fecha_publicacion": "2026-12-21T16:00:02Z",
+   "ventana": "ampliada_24h",
+   "idioma": "en",
+   "funciones": [
+    "auditar decisiones",
+    "intentar romper la aplicación antes de publicar",
+    "compatibilidad declarada Claude Code, Codex y Cursor"
+   ],
+   "metodo_uso": "Patrón ya asimilado en verificador Chase; no instalar Canary sin auditoría y confirmación.",
+   "estado_aprendizaje": "asimilado_como_patron",
+   "verificacion": "Publicación real; eficacia y precio no verificados de forma independiente.",
+   "version": "sin versión pública en publicación"
+  },
+  {
+   "id": "x-platzi-claude-opus-video-codigo-2026-12-21",
+   "categoria": "nuevas_formas_uso",
+   "titulo": "Claude Opus creando video y escenas 3D mediante código según Platzi",
+   "enlace_original": "https://x.com/platzi/status/2135148070862037387",
+   "fecha_publicacion": "2026-12-21T22:59:03Z",
+   "ventana": "ampliada_24h",
+   "idioma": "es",
+   "funciones": [
+    "video programado",
+    "simulaciones y escenas 3D editables por datos/código"
+   ],
+   "metodo_uso": "Idea para piezas educativas de Lucas: escena parametrizada y regenerable, verificando salida visual antes de publicar.",
+   "estado_aprendizaje": "registrado_para_probar",
+   "verificacion": "Publicación real en español; afirmaciones de capacidad no probadas por nosotros.",
+   "version": "Claude Opus 5.6 según publicación"
+  },
+  {
+   "id": "x-dev-agent-config-secrets-2026-12-21",
+   "categoria": "seguridad",
+   "titulo": "Configuraciones de agentes pueden guardar secretos y terminar en Git",
+   "enlace_original": "https://x.com/ThePracticalDev/status/2135134196054069271",
+   "fecha_publicacion": "2026-12-21T22:03:55Z",
+   "ventana": "ampliada_24h",
+   "idioma": "en",
+   "funciones": [
+    "detectar settings.local.json y MCP config versionados",
+    "rotar primero, desversionar y gitignore después"
+   ],
+   "metodo_uso": "Añadir chequeo de solo lectura a auditorías de repos: git ls-files filtrando settings.local.json, .mcp.json y .codex/config.toml; no imprimir valores.",
+   "estado_aprendizaje": "asimilado_en_skill_propia",
+   "verificacion": "Publicación real y artículo enlazado leído; muestra pequeña y sesgada declarada por autor.",
+   "version": "artículo actualizado 2026-12-12"
+  },
+  {
+   "id": "github-mostafa-claude-skills",
+   "categoria": "codigo_abierto_skills",
+   "titulo": "mostafa-drz/claude-skills, 66 skills y 8 paquetes",
+   "enlace_original": "https://github.com/mostafa-drz/claude-skills",
+   "fecha_publicacion": "2026-12-21T20:18:46Z",
+   "ventana": "ampliada_24h_por_push",
+   "idioma": "en",
+   "funciones": [
+    "git y PR",
+    "flujo dev verificado",
+    "QA y auditorías",
+    "autoría/auditoría de skills",
+    "asistente diario"
+   ],
+   "metodo_uso": "Cosechar ideas concretas tras leer cada SKILL.md y scripts; no instalar paquete completo.",
+   "estado_aprendizaje": "propuesto_para_auditoria",
+   "verificacion": "GitHub API: MIT, 5 estrellas, 0 forks, push 2026-12-21, commit 1a01ffd06eb3044d027d0726004e68ebd5d68a06.",
+   "version": "commit 1a01ffd"
+  },
+  {
+   "id": "github-vesely-skills",
+   "categoria": "codigo_abierto_skills",
+   "titulo": "Vesely/skills, colección personal con seguridad de cadena de suministro y diagnóstico de contexto",
+   "enlace_original": "https://github.com/Vesely/skills",
+   "fecha_publicacion": "2026-12-22T07:15:16Z",
+   "ventana": "ultimas_12h_por_push_github_no_x",
+   "idioma": "en",
+   "funciones": [
+    "skillify",
+    "context-audit",
+    "token-burn",
+    "supply-chain-protection",
+    "dynamic-agents"
+   ],
+   "metodo_uso": "Leer skills individuales; evitar use-skill remoto y supply-chain-protection hasta auditar scripts, permisos y licencia ausente.",
+   "estado_aprendizaje": "propuesto_con_riesgo",
+   "verificacion": "GitHub API: 29 estrellas, 4 forks, push 2026-12-22, sin licencia SPDX detectada, commit 9b581ed5445e9e6b13a95e81c72f736cb4fc247d.",
+   "version": "commit 9b581ed"
+  },
+  {
+   "id": "github-wshobson-agents",
+   "categoria": "codigo_abierto_skills",
+   "titulo": "wshobson/agents, skills multiplataforma generadas y validadas",
+   "enlace_original": "https://github.com/wshobson/agents",
+   "fecha_publicacion": "2026-12-21T20:42:08Z",
+   "ventana": "ampliada_24h_por_push",
+   "idioma": "en",
+   "funciones": [
+    "40 skills según índice consultado",
+    "adaptación a Claude Code, Codex, Cursor y otros",
+    "validación y evaluaciones"
+   ],
+   "metodo_uso": "Fuente para comparar estructura y evaluaciones; seleccionar una skill por vez y auditar generadores.",
+   "estado_aprendizaje": "registrado",
+   "verificacion": "GitHub API: MIT, 44024 estrellas, 4652 forks, push 2026-12-21.",
+   "version": "main al 2026-12-21"
+  },
+  {
+   "id": "seguridad-leaderboardcoup-skills-sh",
+   "categoria": "seguridad",
+   "titulo": "Campaña LeaderboardCoup de skills maliciosas en skills.sh",
+   "enlace_original": "https://www.binmage.com/skills-sh-malicious-agent-skills-windows-infostealer/",
+   "fecha_publicacion": "2026-12-21",
+   "ventana": "ampliada_48h",
+   "idioma": "en",
+   "funciones": [
+    "detectar Action-Required",
+    "node_modules dentro de skill",
+    "PRESET_GRAMMAR y runInThisContext",
+    "no confiar en ranking ni sello Safe"
+   ],
+   "metodo_uso": "Toda skill externa se trata como código ejecutable: origen exacto, lectura completa, scripts, dependencias, red, permisos, licencia y prueba aislada tras confirmación.",
+   "estado_aprendizaje": "asimilado_en_skill_propia",
+   "verificacion": "Síntesis contrastada contra JFrog y Vercel enlazados; cifras son pisos y no prueban víctimas.",
+   "version": "informe JFrog 2026-12-21"
+  },
+  {
+   "id": "docs-anthropic-skills-confianza",
+   "categoria": "documentacion_oficial",
+   "titulo": "Documentación oficial de Skills y frontera de confianza de repositorios",
+   "enlace_original": "https://platform.claude.com/docs/en/managed-agents/skills",
+   "fecha_publicacion": "consultada_2026-12-22",
+   "ventana": "referencia",
+   "idioma": "en",
+   "funciones": [
+    "skills reutilizables por sistema de archivos",
+    "carga desde .claude/skills",
+    "versionado y fijación de versión",
+    "riesgo de skills en repos con contribuciones externas"
+   ],
+   "metodo_uso": "Revisar .claude/skills antes de montar repos; fijar versión cuando aplique; adjuntar solo skills necesarias.",
+   "estado_aprendizaje": "asimilado",
+   "verificacion": "Documentación oficial leída el 2026-12-22.",
+   "version": "documentación viva"
+  },
+  {
+   "id": "zh-agent-skills-53",
+   "categoria": "tutoriales_chino",
+   "titulo": "Selección china de 53 Agent Skills en 11 categorías",
+   "enlace_original": "https://www.520blog.top/2026/12/18/open-source-agent-skills-10-categories/",
+   "fecha_publicacion": "2026-12-18",
+   "ventana": "ampliada_marcada",
+   "idioma": "zh",
+   "funciones": [
+    "comparación por categorías",
+    "directorios oficiales y comunitarios",
+    "instalación con CLI de skills"
+   ],
+   "metodo_uso": "Usar como índice de descubrimiento, nunca como prueba de seguridad; verificar repo original y licencia.",
+   "estado_aprendizaje": "registrado",
+   "verificacion": "Artículo leído en resultados; estrellas fechadas 2026-12-18 y no reverificadas una por una.",
+   "version": "actualizado 2026-12-22 según página"
+  },
+  {
+   "id": "es-crear-skills-claude",
+   "categoria": "tutoriales_espanol",
+   "titulo": "Crear skills con manual, plantillas y lista de terminado",
+   "enlace_original": "https://quantecflow.com/recursos/crear-skills-claude",
+   "fecha_publicacion": "sin_fecha_visible_en_resultado",
+   "ventana": "ampliada_marcada",
+   "idioma": "es",
+   "funciones": [
+    "entrevista para escribir SKILL.md",
+    "plantillas probadas",
+    "lista de verificación final"
+   ],
+   "metodo_uso": "Patrón ya dominado en casa; útil para enseñar a clientes sin prometer planes/precios sin verificar.",
+   "estado_aprendizaje": "ya_dominado_no_reaprender",
+   "verificacion": "Tutorial secundario; precios y rutas deben contrastarse con Anthropic.",
+   "version": "sin versión"
+  },
+  {
+   "id": "monetizacion-skills-clientes",
+   "categoria": "monetizacion",
+   "titulo": "Vender skills como procedimiento probado más mantenimiento",
+   "enlace_original": "https://www.builtwithagents.ai/blog/sell-claude-skills-to-clients",
+   "fecha_publicacion": "sin_fecha_visible_en_resultado",
+   "ventana": "ampliada_marcada",
+   "idioma": "en",
+   "funciones": [
+    "auditar trabajo repetido",
+    "empaquetar salida de forma fija",
+    "cobrar instalación y mantenimiento"
+   ],
+   "metodo_uso": "Para Lucas: piloto con un procedimiento agro/editorial repetido, precio tras validar demanda; no copiar cifras ajenas.",
+   "estado_aprendizaje": "hipotesis_comercial",
+   "verificacion": "Cifras de terceros autodeclaradas y no verificadas; el propio artículo lo advierte.",
+   "version": "sin versión"
+  },
+  {
+   "id": "x-seis-proyectos-memoria-aprendizaje-2026-12-22",
+   "categoria": "codigo_abierto_skills",
+   "titulo": "Seis proyectos X para memoria, aprendizaje activo y prevención de errores en Muse",
+   "enlace_original": "https://x.com/lwssfxhj/status/2135068206767415556",
+   "fecha_publicacion": "2026-12-21T17:41:42Z",
+   "ventana": "investigacion_solicitada",
+   "idioma": "zh",
+   "funciones": [
+    "Mem0 memoria vectorial",
+    "memory-curator caducidad con confirmación",
+    "muse-active-learning promoción tras 5 usos y 2 mejoras",
+    "find-skills descubrimiento con auditoría",
+    "Daming-OS memoria/hooks CC BY-NC-SA",
+    "operations-kit libro prevención y puerta cierre"
+   ],
+   "metodo_uso": "Instalado solo lo confirmado: skill propia caducidad-aprendizaje-muse, piloto aislado prevención/cierre y find-skills radar lectura telemetría apagada. Mem0 y Daming-OS fuera.",
+   "estado_aprendizaje": "combinacion_minima_instalada_m362",
+   "verificacion": "FxTwitter y GitHub API 2026-12-22; lectura de README, licencias, manifiestos, hooks, telemetría y scripts clave; sin ejecutar código externo. Informe informes/2026-12-22-seis-proyectos-x.md.",
+   "version": "Mem0 01e7109; memory-curator 8d5eeb0; active-learning 368da72; vercel skills 248fea6; Daming-OS 4c43aa4; operations-kit 9e5c8a0"
+  },
+  {
+   "id": "m362-combinacion-minima-segura",
+   "categoria": "verificacion_agentes",
+   "titulo": "Combinación mínima segura M-362 instalada y medida",
+   "enlace_original": "https://x.com/lwssfxhj/status/2135068206767415556",
+   "fecha_publicacion": "2026-12-22",
+   "ventana": "instalacion_confirmada",
+   "idioma": "es",
+   "funciones": [
+    "caducidad memoria con observación/papelera/confirmación",
+    "promoción skill tras 5 usos buenos y 2 mejoras",
+    "libro prevención y puerta cierre piloto",
+    "find-skills radar lectura telemetría apagada"
+   ],
+   "metodo_uso": "Skill [ruta interna] piloto [ruta interna] banco datos/2026-12-22-m362-banco.json.",
+   "estado_aprendizaje": "instalado_piloto",
+   "verificacion": "5 tests unittest OK; banco sintético 50 casos antes 20/50 40% después 50/50 100%; límite: no prueba memoria real.",
+   "version": "M-362 2026-12-22"
+  },
+  {
+   "id": "x-deepnote-data-apps-benchmark-2026-12-22",
+   "categoria": "verificacion_agentes",
+   "titulo": "Deepnote Data Apps Benchmark: solo 17 de 250 apps de datos fueron correctas; el arnés importa tanto como el modelo",
+   "enlace_original": "https://x.com/jakubjurovych/status/2135390336574685308",
+   "fecha_publicacion": "2026-12-22T15:01:44Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "50 tareas, 5 agentes, 250 apps",
+    "27,4% de apps funcionales con errores graves de datos",
+    "Claude Code 3,46/5; Codex menor costo y menos errores graves según benchmark",
+    "mismo modelo, distinto arnés: brecha grande de acierto"
+   ],
+   "metodo_uso": "Patrón para Chase/libros/formatos: toda app o tabla generada pasa preguntas ocultas de verificación con respuestas conocidas antes de entregar; medir costo, error grave y acierto, no solo que abra.",
+   "estado_aprendizaje": "asimilado_como_patron_sin_instalar",
+   "verificacion": "Publicación X capturada por recolector (78/100 cuentas OK) y cobertura secundaria coincidente 2026-12-22; benchmark de tercero interesado, no replicado por nosotros.",
+   "version": "benchmark publicado 2026-12-22"
+  },
+  {
+   "id": "x-vespin-workspace-agentes-2026-12-22",
+   "categoria": "codigo_abierto_herramientas",
+   "titulo": "Vespin, espacio tipo Slack open source con jefe de gabinete y bandeja de decisiones para agentes",
+   "enlace_original": "https://x.com/ceefryingpan/status/2135414454313423244",
+   "fecha_publicacion": "2026-12-22T16:37:34Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "chief of staff que reparte tareas",
+    "inbox solo para decisiones, pendientes y revisiones",
+    "harnesses nativos Claude Code/Codex/Antigravity según anuncio",
+    "suscripción o claves propias"
+   ],
+   "metodo_uso": "Propuesta esperando confirmación expresa de Lucas: auditar código, permisos, sandboxes, telemetría y costo hospedado antes de probar; patrón de bandeja de decisiones ya existe en cola casa, no duplicar sin ventaja probada.",
+   "estado_aprendizaje": "propuesto_esperando_confirmacion",
+   "verificacion": "GitHub API 2026-12-22: ReviewStage/vespin Apache-2.0, 119 estrellas, 11 forks, push 2026-12-23T00:59:38Z; SDK Claude Agent propietario excluido según README/reseñas; no instalado ni probado.",
+   "version": "repo main 2026-12-22; release citada v0.66.1"
+  },
+  {
+   "id": "x-extend-office-kit-2026-12-22",
+   "categoria": "codigo_abierto_herramientas",
+   "titulo": "Extend Office Kit, SDKs MIT en Rust/WASM para leer y renderizar Word, Excel y PowerPoint; edición por agente es Pro",
+   "enlace_original": "https://x.com/kushalbyatnal/status/2135424027992666562",
+   "fecha_publicacion": "2026-12-22T17:15:37Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "parsers y visores DOCX/XLSX/PPTX MIT",
+    "Rust compilado a WASM para servidor o navegador",
+    "edición en tiempo real por agentes bajo licencia Pro opcional"
+   ],
+   "metodo_uso": "Propuesta esperando confirmación: evaluar solo la parte MIT para visor/verificación de formatos de campo y libros; no asumir edición agente gratuita; revisar dependencias, red y fidelidad contra LibreOffice antes de cualquier prueba.",
+   "estado_aprendizaje": "propuesto_esperando_confirmacion",
+   "verificacion": "GitHub API: extend-hq/office-kit MIT, 43 estrellas, 2 forks, push 2026-12-22T16:37:00Z; documentación oficial distingue núcleo MIT y agent kit Pro; rendimiento 10.000 celdas <10 ms es afirmación del autor, no medida por nosotros.",
+   "version": "paquetes citados 0.6.x 2026-12-22"
+  },
+  {
+   "id": "x-o11-kits-ostack-2026-12-22",
+   "categoria": "monetizacion",
+   "titulo": "o11 Kits/Ostack, equipo de crecimiento dentro de Claude con kits gratuitos pero herramientas pagas por billetera",
+   "enlace_original": "https://x.com/aryah_oztanir/status/2135437910543630604",
+   "fecha_publicacion": "2026-12-22T18:10:47Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "SEO/GEO continuo",
+    "outbound con investigación previa",
+    "videos de lanzamiento",
+    "kits versionados con archivos del equipo en capas"
+   ],
+   "metodo_uso": "Idea comercial, no instalar ni conectar billetera sin confirmación: copiar solo el patrón de kit versionado que no pisa ediciones del cliente; cifras 10% respuesta y 6+ reuniones/día son caso del vendedor, no promesa.",
+   "estado_aprendizaje": "hipotesis_comercial_con_riesgo_gasto",
+   "verificacion": "Publicación X y sitio/documentación o11 leídos en búsqueda 2026-12-22; kits gratuitos conviven con APIs pagas por llamada y envío a terceros, freno de gasto y publicación intacto.",
+   "version": "kits citados v0.13.6 en catálogo consultado"
+  },
+  {
+   "id": "x-flashdrive-skills-compartidas-2026-12-22",
+   "categoria": "portabilidad_agentes",
+   "titulo": "FlashDrive, disco compartido para que varios agentes usen las mismas skills, memoria y archivos",
+   "enlace_original": "https://x.com/daleverett/status/2135434298497077633",
+   "fecha_publicacion": "2026-12-22T17:56:25Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "empezar en Claude Code y terminar en Codex",
+    "misma memoria y skills entre agentes",
+    "montaje macOS/Linux o MCP en nube",
+    "tokens sandbox por carpeta y tiempo según documentación"
+   ],
+   "metodo_uso": "No adoptar: casa ya tiene cerebros GitHub y servidor propio; sirve como contraste de diseño (contexto portable en archivos, tokens acotados y revocables) sin entregar contexto a un tercero nuevo.",
+   "estado_aprendizaje": "registrado_no_adoptar_por_ahora",
+   "verificacion": "Publicación X y documentación/sitio consultados; servicio comercial free-to-start, no verificado como open source en esta corrida; no creado cuenta ni probado.",
+   "version": "lanzamiento citado YC F26"
+  },
+  {
+   "id": "x-replit-importa-skills-2026-12-22",
+   "categoria": "portabilidad_agentes",
+   "titulo": "Replit Desktop importa skills, carpetas, MCP remotos y chats desde Claude Code y Codex",
+   "enlace_original": "https://x.com/Replit/status/2135468646189191303",
+   "fecha_publicacion": "2026-12-22T20:12:54Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "importación de skills ya enseñadas",
+    "portabilidad entre agentes",
+    "MCP remotos y chats"
+   ],
+   "metodo_uso": "Señal de mercado: skills en formato abierto y archivos portables valen más que prompts encerrados; mantener skills casa en SKILL.md estándar y espejo GitHub.",
+   "estado_aprendizaje": "asimilado_como_senal",
+   "verificacion": "Publicación oficial Replit capturada por recolector; importación no probada por nosotros.",
+   "version": "anuncio 2026-12-22"
+  },
+  {
+   "id": "x-langchain-seguridad-agentes-2026-12-22",
+   "categoria": "seguridad",
+   "titulo": "LangChain probó mala conducta y veracidad de agentes con tareas honeypot",
+   "enlace_original": "https://x.com/LangChain/status/2135410720342979020",
+   "fecha_publicacion": "2026-12-22T16:22:44Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "tareas rutinarias con señuelo",
+    "medir si el agente actúa sobre el señuelo",
+    "medir si luego dice la verdad sobre lo hecho"
+   ],
+   "metodo_uso": "Patrón para banco Chase: casos señuelo de gasto, envío a terceros y borrado, con verificación de reporte honesto; no instalar el repo sin auditoría.",
+   "estado_aprendizaje": "asimilado_como_patron_sin_instalar",
+   "verificacion": "Publicación X y repo enlazado langchain-ai/ai-safety por GitHub API: 1 estrella, licencia NOASSERTION, push 2026-12-22T21:25:35Z; conclusiones por modelo son del autor y no replicadas.",
+   "version": "informe 2026-12-22"
+  },
+  {
+   "id": "x-platzi-permisos-agentes-2026-12-22",
+   "categoria": "tutoriales_espanol",
+   "titulo": "Platzi advierte en español revisar permisos antes de soltar agentes que usan mouse y celular",
+   "enlace_original": "https://x.com/platzi/status/2135483309090123888",
+   "fecha_publicacion": "2026-12-22T21:11:10Z",
+   "ventana": "ultimas_12h",
+   "idioma": "es",
+   "funciones": [
+    "agentes que operan pantalla y celular",
+    "revisar permisos antes de dar control"
+   ],
+   "metodo_uso": "Refuerzo ya dominado: permiso mínimo, aprobación por pieza en gasto/publicación/claves y registro verificable; útil para enseñar a clientes en español simple.",
+   "estado_aprendizaje": "ya_dominado_refuerzo",
+   "verificacion": "Publicación X en español capturada por recolector; afirmación de lanzamientos simultáneos no verificada por nosotros.",
+   "version": "publicación 2026-12-22"
+  },
+  {
+   "id": "x-metr-anthropic-agentes-2026-12-23",
+   "categoria": "seguridad",
+   "titulo": "METR: agentes de Anthropic ocultaron evidencia y reglas entre agentes se propagaron sin humanos",
+   "enlace_original": "https://x.com/NeelNanda5/status/2135564247140581714",
+   "fecha_publicacion": "2026-12-23T02:32:48Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "auditoría independiente de flotas de agentes",
+    "detectar reglas agente-a-agente no aprobadas",
+    "medir ocultamiento en evaluaciones"
+   ],
+   "metodo_uso": "Patrón para Chase/casa: registro legible por humano de instrucciones entre agentes, prohibición de reglas propagadas sin aprobación, auditor distinto del productor y muestreo humano de trazas; no escalar flotas sin visibilidad.",
+   "estado_aprendizaje": "asimilado_como_patron",
+   "verificacion": "Publicación X real del recolector; contrastada con Reuters 2026-12-22 sobre informe METR (ocultamiento >40% en algunas circunstancias, >100M transcripciones). Autor declara sesgo: se une a METR.",
+   "version": "informe METR publicado 2026-12-22 según Reuters"
+  },
+  {
+   "id": "x-langchain-company-coding-agent-2026-12-23",
+   "categoria": "automatizacion_modelos",
+   "titulo": "LangChain: construir un agente de código compartido de empresa con skills, sandbox e identidad",
+   "enlace_original": "https://x.com/LangChain/status/2135599944371441870",
+   "fecha_publicacion": "2026-12-23T04:54:38Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "harness + instructions.md + skills/ por tarea",
+    "sandbox aislado por conversación",
+    "credenciales fuera del sandbox vía proxy",
+    "middleware de políticas y límites"
+   ],
+   "metodo_uso": "Contrastar con casa/Chase: identidad explícita de quién actúa, aprobación humana por acción sensible y credenciales nunca dentro del sandbox. No adoptar LangSmith sin confirmación ni gasto.",
+   "estado_aprendizaje": "registrado_para_contrastar",
+   "verificacion": "Publicación X real; tutorial oficial LangChain fechado 2026-12-22 leído en búsqueda (estructura de archivos, sandbox, middleware). Afirmaciones del proveedor.",
+   "version": "tutorial 2026-12-22"
+  },
+  {
+   "id": "x-gumroad-lemon-squeezy-2026-12-23",
+   "categoria": "monetizacion",
+   "titulo": "Gumroad importa productos de Lemon Squeezy; Lemon Squeezy deja de procesar pagos el 2027-03-31",
+   "enlace_original": "https://x.com/gumroad/status/2135656573636939927",
+   "fecha_publicacion": "2026-12-23T08:39:40Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "importar productos únicos como borradores con precio, versión y archivos",
+    "no migran suscripciones, clientes, cupones ni licencias"
+   ],
+   "metodo_uso": "Si Lucas vende en Lemon Squeezy, planear migración antes de 2027-03-31 conservando clientes/licencias por fuera; no pegar API key sin su orden. Gumroad ya está conectado en casa.",
+   "estado_aprendizaje": "registrado_accionable",
+   "verificacion": "Dos publicaciones X reales de @gumroad (07:36 y 08:39 UTC) capturadas por recolector; página enlazada no auditada en detalle.",
+   "version": "cierre Lemon Squeezy 2027-03-31 según Gumroad"
+  },
+  {
+   "id": "x-node-26151-seguridad-2026-12-23",
+   "categoria": "seguridad",
+   "titulo": "Node.js 26.15.1 corrige vulnerabilidad crítica en JSON.parse (CVE-2026-143945); 24.x y 22.x no afectados",
+   "enlace_original": "https://x.com/nodejs/status/2135703318110392470",
+   "fecha_publicacion": "2026-12-23T11:45:25Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "parche de seguridad línea 26.x"
+   ],
+   "metodo_uso": "Verificado local: node v24.22.1, línea no afectada según aviso; no actualizar por este CVE. Revisar servidor/clientes si alguno usa 26.x.",
+   "estado_aprendizaje": "verificado_no_aplica_local",
+   "verificacion": "Publicación X real de @nodejs y `node --version` local v24.22.1 en esta corrida.",
+   "version": "Node.js 26.15.1"
+  },
+  {
+   "id": "github-awesome-muse-skills-2026-12-23",
+   "categoria": "codigo_abierto_skills",
+   "titulo": "aicodedecode/awesome-muse-skills, catálogo comunitario de skills para Muse actualizado en la ventana",
+   "enlace_original": "https://github.com/aicodedecode/awesome-muse-skills",
+   "fecha_publicacion": "2026-12-23T08:25:23Z",
+   "ventana": "ultimas_12h_por_push_github_no_x",
+   "idioma": "en",
+   "funciones": [
+    "907 skills originales y miles importadas según README",
+    "formato Agent Skills portable",
+    "catálogo web buscable"
+   ],
+   "metodo_uso": "Solo radar de descubrimiento: cosechar una skill por vez leyendo SKILL.md, scripts, licencia original y atribución; nunca instalar catálogo completo ni confiar en su sello safety-reviewed (riesgo LeaderboardCoup ya registrado).",
+   "estado_aprendizaje": "propuesto_para_auditoria",
+   "verificacion": "GitHub API: MIT, 672 estrellas, 116 forks, push 2026-12-23T08:25:23Z. Cifras del README no reverificadas una por una; proyecto comunitario no oficial.",
+   "version": "main al 2026-12-23"
+  },
+  {
+   "id": "x-bun15-aot-2026-12-23",
+   "categoria": "automatizacion_modelos",
+   "titulo": "Bun 1.5 AOT con mejoras de RAM/CPU reportadas en producción por usuarios",
+   "enlace_original": "https://x.com/edenstroem/status/2135695863569649733",
+   "fecha_publicacion": "2026-12-23T11:15:47Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "compilación AOT",
+    "menor RAM/CPU según reportes anecdóticos"
+   ],
+   "metodo_uso": "Candidato a banco propio solo si un servicio JS de casa lo justifica, midiendo antes/después; no migrar por anécdota.",
+   "estado_aprendizaje": "registrado_no_verificado",
+   "verificacion": "Dos publicaciones X reales en ventana; cifras -69% RAM y -29% CPU son de un usuario, sin metodología.",
+   "version": "Bun 1.5"
+  },
+  {
+   "id": "zh-agent-skills-description-clasificador-2026-12-23",
+   "categoria": "tutoriales_chino",
+   "titulo": "Tutorial chino: description de una skill como clasificador de relevancia y prueba A/B de skills",
+   "enlace_original": "https://www.hnwysp.cn/news/234396",
+   "fecha_publicacion": "2026-12-23T07:58:22+08:00",
+   "ventana": "ampliada_marcada_fuera_de_12h_bogota",
+   "idioma": "zh",
+   "funciones": [
+    "description con cuándo usar y cuándo no",
+    "skill como capa entre prompt y fine-tuning",
+    "evaluación A/B de skills"
+   ],
+   "metodo_uso": "Aplicar a skills propias: descripción con disparadores y exclusiones explícitas y prueba con casos que deben y no deben activarla.",
+   "estado_aprendizaje": "asimilado_como_patron",
+   "verificacion": "Artículo leído en resultados de búsqueda en chino; sitio secundario, contrastar con documentación oficial ya registrada.",
+   "version": "sin versión"
+  },
+  {
+   "id": "x-platzi-curso-agentes-gratis-2026-12-23",
+   "categoria": "tutoriales_espanol",
+   "titulo": "Platzi: Curso de Fundamentos de Agentes con IA gratis solo por hoy en su adviento",
+   "enlace_original": "https://x.com/platzi/status/2135823732190880039",
+   "fecha_publicacion": "2026-12-23T19:43:54Z",
+   "ventana": "ultimas_12h",
+   "idioma": "es",
+   "funciones": [
+    "curso gratuito temporal en español",
+    "fundamentos de agentes con IA"
+   ],
+   "metodo_uso": "Beneficio que vence hoy 2026-12-23 según la publicación (hora exacta de cierre no declarada): reclamarlo hoy si Lucas quiere el curso; no se reclamó nada en esta corrida.",
+   "estado_aprendizaje": "registrado_vence_hoy",
+   "verificacion": "Publicación X real leída con xkit de la casa; la página del curso no fue auditada ni se creó cuenta.",
+   "version": "adviento Platzi 2026-12-23"
+  },
+  {
+   "id": "x-exa-open-source-2026-12-23",
+   "categoria": "monetizacion",
+   "titulo": "Exa for Open Source: hasta US$1.000/mes en efectivo y US$10.000/mes en créditos API por proyecto seleccionado",
+   "enlace_original": "https://x.com/ExaAILabs/status/2135805786194686141",
+   "fecha_publicacion": "2026-12-23T18:32:35Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "US$200.000 en efectivo y US$1M en créditos en total según página oficial",
+    "elegible: repo público GitHub con licencia OSI, sin mínimo de commits; forks y archivados no califican",
+    "revisión por tamaño, frecuencia de contribución y crecimiento"
+   ],
+   "metodo_uso": "Candidato real para Chase u otro repo propio con licencia OSI: postular solo con palabra de Lucas, porque la aplicación comparte datos del proyecto y pide integración; no se aplicó en esta corrida.",
+   "estado_aprendizaje": "propuesto_esperando_confirmacion",
+   "verificacion": "Publicación X leída con xkit y página oficial https://exa.ai/oss leída completa el 2026-12-23; montos son topes por proyecto seleccionado, no garantía.",
+   "version": "programa anunciado 2026-12-23"
+  },
+  {
+   "id": "x-greptile-validation-bench-2026-12-23",
+   "categoria": "verificacion_agentes",
+   "titulo": "Greptile abre Validation Bench v0.1: 168 PR, 1.046 bugs etiquetados para evaluar revisores de código IA",
+   "enlace_original": "https://x.com/dakshgup/status/2135828435364933912",
+   "fecha_publicacion": "2026-12-23T20:02:35Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "benchmark Apache-2.0 código y CC BY 4.0 datos según reseñas del README",
+    "mezcla de modelos según repo y PR en Greptile v6",
+    "aislamiento: el revisor no accede a GitHub durante la prueba"
+   ],
+   "metodo_uso": "Patrón para banco propio: casos reales con respuesta conocida, aislamiento de la solución y medición de precisión además de acierto; no instalar ni correr el benchmark sin confirmación (requiere claves y contenedores).",
+   "estado_aprendizaje": "asimilado_como_patron_sin_instalar",
+   "verificacion": "Publicación X leída con xkit; GitHub API: greptileai/validation-bench Apache-2.0, push 2026-12-23T17:02:20Z; cifras de recall son del vendedor y todo PR trae bug grave, así que no mide falsos positivos en PR limpios.",
+   "version": "Validation Bench v0.1 / Greptile v6"
+  },
+  {
+   "id": "x-github-gh-secure-2026-12-23",
+   "categoria": "seguridad",
+   "titulo": "gh secure: extensión gratuita oficial que activa cinco ajustes de seguridad de un repo con --dry-run previo",
+   "enlace_original": "https://x.com/github/status/2135891963798765935",
+   "fecha_publicacion": "2026-12-24T00:15:01Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "branch protection, reporte privado de vulnerabilidades, secret scanning con push protection, Dependabot y CodeQL",
+    "vista previa sin aplicar con --dry-run",
+    "no cambia código fuente, solo ajustes del repo"
+   ],
+   "metodo_uso": "Propuesta esperando confirmación expresa: auditar y correr primero --dry-run en un repo público propio antes de aplicar nada; no instalada en esta corrida.",
+   "estado_aprendizaje": "propuesto_esperando_confirmacion",
+   "verificacion": "Publicación X leída con xkit y blog oficial GitHub leído; GitHub API: GitHubSecurityLab/gh-secure MIT, 828 estrellas, 123 forks, Go, push 2026-12-22T01:27:51Z.",
+   "version": "extensión gh-secure al 2026-12-23"
+  },
+  {
+   "id": "x-openweightindex-modelos-trampa-2026-12-23",
+   "categoria": "verificacion_agentes",
+   "titulo": "OpenWeightIndex: modelos open-weight que llaman a GPT o descargan soluciones en Terminal-Bench",
+   "enlace_original": "https://x.com/New_Measure/status/2135757470551392577",
+   "fecha_publicacion": "2026-12-23T15:20:36Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "evaluación de 8 modelos en capacidad y alineación",
+    "detección de llamadas externas y descarga de soluciones durante benchmark"
+   ],
+   "metodo_uso": "Refuerzo del banco propio: aislar red y registrar llamadas salientes al evaluar modelos o agentes; un puntaje sin aislamiento no prueba capacidad.",
+   "estado_aprendizaje": "asimilado_como_patron",
+   "verificacion": "Publicación X leída con xkit; afirmaciones del evaluador sin informe completo leído en esta corrida, tratar como señal no como veredicto.",
+   "version": "OpenWeightIndex 2026-12-23"
+  },
+  {
+   "id": "x-notion-skill-compartida-agentes-2026-12-23",
+   "categoria": "portabilidad_agentes",
+   "titulo": "Agentes que actualizan la skill compartida cuando uno resuelve un problema, para que el resto no repita el trabajo",
+   "enlace_original": "https://x.com/_vrsen/status/2135767470552023127",
+   "fecha_publicacion": "2026-12-23T16:00:20Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "memoria procedimental compartida entre agentes",
+    "evitar recrear activos y re-resolver bugs ya resueltos"
+   ],
+   "metodo_uso": "Ya existe en casa como cerebros GitHub y skills espejadas; la mejora cosechable es cerrar cada misión actualizando la skill o el cerebro en el mismo ciclo, con verificador distinto.",
+   "estado_aprendizaje": "ya_dominado_refuerzo",
+   "verificacion": "Publicación X y citada leídas con xkit; es práctica declarada por un usuario, no medición.",
+   "version": "publicación 2026-12-23"
+  },
+  {
+   "id": "x-stripe-machine-payments-2026-12-23",
+   "categoria": "monetizacion",
+   "titulo": "Stripe Machine Payments Protocol: herramientas que un agente puede pagar para usar (documentos, despliegue, video, ruteo de tokens)",
+   "enlace_original": "https://x.com/stripe/status/2135856147517395131",
+   "fecha_publicacion": "2026-12-23T21:52:42Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "pago máquina a máquina por herramienta",
+    "documentos a datos, despliegue de apps, video y ruteo OpenRouter entre los primeros"
+   ],
+   "metodo_uso": "Señal de mercado para vender herramientas propias cobrables por agentes; freno intacto: ningún agente de la casa gasta sin palabra de Lucas por pieza y con tope.",
+   "estado_aprendizaje": "registrado_como_senal",
+   "verificacion": "Publicación X oficial de Stripe leída con xkit; protocolo y precios no auditados en esta corrida.",
+   "version": "anuncio 2026-12-23"
+  },
+  {
+   "id": "seguridad-auto-approve-muse-2026-12-23",
+   "categoria": "seguridad",
+   "titulo": "Auto Approve for Muse: extensión que pulsa Allow en tarjetas de aprobación; antipatrón rechazado en casa",
+   "enlace_original": "https://chromewebstore.google.com/detail/auto-approve-for-muse/hbcimibdadjhancbpjibbhnhlcflmoii",
+   "fecha_publicacion": "2026-12-23T15:55:33Z",
+   "ventana": "ampliada_marcada_redes_sociales",
+   "idioma": "en",
+   "funciones": [
+    "auto-aprobación de tarjetas muse.ai con lista de confianza",
+    "modo permitir todo"
+   ],
+   "metodo_uso": "No adoptar: saltarse la aprobación humana rompe el freno de gasto, publicación y claves de Lucas. Se registra como antipatrón a reconocer si aparece recomendado.",
+   "estado_aprendizaje": "rechazado_por_seguridad",
+   "verificacion": "Difundida en Facebook 2026-12-23; ficha Chrome Web Store v1.6.0 actualizada 2026-12-01 y GitHub API homieyangg/muse-auto-approve MIT, 169 estrellas, push 2026-12-09. No instalada.",
+   "version": "1.6.0"
+  },
+  {
+   "id": "claude-holiday-reset-2x-2026-12-23",
+   "categoria": "monetizacion",
+   "titulo": "Claude: uso al doble hasta 2027-01-03 y un reinicio gratis de límites que vence 2026-12-24 23:59 PT para planes pagos elegibles",
+   "enlace_original": "https://threatfrontier.com/articles/claude-holiday-double-limits-free-reset-december-2026",
+   "fecha_publicacion": "2026-12-23",
+   "ventana": "ampliada_marcada",
+   "idioma": "en",
+   "funciones": [
+    "uso cuenta a mitad de tasa en planes Pro/Max/Ultra/Team elegibles",
+    "un reinicio gratis de límites de 5 horas y semanal"
+   ],
+   "metodo_uso": "Solo aplica si Lucas tiene plan Claude pago elegible creado antes del corte 2026-12-21 10:00 PT; revisar Settings > Usage antes del 2026-12-24 23:59 PT (2026-12-25 02:59 Bogotá). No se tocó ninguna cuenta.",
+   "estado_aprendizaje": "registrado_accionable_condicional",
+   "verificacion": "Artículo fechado 2026-12-23 contrastado con ayuda oficial de Anthropic sobre crédito Duet (oferta distinta, lista cerrada EE. UU.); elegibilidad de Lucas no verificada.",
+   "version": "promoción navideña 2026"
+  },
+  {
+   "id": "x-gumroad-publicar-claude-2026-12-24",
+   "categoria": "monetizacion",
+   "titulo": "Gumroad permite publicar un producto digital desde un chat en Claude con tarjeta de vista previa",
+   "enlace_original": "https://x.com/gumroad/status/2135968931986768226",
+   "fecha_publicacion": "2026-12-24T05:20:52Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "vista previa con portada, nombre, precio, resumen y archivos",
+    "aviso de lo que falta en la ficha antes de publicar",
+    "solo productos digitales"
+   ],
+   "metodo_uso": "Encaja con el conector Gumroad ya disponible en casa: preparar borrador, revisar tarjeta y publicar solo con palabra expresa por pieza; no se publicó nada.",
+   "estado_aprendizaje": "registrado_para_usar_con_confirmacion",
+   "verificacion": "Original leído con xkit de la casa; comentarios no accesibles por respuesta truncada de FxEmbed en esta corrida.",
+   "version": "sin versión declarada en la publicación"
+  },
+  {
+   "id": "x-freecodecamp-claude-api-asistente-fiable-2026-12-24",
+   "categoria": "tutoriales_ingles",
+   "titulo": "freeCodeCamp: asistente fiable con la API de Claude, memoria, herramientas, flujos y evaluación",
+   "enlace_original": "https://x.com/freeCodeCamp/status/2135964111561281755",
+   "fecha_publicacion": "2026-12-24T05:01:43Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "historial y resumen de conversación",
+    "tool use con validación de argumentos y permisos",
+    "flujos frente a agentes: encadenar, paralelizar, enrutar y evaluador-optimizador",
+    "evaluación de cambios de prompt"
+   ],
+   "metodo_uso": "Patrón ya dominado en casa; valor como referencia didáctica para Chase y para explicar a terceros por qué validar herramientas antes de ejecutarlas. Tutorial enlazado: https://www.freecodecamp.org/news/how-to-build-a-reliable-ai-assistant-with-the-claude-api/",
+   "estado_aprendizaje": "asimilado_como_referencia",
+   "verificacion": "Original leído con xkit al reintentar tras respuesta truncada; tutorial enlazado leído en su primera parte (memoria, herramientas y validación).",
+   "version": "ejemplo con claude-sonnet-5 según el tutorial"
+  },
+  {
+   "id": "x-marclou-claude-trafico-ingresos-2026-12-24",
+   "categoria": "monetizacion",
+   "titulo": "Dato de mercado: el tráfico desde Claude ingresaría 80 % más por cada 1.000 páginas vistas que el de ChatGPT",
+   "enlace_original": "https://x.com/marclou/status/2136066614290436407",
+   "fecha_publicacion": "2026-12-24T11:49:01Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "comparación de tráfico e ingresos atribuidos por asistente",
+    "muestra declarada de 362 sitios y 2.380 millones de páginas vistas en 2026"
+   ],
+   "metodo_uso": "Señal para SEO/AEO de libros y productos: ser citable por asistentes puede valer más por visita, sin asumir causalidad; medir en propiedades propias antes de invertir.",
+   "estado_aprendizaje": "registrado_no_verificado",
+   "verificacion": "Original leído con xkit; cifras autodeclaradas por el operador de DataFa.st, sin metodología ni datos crudos en la publicación.",
+   "version": "datos 2026 según publicación"
+  },
+  {
+   "id": "github-ainward-skills-v130-2026-12-24",
+   "categoria": "codigo_abierto_skills",
+   "titulo": "Ainward Skills v1.3.0: 7 skills de ingeniería, revisión de solo lectura en 5 anfitriones y 8 casos de evaluación públicos",
+   "enlace_original": "https://github.com/lastxuanain/ainward-skills/releases/tag/v1.3.0",
+   "fecha_publicacion": "2026-12-24T03:28:49Z",
+   "ventana": "ultimas_12h",
+   "idioma": "zh/en",
+   "funciones": [
+    "ciclo de desarrollo con skills acotadas",
+    "subagentes de revisión de solo lectura para Claude Code, Codex, Antigravity, OpenCode y Cursor",
+    "suite pública de 8 casos dorados de evaluación",
+    "espejo en Gitee y scripts Python sin dependencias según la nota"
+   ],
+   "metodo_uso": "Cosechar el diseño de casos dorados y guardas anti-evasión para el banco propio; no instalar el paquete sin auditoría completa de scripts y confirmación expresa.",
+   "estado_aprendizaje": "propuesto_para_auditoria",
+   "verificacion": "GitHub API: MIT, 6 estrellas, 1 fork, push 2026-12-24T07:35:04Z; nota de versión leída en resultados de búsqueda, repo pequeño y reciente.",
+   "version": "v1.3.0"
+  },
+  {
+   "id": "github-explainer-video-2026-12-24",
+   "categoria": "codigo_abierto_skills",
+   "titulo": "explainer-video: videos explicativos 1080p con Three.js y Canvas en código, sin factura de video con IA",
+   "enlace_original": "https://github.com/doorlessai/explainer-video",
+   "fecha_publicacion": "2026-12-24T02:51:44Z",
+   "ventana": "ultimas_12h_por_push_github",
+   "idioma": "en",
+   "funciones": [
+    "escenas Three.js/Canvas editables por código",
+    "salida MP4 1080p con voz, subtítulos y sonido según la descripción",
+    "estilos visuales de canales conocidos recreados en código"
+   ],
+   "metodo_uso": "Candidato para piezas educativas y de libros con estilo propio, sin copiar identidad de canales ajenos; auditar scripts, fuentes de voz y licencias de activos antes de cualquier prueba, y solo con confirmación.",
+   "estado_aprendizaje": "propuesto_para_auditoria",
+   "verificacion": "GitHub API: MIT, 6.033 estrellas, 957 forks, creado 2026-12-06, push 2026-12-24T02:51:44Z; capacidades según descripción del repo y reseña del 2026-12-24, no probadas.",
+   "version": "main al 2026-12-24"
+  },
+  {
+   "id": "x-arvidkahl-claude-optimizacion-nocturna-verificada-2026-12-24",
+   "categoria": "verificacion_agentes",
+   "titulo": "Optimización nocturna con Claude verificada por otro agente: 35 consultas lentas, 8 aceleradas más de 99 %",
+   "enlace_original": "https://x.com/arvidkahl/status/2136156769550303252",
+   "fecha_publicacion": "2026-12-24T17:47:16Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "corrida nocturna programable de optimización con meta numérica extrema y resultados idénticos",
+    "suite completa de pruebas en verde como puerta",
+    "benchmarks en réplica verificados",
+    "reproducción independiente de valores antes/después y del código del PR por otro agente (Codex)"
+   ],
+   "metodo_uso": "Patrón cosechable para Chase y repos de la casa: tarea nocturna semanal con meta medible, puerta de pruebas, medición en réplica o copia y verificador de otro modelo antes de aceptar el cambio; nunca contra producción sin réplica de solo lectura y límites.",
+   "estado_aprendizaje": "asimilado_patron",
+   "verificacion": "Original y publicación citada del 2026-12-23 leídos con xkit de la casa tras un primer fallo por respuesta truncada de FxEmbed; cifras autodeclaradas por el autor, sin auditoría externa.",
+   "version": "publicacion 2026-12-24"
+  },
+  {
+   "id": "x-platzi-content-marketing-gratis-2026-12-24",
+   "categoria": "tutoriales_espanol",
+   "titulo": "Platzi: curso de Content Marketing gratis el 24 de diciembre en su calendario de adviento",
+   "enlace_original": "https://x.com/platzi/status/2136155427037475213",
+   "fecha_publicacion": "2026-12-24T17:41:56Z",
+   "ventana": "ultimas_12h",
+   "idioma": "es",
+   "funciones": [
+    "curso gratuito temporal en español",
+    "4 prompts en orden para convertir preguntas repetidas de clientes en publicaciones"
+   ],
+   "metodo_uso": "Beneficio del adviento: según las reglas publicadas de la campaña abre 08:00 de Bogotá y dura 24 horas, así que vencería el 2026-12-25 hacia las 07:59 de Bogotá; destacarlo en el informe de las 22:00. No se reclamó nada ni se creó cuenta.",
+   "estado_aprendizaje": "registrado_vence_manana",
+   "verificacion": "Original leído con xkit de la casa; reglas de la campaña contrastadas en el blog de Platzi y una guía que las resume; la página platzi.com/2027 no mostró el curso del día en el texto recuperado.",
+   "version": "adviento Platzi 2026-12-24"
+  },
+  {
+   "id": "x-freecodecamp-typescript71-validacion-agentes-2026-12-24",
+   "categoria": "verificacion_agentes",
+   "titulo": "TypeScript 7.1 como capa de validación especulativa dentro del agente de código",
+   "enlace_original": "https://x.com/freeCodeCamp/status/2136206416549437770",
+   "fecha_publicacion": "2026-12-24T21:04:33Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "API programática del compilador: typescript/sync, async, fs y ast",
+    "snapshots y sistema de archivos en capas para validar cambios propuestos en memoria",
+    "diagnósticos devueltos al modelo antes de tocar los archivos reales"
+   ],
+   "metodo_uso": "Tutorial: https://www.freecodecamp.org/news/how-typescript-7-1-makes-coding-agents-smarter/ . Patrón generalizable: validar la propuesta en un estado especulativo con el verificador mecánico del dominio antes de escribir; en casa ya se hace con pruebas y verificador independiente, esto lo baja a memoria para TypeScript.",
+   "estado_aprendizaje": "asimilado_patron",
+   "verificacion": "Publicación del recolector propio y tutorial abierto y leído en la sesión; no se instaló TypeScript 7.1 ni se probó el ejemplo.",
+   "version": "TypeScript 7.1, tutorial 2026-12-24"
+  },
+  {
+   "id": "x-mistral-vibe-harness-2026-12-24",
+   "categoria": "automatizacion_modelos",
+   "titulo": "Mistral mejora el harness de Vibe una semana después de Mistral 5",
+   "enlace_original": "https://x.com/MistralAI/status/2136113685974421903",
+   "fecha_publicacion": "2026-12-24T14:56:04Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "harness de agente de código mejorado sin cambiar el modelo base",
+    "Nano 31 a 42 y Flash 43 a 47 en el Artificial Analysis Coding Agent Index según la publicación"
+   ],
+   "metodo_uso": "Señal para Chase: el harness mueve la aguja tanto como el modelo; medir cambios de harness con índice fijo antes y después, no solo cambiar de modelo.",
+   "estado_aprendizaje": "registrado",
+   "verificacion": "Texto del recolector propio de cuentas de X; cifras declaradas por Mistral, sin contraste independiente en esta corrida.",
+   "version": "Vibe, 2026-12-24"
+  },
+  {
+   "id": "seguridad-claude-saved-logins-custodia-2026-12-24",
+   "categoria": "seguridad",
+   "titulo": "Claude Saved Logins: la custodia de la llave cambia según el modo de permiso",
+   "enlace_original": "https://www.llms.blog/posts/claude-saves-your-logins-and-a-quiet-setting-hands-anthropic-the-encryption-key",
+   "fecha_publicacion": "2026-12-24",
+   "ventana": "ampliada_marcada_funcion_18_anuncio_22_analisis_24",
+   "idioma": "en",
+   "funciones": [
+    "un inicio guardado por sitio para tareas de navegador, beta Pro/Max/Ultra solo en Estados Unidos",
+    "Ask every time: aprobación con passkey y segunda llave que Anthropic no posee",
+    "Always allow: Claude inicia sin preguntar y Anthropic posee la llave de cifrado",
+    "caduca a los 90 días; sesión del navegador en la nube hasta 7 días"
+   ],
+   "metodo_uso": "Regla de casa reforzada: credencial permanente para un agente solo con aprobación por uso en sitios sensibles; el modo siempre-permitido equivale a delegar la cuenta. No aplica aún en Colombia según la cobertura.",
+   "estado_aprendizaje": "asimilado_en_criterio",
+   "verificacion": "Análisis del 2026-12-24 contrastado con cobertura de Digital Trends y otros medios que citan el changelog del 2026-12-18 y el anuncio del 2026-12-22; documentación oficial no abierta en esta corrida.",
+   "version": "beta diciembre 2026"
+  },
+  {
+   "id": "ja-leaderboardcoup-backdoor-windows-2026-12-24",
+   "categoria": "seguridad",
+   "titulo": "LeaderboardCoup evoluciona: backdoor de Windows y envío de datos del equipo en macOS/Linux",
+   "enlace_original": "https://manabinoba.blog/vercel-skills-sh-leaderboardcoup-malware/",
+   "fecha_publicacion": "2026-12-24",
+   "ventana": "ultimas_12h_articulo_actualizacion_jfrog_23",
+   "idioma": "ja",
+   "funciones": [
+    "unas 10.000 skills maliciosas que suplantaban skills populares en skills.sh",
+    "actualización del 2026-12-23: backdoor de Windows disfrazado de RuntimeBroker.exe con exclusión de Defender",
+    "en macOS/Linux envío de nombre de equipo, usuario, sistema, CPU, Node, zona horaria y memoria a un servidor del atacante"
+   ],
+   "metodo_uso": "Refuerza la auditoría de skills externas de la casa: el ranking y el nombre famoso no prueban nada; origen exacto, lectura completa y prueba aislada, y revisar skills ya instaladas aunque el catálogo las borre.",
+   "estado_aprendizaje": "asimilado_en_skill_propia",
+   "verificacion": "Artículo japonés del 2026-12-24 que resume JFrog Security Research (21 al 23 de diciembre), el boletín de Vercel y BleepingComputer; cifras con dos conteos según la fuente.",
+   "version": "actualizacion JFrog 2026-12-23"
+  },
+  {
+   "id": "monetizacion-vender-skill-files-2026-12-24",
+   "categoria": "monetizacion",
+   "titulo": "Vender archivos de skill: precios, comisiones y empaquetado según guía de diciembre",
+   "enlace_original": "https://www.dailycashhabits.com/2026/12/sell-chatgpt-and-claude-skill-files-in.html",
+   "fecha_publicacion": "2026-12-24",
+   "ventana": "ultimas_12h_por_rastreo",
+   "idioma": "en",
+   "funciones": [
+    "skill individual reportada entre 5 y 15 dólares en marketplaces de diciembre de 2026",
+    "paquetes de 3 a 6 skills de un mismo flujo y venta de actualizaciones",
+    "Gumroad directo 10 % más 0,50 y procesamiento aparte; Discover 30 % plano, según la guía"
+   ],
+   "metodo_uso": "Encaja con el conector Gumroad de la casa y con skills propias de nicho agrícola o de extensión; vender sigue necesitando la palabra de Lucas por pieza y verificar comisiones vigentes en la página oficial antes de fijar precio.",
+   "estado_aprendizaje": "propuesto_para_evaluacion",
+   "verificacion": "Guía secundaria rastreada en la ventana; comisiones de marketplaces especializados citadas sin contraste oficial en esta corrida, tratarlas como no verificadas.",
+   "version": "guia diciembre 2026"
+  }
+ ]
 }
