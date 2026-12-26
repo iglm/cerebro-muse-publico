@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T08:00:00-05:00",
+ "actualizado": "2026-12-25T20:00:00-05:00",
  "nota": "Version publica sanitizada: hallazgos, enlaces y verificacion; sin datos personales ni rutas internas.",
  "categorias": [
   "automatizacion_modelos",
@@ -944,6 +944,150 @@
    ],
    "verificacion": "Resultados de búsqueda en español leídos el 2026-12-25 (guía actualizada hace 3 días, skills hace 5, superpoderes hace 9 según el buscador); afirmaciones de planes y disponibilidad no reverificadas contra Meta en esta corrida.",
    "version": "repositorio citado v1.2"
+  },
+  {
+   "id": "en-claude-migracion-vercel-cloudflare-johnrush-2026-12-25",
+   "categoria": "automatizacion_modelos",
+   "titulo": "Migración completa de Vercel a Cloudflare encargada a Claude con un solo encargo cerrado: solo interrumpir por llaves y probar bugs, seguridad, SEO, crones y webhooks",
+   "enlace_original": "https://x.com/johnrush/status/2136498056757473583",
+   "fecha_publicacion": "2026-12-25T16:23:25Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "encargo de punta a punta con una sola interrupción permitida: pedir las llaves que solo el dueño puede dar",
+    "lista explícita de lo que las migraciones suelen olvidar: crones, webhooks, seguridad y SEO, con prueba final pedida en el mismo encargo",
+    "cifras autodeclaradas por el autor: 4 horas en total, costo 12 % de su suscripción semanal de US$100 y hospedaje de US$1.100 a US$47 al mes"
+   ],
+   "metodo_uso": "Patrón de encargo para migraciones propio (servidor, repos, despliegues): resultado cerrado, única interrupción legítima nombrada, lista de olvidos frecuentes y verificación final dentro del mismo encargo. Las cifras son del autor y no se dan por probadas; el valor es el molde del encargo y la señal de que el costo de cambiar de proveedor cae cuando un agente hace la migración.",
+   "estado_aprendizaje": "asimilado_como_patron",
+   "verificacion": "Texto completo leído del recolector propio (API pública FxTwitter, cuenta vigilada); xkit falló esta noche por cuerpo truncado en FxEmbed y los comentarios quedan declarados no leídos. Cifras sin verificación independiente.",
+   "version": "sin versión"
+  },
+  {
+   "id": "en-skillforge-27-skills-revisor-antislope-2026-12-25",
+   "categoria": "codigo_abierto_skills",
+   "titulo": "Skillforge: 27 skills universales MIT con equipo de subagentes y un revisor jefe cuyo trabajo es rechazar el trabajo flojo de IA",
+   "enlace_original": "https://github.com/Sal-zinho/skillforge",
+   "fecha_publicacion": "2026-12-25T23:11:27Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "27 skills en formato abierto SKILL.md para Muse, Claude Code, Codex, Cursor, Copilot y Gemini",
+    "equipo de 10 personalidades de subagente con un Lead Reviewer que rechaza AI slop antes de que entre al código",
+    "procedimientos con estándar real: seguridad git con rama de respaldo y --force-with-lease, migraciones de base de datos expand-contract con rollback ensayado, accesibilidad, depuración y hooks que bloquean comandos destructivos"
+   ],
+   "metodo_uso": "Cosechar patrones, no instalar en bloque: el revisor anti-flojo ya existe en el entorno propio como verificador independiente, pero expand-contract para migraciones y el hook anti-destructivos son candidatos a comparar contra las skills propias. Trae scripts de instalación y hooks, así que cualquier adopción exige auditoría previa y confirmación expresa de el dueño.",
+   "estado_aprendizaje": "propuesto_esperando_confirmacion",
+   "verificacion": "Artículo de dev.to del 2026-12-25T23:11:27Z y repositorio verificado por API de GitHub autenticada: MIT, 1 estrella, creado 2026-12-11, último empuje 2026-12-25T23:28:17Z, README leído. Proyecto nuevo y sin tracción todavía; no instalado ni probado.",
+   "version": "sin versión publicada"
+  },
+  {
+   "id": "zh-muslink-v074-claude-local-2026-12-25",
+   "categoria": "codigo_abierto_herramientas",
+   "titulo": "MuseLink v0.7.4: extender Muse a los computadores propios con aprobación y evidencia en Git, MIT y actualizaciones firmadas con Minisign",
+   "enlace_original": "https://github.com/Aenvo/MuseLink/releases/tag/v0.7.4",
+   "fecha_publicacion": "2026-12-25T15:13:07Z",
+   "ventana": "ultimas_12h",
+   "idioma": "zh",
+   "funciones": [
+    "despachar tareas a agentes de código locales con aprobación del dueño y revisión con evidencia en Git",
+    "comandos en sandbox y gestión de varios dispositivos desde Muse por su conector oficial, según la descripción del repo",
+    "instaladores Windows, Linux y macOS con SHA256SUMS y actualización dentro de la app verificada con Minisign; el paquete de macOS aún no tiene firma ni notarización de Apple"
+   ],
+   "metodo_uso": "Es el mismo problema que un puente local propio resuelve en el entorno propio (manos locales con aprobación y llave limitada), así que vale como contraste de diseño y de empaquetado firmado, no como reemplazo. No instalar ni probar sin confirmación expresa de el dueño y auditoría de código, permisos y red.",
+   "estado_aprendizaje": "propuesto_esperando_confirmacion",
+   "verificacion": "Versión y notas leídas por API de GitHub autenticada: MIT, 940 estrellas, v0.7.4 publicada 2026-12-25T15:13:07Z. Afirmaciones de seguridad del propio proyecto, sin auditoría propio.",
+   "version": "v0.7.4"
+  },
+  {
+   "id": "ja-descripcion-skill-cuando-no-usar-houserossa-2026-12-25",
+   "categoria": "tutoriales_japones",
+   "titulo": "Tutorial japonés con prueba propia: la descripción de una skill debe decir cuándo NO usarla, y eso revela la skill que falta",
+   "enlace_original": "https://houserossa.co.jp/claude-skill/",
+   "fecha_publicacion": "2026-12-25T19:41:20+09:00",
+   "ventana": "ampliada_marcada",
+   "idioma": "ja",
+   "funciones": [
+    "prueba con 6 pedidos y 3 skills, 3 veces cada uno: con descripciones cortas, 4 de 6 pedidos cayeron en la skill de descripción más amplia y la correcta nunca fue elegida",
+    "al escribir cuándo no usar cada skill, el pedido de agradecimiento quedó sin destino y eso reveló que faltaba una skill, en vez de caer en la equivocada",
+    "regla de cierre: al añadir una skill, leer todas las descripciones juntas buscando palabras repetidas y destinos huérfanos del cuándo-no"
+   ],
+   "metodo_uso": "Aplicar a las skills propias propio: descripción con cuándo sí y cuándo no, y prueba de selección con pedidos parecidos antes de dar una skill por cerrada. Complementa el criterio 5/10 registrado esta mañana; no hace falta skill nueva.",
+   "estado_aprendizaje": "asimilado_como_patron",
+   "verificacion": "Artículo completo leído el 2026-12-25, con fuentes oficiales de Anthropic verificadas por el autor ese día y prueba propia declarada como pequeña (solo descripciones, no la app). Publicado 05:41 de Bogotá, antes de la ventana de 12 horas; se marca ventana ampliada.",
+   "version": "sin versión"
+  },
+  {
+   "id": "zh-ecosistema-muse-github-138-proyectos-2026-12-25",
+   "categoria": "nuevas_formas_uso",
+   "titulo": "Encuesta china actualizada hoy del ecosistema de Muse en GitHub: 138 proyectos revisados y advertencia sobre la franja gris de cuentas múltiples",
+   "enlace_original": "https://muse-keaimiao.nodeloc.wiki/posts/meta-muse-ecosystem-2026-12-01",
+   "fecha_publicacion": "actualizada_2026-12-25",
+   "ventana": "ultimas_12h_por_actualizacion",
+   "idioma": "zh",
+   "funciones": [
+    "138 proyectos seleccionados de 159 candidatos deduplicados, con cifras refrescadas y medidas el 2026-12-25, en ocho categorías: SDK, puentes, clientes, skills, alternativas abiertas",
+    "señala la franja gris: gestores de muchas cuentas, protocolos de invitación y registro investigados por terceros",
+    "alternativas abiertas que copian la forma de Muse con aprobación previa, como suparagent con 7.413 estrellas según la encuesta"
+   ],
+   "metodo_uso": "Mapa de mercado y de riesgo: sirve para saber qué ya existe antes de construir y para no tocar la franja gris de cuentas múltiples, que en el entorno propio está prohibida. Cifras de la encuesta, no reverificadas una por una en esta corrida.",
+   "estado_aprendizaje": "registrado_como_senal_mercado",
+   "verificacion": "Resultados de búsqueda en chino leídos el 2026-12-25 con la nota de actualización de ese día; no se abrió cada repositorio citado.",
+   "version": "encuesta actualizada 2026-12-25"
+  },
+  {
+   "id": "en-freecodecamp-policy-as-code-opa-2026-12-25",
+   "categoria": "seguridad",
+   "titulo": "freeCodeCamp: gobernar el código de infraestructura generado por IA con Policy as Code y Open Policy Agent",
+   "enlace_original": "https://x.com/freeCodeCamp/status/2136509699843309578",
+   "fecha_publicacion": "2026-12-25T17:09:41Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "manual gratuito sobre Rego, revisión de planes de Terraform y puertas de política en CI",
+    "control de admisión en Kubernetes para cambios de infraestructura escritos por IA",
+    "idea central: el código generado puede ser sintácticamente correcto y aun así inseguro, así que la política se verifica con máquina, no con lectura"
+   ],
+   "metodo_uso": "Patrón trasladable a el entorno propio: reglas duras verificadas por máquina antes de aplicar cambios de servidor o despliegue, en vez de confiar en que el agente las recuerde. No se instaló OPA ni se probó el manual.",
+   "estado_aprendizaje": "registrado_como_patron",
+   "verificacion": "Publicación original leída del recolector propio con enlace al manual; el manual completo no se leyó en esta corrida.",
+   "version": "sin versión"
+  },
+  {
+   "id": "en-dlnew-deepseek-gratis-semanal-2026-12-25",
+   "categoria": "monetizacion",
+   "titulo": "dl.new: 10 millones de tokens semanales gratis de DeepSeek V4.1 Flash sin tarjeta, que el propio servicio traduce a unas 100 a 130 peticiones de agente",
+   "enlace_original": "https://taptoagent.com/blog/dl-new-free-deepseek-api-10m-tokens-week.html",
+   "fecha_publicacion": "2026-12-25",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "plan gratis sin tarjeta, con inicio de sesión por GitHub y una cuenta por persona",
+    "la cifra grande lleva letra pequeña del propio servicio: 95,5 % de caché aplicado y unas 100 a 130 peticiones semanales reales, con reinicio los lunes 00:00 UTC y pausa dura al agotar",
+    "endpoint compatible con OpenAI y con Anthropic para usar la misma cuota desde código propio; enrutador e instalador abiertos, router Apache-2.0 según la reseña"
+   ],
+   "metodo_uso": "Candidato a cuota gratuita para Chase o para pruebas, solo si el dueño lo aprueba: es un enrutador alojado por terceros, así que lo que pase por él lo ve un tercero y no sirve para datos privados. No se creó cuenta ni se reclamó nada.",
+   "estado_aprendizaje": "propuesto_esperando_confirmacion",
+   "verificacion": "Reseña del 2026-12-25 leída en resultados, contrastada por su autor contra la página oficial del plan gratis ese día; la reseña declara no haberse registrado ni probado sesiones.",
+   "version": "plan gratis vigente al 2026-12-25"
+  },
+  {
+   "id": "en-openhands-100-creditos-datos-entrenamiento-2026-12-25",
+   "categoria": "seguridad",
+   "titulo": "OpenHands ofrece US$100 en créditos a cambio de compartir los datos de interacción del agente para entrenar modelos: el precio es el dato",
+   "enlace_original": "https://tahoo.tech/resources/openhands-100-free-credits-ai-coding-agents",
+   "fecha_publicacion": "verificado_2026-12-25",
+   "ventana": "ultimas_12h_por_verificacion",
+   "idioma": "en",
+   "funciones": [
+    "US$100 en créditos para agentes de código tras aprobación, con correo, usuario de GitHub y nota del proyecto",
+    "a cambio, los datos de interacción del agente se comparten con micro1 para entrenamiento de modelos",
+    "sin fecha de fin ni de vencimiento de créditos publicada según la reseña; la alternativa sin compartir es autoalojar OpenHands con llave propia"
+   ],
+   "metodo_uso": "Antipatrón registrado para no caer: créditos gratis que se pagan con datos no se reclaman para trabajo propio ni de clientes. Queda como aviso; no se aplicó ni se reclamó nada.",
+   "estado_aprendizaje": "registrado_como_aviso",
+   "verificacion": "Reseña verificada el 2026-12-25 contra la fuente oficial según su autor, leída en resultados; términos completos no leídos en esta corrida.",
+   "version": "sin versión"
   }
  ]
 }
