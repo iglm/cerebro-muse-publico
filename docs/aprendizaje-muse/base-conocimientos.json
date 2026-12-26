@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T20:00:00-05:00",
+ "actualizado": "2026-12-26T08:00:00-05:00",
  "mision": "M-362",
  "nota": "X estricto 12h con ampliación marcada; Claude/Muse se interpreta como ecosistema Claude/Agent Skills por las palabras clave, sin asumir que todo aplica a Muse.",
  "categorias": [
@@ -65,7 +65,7 @@
     "video programado",
     "simulaciones y escenas 3D editables por datos/código"
    ],
-   "metodo_uso": "Idea para piezas educativas del usuario: escena parametrizada y regenerable, verificando salida visual antes de publicar.",
+   "metodo_uso": "Idea para piezas educativas de Lucas: escena parametrizada y regenerable, verificando salida visual antes de publicar.",
    "estado_aprendizaje": "registrado_para_probar",
    "verificacion": "Publicación real en español; afirmaciones de capacidad no probadas por nosotros.",
    "version": "Claude Opus 5.6 según publicación"
@@ -232,7 +232,7 @@
     "empaquetar salida de forma fija",
     "cobrar instalación y mantenimiento"
    ],
-   "metodo_uso": "Paral usuario: piloto con un procedimiento agro/editorial repetido, precio tras validar demanda; no copiar cifras ajenas.",
+   "metodo_uso": "Para Lucas: piloto con un procedimiento agro/editorial repetido, precio tras validar demanda; no copiar cifras ajenas.",
    "estado_aprendizaje": "hipotesis_comercial",
    "verificacion": "Cifras de terceros autodeclaradas y no verificadas; el propio artículo lo advierte.",
    "version": "sin versión"
@@ -272,7 +272,7 @@
     "libro prevención y puerta cierre piloto",
     "find-skills radar lectura telemetría apagada"
    ],
-   "metodo_uso": "Skill la carpeta local del sistema piloto la carpeta local del sistema banco datos/2026-12-22-m362-banco.json.",
+   "metodo_uso": "Skill ~/workspace/custom-skills/caducidad-aprendizaje-muse/SKILL.md; piloto ~/workspace/aprendizaje-muse/piloto-operaciones; banco datos/2026-12-22-m362-banco.json.",
    "estado_aprendizaje": "instalado_piloto",
    "verificacion": "5 tests unittest OK; banco sintético 50 casos antes 20/50 40% después 50/50 100%; límite: no prueba memoria real.",
    "version": "M-362 2026-12-22"
@@ -473,7 +473,7 @@
     "importar productos únicos como borradores con precio, versión y archivos",
     "no migran suscripciones, clientes, cupones ni licencias"
    ],
-   "metodo_uso": "Si el usuario vende en Lemon Squeezy, planear migración antes de 2027-03-31 conservando clientes/licencias por fuera; no pegar API key sin su orden. Gumroad ya está conectado en casa.",
+   "metodo_uso": "Si Lucas vende en Lemon Squeezy, planear migración antes de 2027-03-31 conservando clientes/licencias por fuera; no pegar API key sin su orden. Gumroad ya está conectado en casa.",
    "estado_aprendizaje": "registrado_accionable",
    "verificacion": "Dos publicaciones X reales de @gumroad (07:36 y 08:39 UTC) capturadas por recolector; página enlazada no auditada en detalle.",
    "version": "cierre Lemon Squeezy 2027-03-31 según Gumroad"
@@ -559,7 +559,7 @@
     "curso gratuito temporal en español",
     "fundamentos de agentes con IA"
    ],
-   "metodo_uso": "Beneficio que vence hoy 2026-12-23 según la publicación (hora exacta de cierre no declarada): reclamarlo hoy si el usuario quiere el curso; no se reclamó nada en esta corrida.",
+   "metodo_uso": "Beneficio que vence hoy 2026-12-23 según la publicación (hora exacta de cierre no declarada): reclamarlo hoy si Lucas quiere el curso; no se reclamó nada en esta corrida.",
    "estado_aprendizaje": "registrado_vence_hoy",
    "verificacion": "Publicación X real leída con xkit de la casa; la página del curso no fue auditada ni se creó cuenta.",
    "version": "adviento Platzi 2026-12-23"
@@ -577,7 +577,7 @@
     "elegible: repo público GitHub con licencia OSI, sin mínimo de commits; forks y archivados no califican",
     "revisión por tamaño, frecuencia de contribución y crecimiento"
    ],
-   "metodo_uso": "Candidato real para Chase u otro repo propio con licencia OSI: postular solo con palabra del usuario, porque la aplicación comparte datos del proyecto y pide integración; no se aplicó en esta corrida.",
+   "metodo_uso": "Candidato real para Chase u otro repo propio con licencia OSI: postular solo con palabra de Lucas, porque la aplicación comparte datos del proyecto y pide integración; no se aplicó en esta corrida.",
    "estado_aprendizaje": "propuesto_esperando_confirmacion",
    "verificacion": "Publicación X leída con xkit y página oficial https://exa.ai/oss leída completa el 2026-12-23; montos son topes por proyecto seleccionado, no garantía.",
    "version": "programa anunciado 2026-12-23"
@@ -664,7 +664,7 @@
     "pago máquina a máquina por herramienta",
     "documentos a datos, despliegue de apps, video y ruteo OpenRouter entre los primeros"
    ],
-   "metodo_uso": "Señal de mercado para vender herramientas propias cobrables por agentes; freno intacto: ningún agente de la casa gasta sin palabra del usuario por pieza y con tope.",
+   "metodo_uso": "Señal de mercado para vender herramientas propias cobrables por agentes; freno intacto: ningún agente de la casa gasta sin palabra de Lucas por pieza y con tope.",
    "estado_aprendizaje": "registrado_como_senal",
    "verificacion": "Publicación X oficial de Stripe leída con xkit; protocolo y precios no auditados en esta corrida.",
    "version": "anuncio 2026-12-23"
@@ -681,7 +681,7 @@
     "auto-aprobación de tarjetas muse.ai con lista de confianza",
     "modo permitir todo"
    ],
-   "metodo_uso": "No adoptar: saltarse la aprobación humana rompe el freno de gasto, publicación y claves del usuario. Se registra como antipatrón a reconocer si aparece recomendado.",
+   "metodo_uso": "No adoptar: saltarse la aprobación humana rompe el freno de gasto, publicación y claves de Lucas. Se registra como antipatrón a reconocer si aparece recomendado.",
    "estado_aprendizaje": "rechazado_por_seguridad",
    "verificacion": "Difundida en Facebook 2026-12-23; ficha Chrome Web Store v1.6.0 actualizada 2026-12-01 y GitHub API homieyangg/muse-auto-approve MIT, 169 estrellas, push 2026-12-09. No instalada.",
    "version": "1.6.0"
@@ -698,9 +698,9 @@
     "uso cuenta a mitad de tasa en planes Pro/Max/Ultra/Team elegibles",
     "un reinicio gratis de límites de 5 horas y semanal"
    ],
-   "metodo_uso": "Solo aplica si el usuario tiene plan Claude pago elegible creado antes del corte 2026-12-21 10:00 PT; revisar Settings > Usage antes del 2026-12-24 23:59 PT (2026-12-25 02:59 Bogotá). No se tocó ninguna cuenta.",
+   "metodo_uso": "Solo aplica si Lucas tiene plan Claude pago elegible creado antes del corte 2026-12-21 10:00 PT; revisar Settings > Usage antes del 2026-12-24 23:59 PT (2026-12-25 02:59 Bogotá). No se tocó ninguna cuenta.",
    "estado_aprendizaje": "registrado_accionable_condicional",
-   "verificacion": "Artículo fechado 2026-12-23 contrastado con ayuda oficial de Anthropic sobre crédito Duet (oferta distinta, lista cerrada EE. UU.); elegibilidad del usuario no verificada.",
+   "verificacion": "Artículo fechado 2026-12-23 contrastado con ayuda oficial de Anthropic sobre crédito Duet (oferta distinta, lista cerrada EE. UU.); elegibilidad de Lucas no verificada.",
    "version": "promoción navideña 2026"
   },
   {
@@ -915,7 +915,7 @@
     "paquetes de 3 a 6 skills de un mismo flujo y venta de actualizaciones",
     "Gumroad directo 10 % más 0,50 y procesamiento aparte; Discover 30 % plano, según la guía"
    ],
-   "metodo_uso": "Encaja con el conector Gumroad de la casa y con skills propias de nicho agrícola o de extensión; vender sigue necesitando la palabra del usuario por pieza y verificar comisiones vigentes en la página oficial antes de fijar precio.",
+   "metodo_uso": "Encaja con el conector Gumroad de la casa y con skills propias de nicho agrícola o de extensión; vender sigue necesitando la palabra de Lucas por pieza y verificar comisiones vigentes en la página oficial antes de fijar precio.",
    "estado_aprendizaje": "propuesto_para_evaluacion",
    "verificacion": "Guía secundaria rastreada en la ventana; comisiones de marketplaces especializados citadas sin contraste oficial en esta corrida, tratarlas como no verificadas.",
    "version": "guia diciembre 2026"
@@ -1183,7 +1183,7 @@
     "la cifra grande lleva letra pequeña del propio servicio: 95,5 % de caché aplicado y unas 100 a 130 peticiones semanales reales, con reinicio los lunes 00:00 UTC y pausa dura al agotar",
     "endpoint compatible con OpenAI y con Anthropic para usar la misma cuota desde código propio; enrutador e instalador abiertos, router Apache-2.0 según la reseña"
    ],
-   "metodo_uso": "Candidato a cuota gratuita para Chase o para pruebas, solo si el usuario lo aprueba: es un enrutador alojado por terceros, así que lo que pase por él lo ve un tercero y no sirve para datos privados. No se creó cuenta ni se reclamó nada.",
+   "metodo_uso": "Candidato a cuota gratuita para Chase o para pruebas, solo si Lucas lo aprueba: es un enrutador alojado por terceros, así que lo que pase por él lo ve un tercero y no sirve para datos privados. No se creó cuenta ni se reclamó nada.",
    "estado_aprendizaje": "propuesto_esperando_confirmacion",
    "verificacion": "Reseña del 2026-12-25 leída en resultados, contrastada por su autor contra la página oficial del plan gratis ese día; la reseña declara no haberse registrado ni probado sesiones.",
    "version": "plan gratis vigente al 2026-12-25"
@@ -1205,6 +1205,163 @@
    "estado_aprendizaje": "registrado_como_aviso",
    "verificacion": "Reseña verificada el 2026-12-25 contra la fuente oficial según su autor, leída en resultados; términos completos no leídos en esta corrida.",
    "version": "sin versión"
+  },
+  {
+   "id": "en-muse-custom-connectors-39-recetas-2026-12-26",
+   "categoria": "codigo_abierto_herramientas",
+   "titulo": "muse-custom-connectors: catálogo comunitario MIT de 39 recetas instalables de conectores personalizados para Muse, con prompt de instalación y credencial solo en formulario seguro",
+   "enlace_original": "https://github.com/JaiminBrahmbhatt/muse-custom-connectors",
+   "fecha_publicacion": "2026-12-26T06:28:08Z",
+   "ventana": "ultimas_12h_por_empuje",
+   "idioma": "en",
+   "funciones": [
+    "39 recetas en recipes/ (conteo verificado por API), entre ellas Paperless-ngx, Home Assistant, Immich, Jellyfin, Obsidian, n8n, OpenRouter y YouTube, varias con encaje directo con el servidor de la casa",
+    "cada receta es un prompt de instalación para pegar en Muse: la credencial se entra solo en el formulario seguro de Muse, nunca en el chat ni en el repo, y se verifica primero en solo lectura",
+    "catálogo legible por máquina en catalog.json y etiquetas de madurez por receta (probada en vivo por el autor, guía oficial del proveedor o sin verificar)"
+   ],
+   "metodo_uso": "Radar de recetas, no instalación en bloque: cuando haga falta conectar un servicio del servidor (Paperless-ngx es el candidato natural), leer la receta y su fuente, auditar permisos y hosts, y proponerla al usuario antes de pegar cualquier prompt. El patrón prompt+formulario seguro+verificación en solo lectura ya es el de la casa; el valor es el catálogo y las etiquetas de madurez.",
+   "estado_aprendizaje": "propuesto_esperando_confirmacion",
+   "verificacion": "Repositorio verificado por API de GitHub autenticada el 2026-12-26: MIT, 11 estrellas, 2 forks, creado 2026-12-24T22:33:36Z, último empuje 2026-12-26T06:28:08Z dentro de la ventana; carpeta recipes/ listada por API con 39 entradas. Proyecto comunitario independiente, no revisado por Meta según su propio README. Nada instalado.",
+   "version": "sin versión publicada"
+  },
+  {
+   "id": "zh-muse-token-connect-2026-12-26",
+   "categoria": "codigo_abierto_herramientas",
+   "titulo": "MuseTokenConnect: gestor abierto MIT para conexiones por token de API en Muse cuando OAuth no existe, con verificación por llamada real",
+   "enlace_original": "https://github.com/MeMeGitGit/MuseTokenConnect",
+   "fecha_publicacion": "2026-12-26T07:09:08Z",
+   "ventana": "ultimas_12h_por_empuje",
+   "idioma": "zh",
+   "funciones": [
+    "registrar una conexión por token declarando dónde va la credencial: Bearer, X-API-Key, encabezado personalizado o parámetro de consulta",
+    "autenticar en la página de la plataforma para que el token quede sellado en la bóveda de credenciales, sin pegarlo en el chat",
+    "verificar con una llamada real al servicio antes de marcar la conexión como verificada; el autor lo probó con un token fino de GitHub limitado a un repositorio privado"
+   ],
+   "metodo_uso": "Contraste de diseño para los conectores propios de la casa: colocación de credencial declarada, bóveda sellada y verificación por llamada real son el mismo estándar que ya se aplica. No instalar ni probar sin confirmación expresa del usuario y auditoría; proyecto recién nacido y sin tracción.",
+   "estado_aprendizaje": "propuesto_esperando_confirmacion",
+   "verificacion": "Artículo de dev.to publicado 2026-12-25T14:16:03Z y repositorio verificado por API de GitHub autenticada: MIT, 0 estrellas, creado 2026-12-25T11:30:18Z, último empuje 2026-12-26T07:09:08Z dentro de la ventana. Afirmaciones del autor, sin auditoría de la casa.",
+   "version": "sin versión publicada"
+  },
+  {
+   "id": "es-platzi-todos-cursos-gratis-27dic-2026-12-26",
+   "categoria": "tutoriales_espanol",
+   "titulo": "Platzi anuncia en X todos sus cursos gratis hasta el domingo 27 de diciembre de 2026",
+   "enlace_original": "https://x.com/platzi/status/2136804694584406486",
+   "fecha_publicacion": "2026-12-26T12:41:53Z",
+   "ventana": "ultimas_12h",
+   "idioma": "es",
+   "funciones": [
+    "acceso gratuito a todo el catálogo de cursos de Platzi hasta el domingo 27 de diciembre de 2026 según la publicación original",
+    "llega justo después del Calendario de Adviento (1 al 24 de diciembre, un curso gratis por día), ya registrado en corridas anteriores"
+   ],
+   "metodo_uso": "Beneficio gratuito con vencimiento el 27 de diciembre: no vence antes de las 22:00 de hoy, así que va al informe diario y no como aviso inmediato. Antes de entrar, confirmar en la cuenta propia de Platzi que el acceso gratuito está activo y qué cursos de agentes o IA conviene tomar; no se reclamó nada en esta corrida.",
+   "estado_aprendizaje": "registrado_beneficio_con_vencimiento",
+   "verificacion": "Publicación original leída del recolector de la casa (cuenta vigilada @platzi, 2026-12-26T12:41:53Z). La búsqueda web solo confirmó el Calendario de Adviento ya cerrado el 24; la página oficial de esta nueva ventana gratuita no se confirmó en esta corrida, así que el dato es el anuncio en X y falta confirmación en la plataforma.",
+   "version": "promoción hasta 2026-12-27"
+  },
+  {
+   "id": "en-freecodecamp-gdpr-articulo32-2026-12-26",
+   "categoria": "seguridad",
+   "titulo": "freeCodeCamp: cumplir el artículo 32 del GDPR con evidencia técnica (cifrado, auditoría, sesiones, respaldos y pruebas de penetración), no solo con políticas",
+   "enlace_original": "https://x.com/freeCodeCamp/status/2136688848872624397",
+   "fecha_publicacion": "2026-12-26T05:01:33Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "manual gratuito en profundidad sobre controles técnicos del artículo 32: cifrado, registro de auditoría, seguridad de sesiones, respaldos y pruebas de penetración",
+    "preguntas de auditor incluidas: qué evidencia pediría un revisor por cada control"
+   ],
+   "metodo_uso": "Lista de contraste para los agentes de clientes y el servidor de la casa: cada control con su evidencia comprobable, en la misma línea de guardianes de evidencia. Es referencia europea; en Colombia manda la ley local, así que se cosecha el método de evidencia, no la norma.",
+   "estado_aprendizaje": "registrado_como_patron",
+   "verificacion": "Publicación original leída del recolector de la casa con enlace al manual en freecodecamp.org; el manual completo no se leyó en esta corrida.",
+   "version": "sin versión"
+  },
+  {
+   "id": "en-arvidkahl-senior-escribe-junior-ejecuta-2026-12-26",
+   "categoria": "nuevas_formas_uso",
+   "titulo": "Patrón de equipo con agentes: que la gente senior escriba las instrucciones y la junior ejecute con sus agentes, para codificar la experiencia",
+   "enlace_original": "https://x.com/arvidkahl/status/2136657490087665902",
+   "fecha_publicacion": "2026-12-26T02:56:57Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "cita recogida por el autor: los senior escriben, los junior ejecutan con sus agentes",
+    "la experiencia queda codificada en instrucciones reutilizables que disparan el modo senior del modelo, en vez de vivir solo en la cabeza de una persona"
+   ],
+   "metodo_uso": "Es exactamente el modelo de la casa llevado a clientes: El usuario y Muse escriben el procedimiento (skill, encargo cerrado, criterios de terminado) y quien ejecuta, humano o agente, lo sigue con verificación. Sirve como argumento de venta de procedimientos probados más mantenimiento, ya registrado en monetización.",
+   "estado_aprendizaje": "asimilado_como_patron",
+   "verificacion": "Publicación original leída del recolector de la casa (2026-12-26T02:56:57Z); es una cita sin fuente primaria enlazada, se registra como patrón de opinión de un operador, no como dato probado.",
+   "version": "sin versión"
+  },
+  {
+   "id": "en-muse-skills-playbook-134-2026-12-26",
+   "categoria": "tutoriales_ingles",
+   "titulo": "Muse Skills Playbook actualizado el 26 de diciembre: 134 skills de texto y 21 plugins en 10 categorías, con la regla de quedarse con 5 a 10",
+   "enlace_original": "https://www.museaicodes.com/playbook",
+   "fecha_publicacion": "2026-12-26",
+   "ventana": "ultimas_12h_por_actualizacion",
+   "idioma": "en",
+   "funciones": [
+    "censo de diciembre: unas 134 skills abiertas de texto más 21 plugins de código en 10 categorías, con Video y Contenido como la mayor (27 skills y 18 plugins) y Productividad segunda",
+    "método de uso en un minuto: copiar el SKILL.md completo en un chat limpio, una skill por chat, y despertarla con una frase fija",
+    "reglas de seguridad alineadas con la casa: texto no es código, revisar licencia antes de uso comercial, nunca pegar secretos y descargar solo del repositorio original"
+   ],
+   "metodo_uso": "Señal de mercado y de enseñanza: el ecosistema de skills de Muse ya tiene censos y guías gratuitas en inglés, y la recomendación de profundidad sobre colección (5 a 10 skills del trabajo real) valida el enfoque de la casa. El contenido técnico ya está dominado; no se copió ninguna skill ni código de invitación.",
+   "estado_aprendizaje": "registrado_como_senal_mercado",
+   "verificacion": "Guía completa leída el 2026-12-26 con marca de actualización de ese día; cifras y planes son del autor, proyecto independiente no afiliado a Meta según su propia nota, y no se reverificaron contra Meta en esta corrida.",
+   "version": "guía actualizada 2026-12-26"
+  },
+  {
+   "id": "ja-claude-skills-diagnostico-no-se-usa-yukeblog-2026-12-26",
+   "categoria": "tutoriales_japones",
+   "titulo": "Tutorial japonés actualizado hoy: diagnóstico completo de por qué una skill de Claude no se usa o no se puede añadir, y la estructura ZIP correcta",
+   "enlace_original": "https://yukeblog.org/blog/claude8/",
+   "fecha_publicacion": "2026-12-26T21:17:12+09:00",
+   "ventana": "ultimas_12h_por_actualizacion",
+   "idioma": "ja",
+   "funciones": [
+    "tabla de diagnóstico por síntoma: no aparece la opción, Claude no usa la skill, aparece en gris o la subida falla, cada uno con dónde mirar (ejecución de código, interruptor, description con cuándo usarla, nombre de carpeta igual al de la skill)",
+    "el ZIP correcto lleva la carpeta de la skill arriba, no los archivos sueltos; comprimir la carpeta entera, no su contenido",
+    "cuatro tipos de skill según la ayuda oficial (Anthropic, personalizadas, de organización y de socios como Notion o Figma) y advertencia de inyección de prompts y fuga de datos en skills ajenas"
+   ],
+   "metodo_uso": "Complementa el cuándo-no de anoche y el criterio 5/10 de ayer: al cerrar una skill propia, pasar también el diagnóstico por síntoma y revisar la estructura de empaquetado. No hace falta skill nueva; queda como lista de cierre.",
+   "estado_aprendizaje": "asimilado_como_patron",
+   "verificacion": "Artículo completo leído el 2026-12-26, publicado 2026-12-25T02:08:07+09:00 y actualizado 2026-12-26T21:17:12+09:00 dentro de la ventana; contenido apoyado en la ayuda oficial de Anthropic según el autor.",
+   "version": "sin versión"
+  },
+  {
+   "id": "en-levelsio-estatus-tokens-modelos-2026-12-26",
+   "categoria": "nuevas_formas_uso",
+   "titulo": "Señal de mercado: en San Francisco el estatus pasaría por cercanía a ingenieros de OpenAI y Anthropic, modelos previos y tokens gratis casi ilimitados",
+   "enlace_original": "https://x.com/levelsio/status/2136700100344676643",
+   "fecha_publicacion": "2026-12-26T05:46:16Z",
+   "ventana": "ultimas_12h",
+   "idioma": "en",
+   "funciones": [
+    "anécdota de segunda mano: la diferenciación se movería a quién puede gastar 1.000 o 1.000.000 de veces más tokens y quién usa modelos antes del lanzamiento",
+    "el propio autor advierte que la historia es obviamente algo exagerada"
+   ],
+   "metodo_uso": "Solo señal de contexto para la estrategia de la casa: si el acceso a cómputo diferencia, la cuota bien gastada y los modelos gratuitos verificados valen más que perseguir acceso privilegiado. No se toca ninguna vía de cuentas múltiples ni de acceso anticipado irregular.",
+   "estado_aprendizaje": "registrado_como_senal_mercado",
+   "verificacion": "Publicación original leída del recolector de la casa (2026-12-26T05:46:16Z); anécdota sin verificación independiente y marcada como exagerada por su autor.",
+   "version": "sin versión"
+  },
+  {
+   "id": "en-muse-app-cookie-no-oficial-2026-12-26",
+   "categoria": "seguridad",
+   "titulo": "muse-app: llevar Muse a Pi, OpenCode y Antigravity usando la cookie de sesión contra el protocolo web interno; antipatrón registrado",
+   "enlace_original": "https://github.com/shroomgaze/muse-app",
+   "fecha_publicacion": "2026-12-25T19:21:32Z",
+   "ventana": "ampliada_marcada",
+   "idioma": "en",
+   "funciones": [
+    "frontends nativos para Pi y OpenCode, delegación MCP desde Antigravity y pasarela compatible con OpenAI, con estado en SQLite y panel local",
+    "el propio README advierte: proyecto no oficial que usa la cookie de sesión iniciada contra el protocolo web interno de Muse, puede romperse y recomienda una cuenta dedicada"
+   ],
+   "metodo_uso": "Antipatrón para no caer: automatizar Muse con la cookie de la cuenta principal pone la cuenta en riesgo y va contra la regla de la casa de no rotar cuentas ni evadir vías oficiales. Queda registrado como aviso y como contraste de lo que GemBridge hace con aprobación y llave limitada.",
+   "estado_aprendizaje": "registrado_como_aviso",
+   "verificacion": "Resultados de búsqueda y repositorio verificado por API de GitHub autenticada: MIT, 13 estrellas, 2 forks, creado 2026-12-21T22:52:26Z, último empuje 2026-12-25T19:21:32Z, antes de la ventana; se marca ventana ampliada. No instalado ni probado.",
+   "version": "sin versión publicada"
   }
  ]
 }
