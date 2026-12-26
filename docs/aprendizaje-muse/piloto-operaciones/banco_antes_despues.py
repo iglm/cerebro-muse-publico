@@ -1,8 +1,8 @@
 """Banco sintético reproducible M-362. Antes=sin mecanismo; Después=operaciones.py.
-No mide memoria real de la persona usuaria; mide detección mecánica en casos sintéticos etiquetados.
+No mide memoria real del usuario; mide detección mecánica en casos sintéticos etiquetados.
 """
 import json, sys
-sys.path.insert(0,"~/workspace/aprendizaje-muse/piloto-operaciones")
+sys.path.insert(0,"/home/hatch/workspace/aprendizaje-muse/piloto-operaciones")
 from operaciones import expiry_state,promotion_ready,prevention_check,closure_gate,find_skills_radar
 
 def cases():
