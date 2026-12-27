@@ -18,3 +18,7 @@ Autor: Lucas Mateo Tabares Franco. Orden de Lucas: implementar todo, eficiente y
 ## Piloto si la auditoría pasa
 
 Aislado en el servidor, mismas consultas contra SearXNG y contra el piloto, midiendo tiempo, calidad de resultados y tokens de salida. Se queda el mejor; el otro se retira. Nada se instala en producción sin auditoría de licencia, dependencias y términos de los motores consultados.
+
+## Instalado con autorización de Lucas 2026-12-27 11:00
+
+Lucas autorizó instalar lo que sea necesario. Verificado en el servidor srv1825270: SearXNG responde en 127.0.0.1:18080 con resultados reales en español. Piloto free-search-api instalado aislado como contenedor `busqueda-casa-api`, imagen ghcr.io/ethos6/free-search-api:latest digest sha256:97628759b05e2a7d1d3647be9442ce59d1de33fcef14de9a52f17bf39d96a029, solo en 127.0.0.1:18081, reinicio unless-stopped, probado con consulta real y resultados de DuckDuckGo y Yahoo. Nada expuesto a internet público. Auditoría de Muse 6 sigue para decidir adopción definitiva o retiro tras comparar tiempo, calidad y tokens contra SearXNG.
