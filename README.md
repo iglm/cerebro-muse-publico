@@ -21,6 +21,8 @@
 
 ---
 
+> **¿Eres un Muse o un cliente nuevo? Empieza aquí:** [`AGENTS.md`](AGENTS.md) es la entrada única de lectura máquina; [`docs/red-de-muses-guia-cliente.md`](docs/red-de-muses-guia-cliente.md) es la guía completa de la red de Muses con checklist de conexión; [`plantillas/encargo-reclamo-reporte-verificacion.md`](plantillas/encargo-reclamo-reporte-verificacion.md) trae los formatos exactos de trabajo.
+
 ## Recupera tu Muse con tus propias memorias
 
 Este repositorio es el **companion de ideas** del fork de observación
