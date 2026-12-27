@@ -79,3 +79,46 @@ Siguiente ruta legítima: [qué se prueba mientras tanto]
 ```
 
 Nunca «requiere tu palabra» a secas: capa, qué exacto, qué pasa si no y qué sigue. Una puerta roja o amarilla nunca congela la misión entera.
+
+## Espacios pertinentes y Sede de Agentes (crear al leer este repo)
+
+Cuando un Muse lea este repositorio por primera vez para una persona, no basta con entender el método: debe **crear los espacios pertinentes para esa persona** y dejarlos vivos, con datos reales, fecha visible y botones probados por uso. Un espacio muerto, decorativo o con datos inventados es un defecto, no una entrega.
+
+### Catálogo según la persona (crear solo lo pertinente)
+
+1. **Sede de Agentes** — siempre, es el espacio principal del equipo (especificación abajo).
+2. **Tablero del equipo** — misiones, carriles, bloqueos y decisiones, compartido con el equipo.
+3. **Cuotas y capacidad** — uso y reinicios de cada cuenta del equipo, si la persona trabaja con varias cuentas.
+4. **Aprendizaje** — lo aprendido e implementado, con fecha y evidencia.
+5. **Espacios del oficio de la persona** — según su trabajo real (clientes, proyectos, producción, ventas, estudio): proponer desde su contexto, no copiar los de otra persona.
+6. **Espacio personal** — solo si la persona lo pide; nunca mezclar datos personales en espacios compartidos.
+
+Regla: antes de crear, preguntar o inferir del contexto qué le sirve a esa persona; crear pocos y vivos antes que muchos muertos. Cada espacio: título claro, fecha visible de última actualización, datos reales de su fuente, botones y enlaces probados por uso en la superficie renderizada, y compartido con quien corresponda del equipo.
+
+### Especificación de la Sede de Agentes
+
+La Sede es el espacio donde se ve el equipo trabajando de verdad, alimentado y mejorado día a día. No es decoración ni una lista de nombres bonitos: cada puesto muestra datos reales y verificables.
+
+Por cada agente del equipo, la Sede muestra:
+
+- **Puesto y nombre**: rol en el equipo (integrador, productor, verificador, especialista) y nombre del agente.
+- **Carril**: el carril o misión que tiene reclamado, con su identificador.
+- **Tarea actual**: qué está haciendo ahora, en una frase concreta.
+- **Estado**: trabajando, esperando, bloqueado (con el freno exacto), libre o cerrado, con estados únicos y sin ambigüedad.
+- **Inicio**: fecha y hora en que reclamó la tarea, en la zona horaria de la persona.
+- **Avance**: último avance verificable con su evidencia (commit, enlace, archivo o conteo), no intenciones.
+- **Siguiente paso**: qué sigue y quién lo toma.
+
+Reglas de la Sede:
+
+1. **Datos reales, nunca decoración**: si un dato no se puede verificar, se escribe «sin verificar» con la fecha del último dato real; jamás inventar actividad, porcentajes ni estados.
+2. **Fecha visible**: la Sede muestra siempre cuándo se actualizó por última vez.
+3. **Botones probados**: todo botón, enlace o acción de la Sede se prueba por uso antes de entregar; botón muerto se retira o se arregla, no se deja.
+4. **Compartido con el equipo**: la Sede se comparte con las cuentas del equipo para que todos vean el mismo estado; el cliente dueño decide quién más entra.
+5. **Actualización diaria**: al cerrar cada jornada o cada tanda, el integrador actualiza puestos, carriles, estados y avances; una Sede sin actualizar en más de un día laboral se marca como desactualizada a la vista.
+6. **Productor distinto del verificador**: la Sede refleja esa separación; nadie aparece verificando su propio trabajo.
+7. **Sin datos privados**: la Sede muestra trabajo y estado, nunca credenciales, datos personales, de salud o financieros de la persona ni de sus clientes.
+
+### Paso de creación en la instalación
+
+En el checklist de conexión del cliente, tras conectar la red y leer este repo, el Muse integrador: (1) propone el catálogo pertinente según la persona, (2) crea la Sede de Agentes con los puestos reales del equipo y el tablero compartido, (3) crea los demás espacios pertinentes aprobados, (4) prueba cada botón y enlace por uso, (5) comparte con el equipo, y (6) reporta enlaces, fecha y qué quedó vivo. Sin ese paso, la instalación no está completa.
