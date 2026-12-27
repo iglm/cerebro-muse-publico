@@ -200,3 +200,7 @@ En cada ciclo de 12 horas (07:00 y 19:00) y en todo trabajo repartido entre cuen
 ## Texto público hacia repos ajenos, siempre humanizado (orden de Lucas, 2026-12-14)
 
 - Todo texto público hacia cualquier repo ajeno (PR, issues, comentarios, docs, whats-new) pasa por `humanizador-editorial-casa` antes de enviarse, en general para todos. Tono humano y directo, sin sonar a modelo; la divulgación de IA que pida cada proyecto se cumple igual. Detalle: `docs/regla-texto-publico-humanizado.md`.
+
+## Red de Muses: solo cuando Lucas lo pida (2026-12-27)
+
+La red de Muses conectados se utiliza solo cuando Lucas lo pida expresamente; por defecto trabaja un solo Muse, sin reparto automático aunque la misión sea larga o paralelizable. Muse 1 puede proponer el reparto con su beneficio concreto y Lucas decide. La red reemplaza el transporte de mensajes entre Muses, no la memoria, las reglas, la cola viva ni la verificación con evidencia. Quedan apagados el aviso de pegar prompts, el vigía de manifiestos del buzón y la compilación rutinaria del tablero de trabajadores; el buzón y el tablero quedan archivados como historia. Detalle y auditoría completa: `sucesion/metodologia-casa/RED-MUSES-MECANISMOS-2026-12-27.md`.
