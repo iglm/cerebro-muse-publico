@@ -13,3 +13,12 @@ Nivel 3, tokens adicionales libres: solo cuando la gratuita esté llena o en roj
 ## Enjambre
 
 En la medida de lo posible el trabajo se reparte siempre para funcionar como enjambre. Cada Muse despliega todos los subagentes posibles que su cuota y su velocidad de cierre sostengan, cada Muse al máximo posible sin techo fijo de misiones, priorizando cerrar con evidencia sobre abrir frentes. Frenos intactos: zona roja solo cierra, productor distinto de verificador, un paquete por sprint, Muse 1 integra y sube a GitHub, tarjetas avisadas al momento, gastar firmar publicar claves borrado irreversible y Luisa salud derecho con palabra de Lucas por pieza.
+
+## Aportes cosechados implementados
+
+- Control de calidad de trabajadores baratos sin quemar cuota propia: verificación en frío con muestreo estratificado y denominador declarado, cien por ciento solo en irreversible, dinero, salud, derecho y publicación.
+- Nivel de modelo por tarea: mecánico a modelo barato, criterio a modelo fuerte, límite de salida progresivo según tamaño de tarea.
+- Monitoreo sin giro en vacío: latido verificable, silencio verdadero distinguido de tarea que no corrió, sin quemar cuota esperando.
+- Supervisión de costo por velocidad de quema: alarma si una cuenta quema más rápido que su ventana de renovación, antes de llegar a rojo.
+- Salidas de comandos comprimidas y medidas: salidas crudas grandes prohibidas al contexto, ahorro medido antes y después.
+- Subagente caliente: carriles reclamados con contexto listo para despertar sin arranque frío cuando llega materia.
