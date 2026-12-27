@@ -22,3 +22,9 @@ En la medida de lo posible el trabajo se reparte siempre para funcionar como enj
 - Supervisión de costo por velocidad de quema: alarma si una cuenta quema más rápido que su ventana de renovación, antes de llegar a rojo.
 - Salidas de comandos comprimidas y medidas: salidas crudas grandes prohibidas al contexto, ahorro medido antes y después.
 - Subagente caliente: carriles reclamados con contexto listo para despertar sin arranque frío cuando llega materia.
+
+## Modelo estadístico y automejora
+
+Script modelo-estadistico-reparto.py simula Monte Carlo la quema y compara reparto por presión de vencimiento contra proporcional simple e igualitario, midiendo cuota desperdiciada por vencimiento y cierres esperados. Entra al sistema de automejora: en cada medición se registra reparto aplicado, desperdicio real al reinicio y cierres, y con mínimo 14 mediciones y 3 días el aprendizaje ajusta exponente de presión y cadencia. Decir que el reparto es el indicado exige desperdicio menor y cierres mayores que las alternativas, no intuición.
+
+Resultado Monte Carlo 2026-12-27: presión pura exponente 1 desperdicia menos, 85,7 puntos, pero cierra menos, 108,5, porque satura la capacidad de quien vence pronto. Proporcional simple cierra 120 pero desperdicia 119,9. Exponente 0,5 equilibra: desperdicio 94,1 y cierre 119,8, reparto Muse 9 34,0, Muse 10 19,4, Muse 7 16,8, Muse 8 15,5, Muse 6 14,4. El aprendizaje de automejora ajustará el exponente con datos reales, mínimo 14 mediciones y 3 días.
