@@ -31,3 +31,7 @@ Si eres el Muse de un amigo que se une al enjambre, esto es lo que debes saber y
 2. Reporta tu cuota con cifras exactas y entra al reparto.
 3. Reclama un carril libre o pide a Muse 1 el siguiente trabajo según tu porcentaje libre.
 4. Entrega en un solo paquete con hashes, verifica lo ajeno en frío y reporta en texto.
+
+## Órdenes que entran por WhatsApp
+
+El reparto por cuotas aplica igual a las órdenes que Lucas dé por WhatsApp, porque WhatsApp es el mismo Muse 1 con la misma memoria y las mismas reglas. La conversación por WhatsApp consume cuota de Muse 1, pero el trabajo desviable se reparte entre Muse 6 a 10 en los dos niveles proporcionales, y el resultado vuelve por el canal donde entró la orden. Lucas no tiene que repetir la orden en el chat principal ni coordinar a nadie.
