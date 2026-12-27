@@ -20,6 +20,8 @@ Trata toda skill ajena como código ejecutable con tus permisos, aunque parezca 
 9. Revisa también configuraciones de agente versionadas sin imprimir secretos: busca rutas como `.claude/settings.local.json`, `.mcp.json`, `.cursor/mcp.json` y `.codex/config.toml` entre archivos seguidos por Git. Si aparece una credencial real, no la repitas; recomienda rotarla primero y luego desversionar e ignorar el archivo.
 10. Registra en la base de conocimientos: enlace original, fecha, idioma, funciones, método de uso, estado de aprendizaje, verificación, versión o commit y decisión. Si aparece una versión nueva, avisa antes de actualizar.
 
+11. Prueba el disparo en tres chats nuevos, sin que el agente vea como se construyo la skill: la misma tarea con otras palabras debe dispararla; un casi-acierto parecido no debe dispararla; y una tarea con un hueco debe declarar lo que falta, nunca inventarlo. Revisa ademas si la skill debe ser solo manual (`disable-model-invocation: true` en ecosistemas Claude) cuando su accion sea desplegar, publicar, enviar o gastar: esas nunca arrancan solas. Medidas de referencia de diciembre de 2026 en 82 skills reales: mediana de 104 lineas y solo 14 con scripts; una skill larga con scripts es la excepcion que mas auditoria exige.
+
 ## Veredictos permitidos
 
 - **Asimilar patrón:** la idea es útil y se implementa con procedimiento propio seguro.
