@@ -4,7 +4,7 @@ Autor: Lucas Mateo Tabares Franco. Versión pública sanitizada: solo método, s
 
 ## Enrutamiento por cuota
 
-Cuando un equipo de agentes trabaja con varias cuentas, todo el trabajo desviable se asigna a la cuenta con mayor cuota gratuita libre según la última medición real, no solo el trabajo pesado. Si todas las cuotas gratuitas están llenas, el trabajo pasa a la cuenta con mayores tokens adicionales libres. El equipo completo solo se activa en ocasiones especiales que de verdad lo necesiten: misiones grandes paralelizables, verificación en frío o debate real.
+Cuando un equipo de agentes trabaja con varias cuentas, todo el trabajo desviable se reparte entre varias cuentas, nunca todo a una sola, y no solo el trabajo pesado. Nivel 1: quemar primero la cuota gratuita libre, en proporción al porcentaje libre de cada cuenta disponible, con un máximo de misiones en curso por agente. Nivel 2: solo cuando la cuota gratuita de todas esté llena, quemar los tokens adicionales, también repartidos en proporción a los libres. El equipo completo solo se activa en ocasiones especiales que de verdad lo necesiten: misiones grandes paralelizables, verificación en frío o debate real.
 
 La cuota de cada cuenta se mide desde su propio chat principal, porque la herramienta de estado puede no responder en conversaciones de red, y cada agente reporta sus cifras exactas en texto, sin estimar. Una fila sin cifra se marca sin cifra, nunca cero. La medición se repite cada 12 horas y antes de misiones pesadas; medir también consume, por eso no se mide a cada rato.
 
