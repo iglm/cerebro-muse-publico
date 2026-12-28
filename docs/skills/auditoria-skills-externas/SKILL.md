@@ -15,7 +15,7 @@ Trata toda skill ajena como código ejecutable con tus permisos, aunque parezca 
 4. Revisa permisos y efectos: archivos que lee o escribe, comandos, red, navegador, correo, GitHub, pagos, publicación y borrado. Separa lectura, escritura reversible y acción externa.
 5. Revisa dependencias y cadena de suministro: versiones fijadas, instaladores, paquetes con nombres parecidos a oficiales, mantenimiento, issues y si el instalador trae código no revisado.
 6. Comprueba si ya existe una skill propia equivalente. Si la idea es buena pero el código no es confiable, cosecha el patrón y escribe una skill propia mínima, sin copiar texto ni scripts incompatibles con la licencia.
-7. Antes de instalar o probar, presenta al usuario: qué hace, qué permisos pide, qué dependencias trae, licencia, riesgos, alternativa segura y prueba aislada propuesta. Espera su confirmación expresa por pieza.
+7. Antes de instalar o probar, presenta a la persona responsable: qué hace, qué permisos pide, qué dependencias trae, licencia, riesgos, alternativa segura y prueba aislada propuesta. Espera su confirmación expresa por pieza.
 8. Si se aprueba una prueba, hazla en carpeta temporal o entorno aislado, sin credenciales de casa, con datos sintéticos, registrando comandos, salidas, archivos tocados y forma de desinstalar. Quien propone no se aprueba: verifica el resultado contra criterios previos.
 9. Revisa también configuraciones de agente versionadas sin imprimir secretos: busca rutas como `.claude/settings.local.json`, `.mcp.json`, `.cursor/mcp.json` y `.codex/config.toml` entre archivos seguidos por Git. Si aparece una credencial real, no la repitas; recomienda rotarla primero y luego desversionar e ignorar el archivo.
 10. Registra en la base de conocimientos: enlace original, fecha, idioma, funciones, método de uso, estado de aprendizaje, verificación, versión o commit y decisión. Si aparece una versión nueva, avisa antes de actualizar.
@@ -27,6 +27,6 @@ Trata toda skill ajena como código ejecutable con tus permisos, aunque parezca 
 ## Veredictos permitidos
 
 - **Asimilar patrón:** la idea es útil y se implementa con procedimiento propio seguro.
-- **Proponer prueba aislada:** origen y licencia claros, riesgos acotados y confirmación del usuario pendiente.
+- **Proponer prueba aislada:** origen y licencia claros, riesgos acotados y confirmación de la persona responsable pendiente.
 - **Rechazar:** origen dudoso, código oculto, permisos excesivos, licencia ausente para copiar, publicidad sin sustancia o duplicado de algo ya dominado.
 - **No verificado:** afirmación comercial, cifra autodeclarada o capacidad no probada; se registra separada y no se presenta como hecho.
