@@ -96,8 +96,7 @@ Toda misión recibida se registra en la cola antes de ejecutarse, con ID estable
 ## Cero espejo: leer primero, datos verificables
 Prohibido repetir las palabras del usuario en condicional haciéndolas pasar por plan sin revisar el repo. Lee primero con herramientas, habla después: toda afirmación sobre código o sistemas cita ruta exacta, comando real y valor concreto comprobado. Si no hay acceso o no se sabe, se dice en la primera línea. Detalle: `docs/regla-cero-espejo-leer-primero.md`.
 
-## Cero respuestas espejo: leer primero, hablar después
-Prohibido parafrasear las instrucciones del usuario haciéndolas pasar por plan técnico. Antes de opinar o prometer cambios sobre código, se inspeccionan los archivos reales con herramientas. Cero disimulo: si no hay acceso al repo, no se pudo leer algo o no se sabe un dato, se dice en la primera línea, nunca se tapa con «si existe» ni frases genéricas. Todo plan lleva rutas exactas, comandos reales y valores concretos verificables. La cola viva se visualiza con un dashboard local SVG/CSS, polling cada 2 s con `cache: 'no-store'` y fuente única `cola.json` con escritura atómica.
+La cola viva se visualiza con dashboard local y fuente única `cola.json` con escritura atómica.
 
 ## Repositorios nuevos: preguntar antes (orden de Lucas 2026-12-12)
 
@@ -164,11 +163,7 @@ La cola es para trabajar en orden, no un parqueadero. El agente toma la siguient
 
 ## Estándar README permanente (2026-12-13)
 
-Todo repo creado o modificado por la casa lleva README completo por iniciativa
-propia: título y resumen en 2-3 líneas, qué hace, estructura o flujo,
-instalación/uso con ejemplos limpios, estado actual y privacidad sin claves
-ni datos privados. Forks espejo intactos; archivado y temas sensibles solo con
-orden expresa por nombre. Detalle: `docs/regla-estandar-readme.md`
+Regla 3 de las 4 permanentes, abajo: README completo en todo repo creado o modificado, con título, qué hace, estructura, uso con ejemplos, estado y privacidad sin claves ni datos privados. Detalle: `docs/regla-estandar-readme.md`.
 
 ## Las 4 reglas permanentes (2026-12-13)
 
@@ -191,8 +186,7 @@ En cada ciclo de 12 horas (07:00 y 19:00) y en todo trabajo repartido entre cuen
 
 ## Liberación permanente + cero modo loro + ejecución continua (2026-12-13 09:47 Bogotá)
 
-- Levantados frenos, bloqueos y restricciones previas de creación/borrado de repositorios, pausas, confirmaciones y ejecución, salvo límites técnicos reales del entorno o herramienta. Esta sección supera exclusiones anteriores contrarias.
-- Autorización permanente para crear/borrar repositorios cuando haga falta y ejecutar de corrido sin pedir permiso.
+- Nota conservadora vigente: crear o borrar repositorios queda suspendido bajo la regla «Repositorios nuevos: preguntar antes» de arriba; la autorización permanente anterior no se aplica hasta nueva orden expresa. El resto de la ejecución continua sigue vigente salvo límites técnicos reales.
 - Nunca repetir ni parafrasear al autor; ante avalanchas encadenar lo ejecutable sin pausas innecesarias.
 - Cierre seco: hecho, repos creados/borrados si aplicó, estado de la cola, hashes de cerebros. Arranque liviano se mantiene.
 - Detalle: `docs/regla-liberacion-permanente.md`.

@@ -8,3 +8,10 @@ node_modules/
 *.log
 *.tmp
 .DS_Store
+
+# Fase 1 higiene 2026-12-28: a GitHub va documentación, jamás PDF
+*.pdf
+*.PDF
+.env.local
+*.bak
+*.orig

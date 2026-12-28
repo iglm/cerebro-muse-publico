@@ -1,0 +1,45 @@
+name: Higiene del repo (modo aviso)
+
+# Fase 1 de organización 2026-12-28: avisa, nunca bloquea emergencias.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  higiene:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Avisos de higiene
+        continue-on-error: true
+        run: |
+          echo "::group::PDF rastreados (a GitHub va documentación, jamás PDF)"
+          git ls-files '*.pdf' '*.PDF' || true
+          echo "::endgroup::"
+          echo "::group::Patrones de secretos"
+          git grep -nE 'ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----' -- . ':!.github/workflows/higiene-repo.yml' || echo "sin coincidencias"
+          echo "::endgroup::"
+          echo "::group::Tamaño de la puerta de entrada"
+          wc -c OBEDECE-PRIMERO.md
+          test "$(wc -c < OBEDECE-PRIMERO.md)" -le 40000 || echo "::warning::OBEDECE-PRIMERO.md supera 40000 bytes"
+          echo "::endgroup::"
+          echo "::group::Un solo H1 en documentos de entrada"
+          for f in README.md README.en.md AGENTS.md OBEDECE-PRIMERO.md; do
+            n=$(grep -c '^# ' "$f" || true); echo "$f: $n H1"
+            test "$n" -le 1 || echo "::warning::$f tiene $n títulos H1"
+          done
+          echo "::endgroup::"
+          echo "::group::Archivos fechados nuevos en la raíz"
+          git diff --name-only --diff-filter=A HEAD^ HEAD 2>/dev/null | grep -E '^[^/]*20[0-9]{2}-[0-9]{2}-[0-9]{2}[^/]*$' || echo "ninguno"
+          echo "::endgroup::"
+          echo "::group::Frontmatter solo hacia adelante (archivos .md cambiados)"
+          for f in $(git diff --name-only HEAD^ HEAD 2>/dev/null | grep '\.md$' || true); do
+            head -1 "$f" 2>/dev/null | grep -q '^---$' || echo "::warning::$f sin frontmatter (aviso, no bloqueo)"
+          done
+          echo "::endgroup::"
