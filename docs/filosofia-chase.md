@@ -1,6 +1,6 @@
 # Filosofía de Chase y ChaseOS
 
-[Español](filosofia.md) · [English](filosofia.en.md)
+[Español](filosofia-chase.md) · [English](filosofia-chase.en.md)
 
 Autor: Lucas Mateo Tabares Franco · Licencia MIT · 2026-12-16
 

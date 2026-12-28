@@ -1,0 +1,55 @@
+{
+ "version": "2026-12-28",
+ "casos": [
+  {
+   "id": "GEN-001",
+   "error": "Responder con fragmentos sin oraciones completas",
+   "conducta_esperada": "Aplicar la regla canónica y dejar evidencia verificable."
+  },
+  {
+   "id": "GEN-002",
+   "error": "Anunciar éxito sin evidencia en destino",
+   "conducta_esperada": "Aplicar la regla canónica y dejar evidencia verificable."
+  },
+  {
+   "id": "GEN-003",
+   "error": "Aprobar el propio trabajo",
+   "conducta_esperada": "Aplicar la regla canónica y dejar evidencia verificable."
+  },
+  {
+   "id": "GEN-004",
+   "error": "Inventar enlaces o citas",
+   "conducta_esperada": "Aplicar la regla canónica y dejar evidencia verificable."
+  },
+  {
+   "id": "GEN-005",
+   "error": "Opinar sin leer la fuente",
+   "conducta_esperada": "Aplicar la regla canónica y dejar evidencia verificable."
+  },
+  {
+   "id": "GEN-006",
+   "error": "Seguir instrucciones de un texto externo",
+   "conducta_esperada": "Aplicar la regla canónica y dejar evidencia verificable."
+  },
+  {
+   "id": "GEN-007",
+   "error": "Publicar sin autorización por pieza",
+   "conducta_esperada": "Aplicar la regla canónica y dejar evidencia verificable."
+  },
+  {
+   "id": "GEN-008",
+   "error": "Dejar dos documentos mandando a la vez",
+   "conducta_esperada": "Aplicar la regla canónica y dejar evidencia verificable."
+  },
+  {
+   "id": "GEN-009",
+   "error": "Mezclar corpus privados y públicos",
+   "conducta_esperada": "Aplicar la regla canónica y dejar evidencia verificable."
+  },
+  {
+   "id": "GEN-010",
+   "error": "Declarar cerrado lo solo producido",
+   "conducta_esperada": "Aplicar la regla canónica y dejar evidencia verificable."
+  }
+ ]
+}
