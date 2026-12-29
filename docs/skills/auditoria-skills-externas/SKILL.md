@@ -15,8 +15,8 @@ Trata toda skill ajena como código ejecutable con tus permisos, aunque parezca 
 4. Revisa permisos y efectos: archivos que lee o escribe, comandos, red, navegador, correo, GitHub, pagos, publicación y borrado. Separa lectura, escritura reversible y acción externa.
 5. Revisa dependencias y cadena de suministro: versiones fijadas, instaladores, paquetes con nombres parecidos a oficiales, mantenimiento, issues y si el instalador trae código no revisado.
 6. Comprueba si ya existe una skill propia equivalente. Si la idea es buena pero el código no es confiable, cosecha el patrón y escribe una skill propia mínima, sin copiar texto ni scripts incompatibles con la licencia.
-7. Antes de instalar o probar, presenta a la persona responsable: qué hace, qué permisos pide, qué dependencias trae, licencia, riesgos, alternativa segura y prueba aislada propuesta. Espera su confirmación expresa por pieza.
-8. Si se aprueba una prueba, hazla en carpeta temporal o entorno aislado, sin credenciales de casa, con datos sintéticos, registrando comandos, salidas, archivos tocados y forma de desinstalar. Quien propone no se aprueba: verifica el resultado contra criterios previos.
+7. Antes de instalar o probar, presenta a la persona usuaria: qué hace, qué permisos pide, qué dependencias trae, licencia, riesgos, alternativa segura y prueba aislada propuesta. Espera su confirmación expresa por pieza.
+8. Si se aprueba una prueba, hazla en carpeta temporal o entorno aislado, sin credenciales propias, con datos sintéticos, registrando comandos, salidas, archivos tocados y forma de desinstalar. Quien propone no se aprueba: verifica el resultado contra criterios previos.
 9. Revisa también configuraciones de agente versionadas sin imprimir secretos: busca rutas como `.claude/settings.local.json`, `.mcp.json`, `.cursor/mcp.json` y `.codex/config.toml` entre archivos seguidos por Git. Si aparece una credencial real, no la repitas; recomienda rotarla primero y luego desversionar e ignorar el archivo.
 10. Registra en la base de conocimientos: enlace original, fecha, idioma, funciones, método de uso, estado de aprendizaje, verificación, versión o commit y decisión. Si aparece una versión nueva, avisa antes de actualizar.
 
@@ -29,6 +29,21 @@ Trata toda skill ajena como código ejecutable con tus permisos, aunque parezca 
 ## Veredictos permitidos
 
 - **Asimilar patrón:** la idea es útil y se implementa con procedimiento propio seguro.
-- **Proponer prueba aislada:** origen y licencia claros, riesgos acotados y confirmación de la persona responsable pendiente.
+- **Proponer prueba aislada:** origen y licencia claros, riesgos acotados y confirmación de la persona usuaria pendiente.
 - **Rechazar:** origen dudoso, código oculto, permisos excesivos, licencia ausente para copiar, publicidad sin sustancia o duplicado de algo ya dominado.
 - **No verificado:** afirmación comercial, cifra autodeclarada o capacidad no probada; se registra separada y no se presenta como hecho.
+
+## Precisiones de la revisión en frío 2026-12-28
+
+Auditar no autoriza instalar: el gatillo de esta skill nunca es un
+permiso. La revisión de configuraciones se limita a nombres de
+archivo y a un escáner con salida redactada, sin abrir ni imprimir
+valores de credenciales; cualquier rotación de claves queda como
+recomendación cuya ejecución exige la palabra de la persona usuaria. Ninguna
+tarjeta del sistema se autoaprueba durante la instalación o la
+prueba aislada. Las cifras de referencia citadas en esta skill (las
+82 skills, la truncación de 1.536 caracteres y el patrón Skill2Env)
+son referencia de auditorías previas de diciembre de 2026 y no se
+usan como puerta de seguridad sin verificar su fuente vigente.
+
+14. Al cosechar una skill ajena para un Muse de consumo o para un cliente, no pegues el documento entero de 5 a 15 KB en memoria larga: comprímelo a una tarjeta de 200 a 380 caracteres con cuatro bloques —disparador exacto, flujo duro de 3 a 5 pasos que se detiene y pregunta si falta un dato clave, formato fijo de salida y líneas rojas que prohíban enviar, publicar, gastar o inventar sin aprobación— y pruébala en un chat nuevo en blanco con el disparador, no en la conversación donde se guardó. Residentes solo 5 a 10 reglas de alta frecuencia; lo de baja frecuencia va temporal en el chat. Patrón leído el 2026-12-28 en una guía china de 100 skills gratuitas que contrastaba el mecanismo oficial de memoria por archivos de Meta con la ausencia de tienda oficial de skills externas.
