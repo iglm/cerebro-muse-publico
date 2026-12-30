@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T20:00:00-05:00",
+  "actualizado": "2026-12-30T08:00:00-05:00",
   "mision": "M-362",
   "nota": "X estricto 12h con ampliación marcada; Claude/Muse se interpreta como ecosistema Claude/Agent Skills por las palabras clave, sin asumir que todo aplica a Muse.",
   "categorias": [
@@ -65,7 +65,7 @@
         "video programado",
         "simulaciones y escenas 3D editables por datos/código"
       ],
-      "metodo_uso": "Idea para piezas educativas de la persona usuaria: escena parametrizada y regenerable, verificando salida visual antes de publicar.",
+      "metodo_uso": "Idea para piezas educativas de Lucas: escena parametrizada y regenerable, verificando salida visual antes de publicar.",
       "estado_aprendizaje": "registrado_para_probar",
       "verificacion": "Publicación real en español; afirmaciones de capacidad no probadas por nosotros.",
       "version": "Claude Opus 5.6 según publicación"
@@ -232,7 +232,7 @@
         "empaquetar salida de forma fija",
         "cobrar instalación y mantenimiento"
       ],
-      "metodo_uso": "Para la persona usuaria: piloto con un procedimiento agro/editorial repetido, precio tras validar demanda; no copiar cifras ajenas.",
+      "metodo_uso": "Para Lucas: piloto con un procedimiento agro/editorial repetido, precio tras validar demanda; no copiar cifras ajenas.",
       "estado_aprendizaje": "hipotesis_comercial",
       "verificacion": "Cifras de terceros autodeclaradas y no verificadas; el propio artículo lo advierte.",
       "version": "sin versión"
@@ -310,7 +310,7 @@
         "harnesses nativos Claude Code/Codex/Antigravity según anuncio",
         "suscripción o claves propias"
       ],
-      "metodo_uso": "Propuesta esperando confirmación expresa de la persona usuaria: auditar código, permisos, sandboxes, telemetría y costo hospedado antes de probar; patrón de bandeja de decisiones ya existe en cola casa, no duplicar sin ventaja probada.",
+      "metodo_uso": "Propuesta esperando confirmación expresa de Lucas: auditar código, permisos, sandboxes, telemetría y costo hospedado antes de probar; patrón de bandeja de decisiones ya existe en cola casa, no duplicar sin ventaja probada.",
       "estado_aprendizaje": "propuesto_esperando_confirmacion",
       "verificacion": "GitHub API 2026-12-22: ReviewStage/vespin Apache-2.0, 119 estrellas, 11 forks, push 2026-12-23T00:59:38Z; SDK Claude Agent propietario excluido según README/reseñas; no instalado ni probado.",
       "version": "repo main 2026-12-22; release citada v0.66.1"
@@ -473,7 +473,7 @@
         "importar productos únicos como borradores con precio, versión y archivos",
         "no migran suscripciones, clientes, cupones ni licencias"
       ],
-      "metodo_uso": "Si la persona usuaria vende en Lemon Squeezy, planear migración antes de 2027-03-31 conservando clientes/licencias por fuera; no pegar API key sin su orden. Gumroad ya está conectado en casa.",
+      "metodo_uso": "Si Lucas vende en Lemon Squeezy, planear migración antes de 2027-03-31 conservando clientes/licencias por fuera; no pegar API key sin su orden. Gumroad ya está conectado en casa.",
       "estado_aprendizaje": "registrado_accionable",
       "verificacion": "Dos publicaciones X reales de @gumroad (07:36 y 08:39 UTC) capturadas por recolector; página enlazada no auditada en detalle.",
       "version": "cierre Lemon Squeezy 2027-03-31 según Gumroad"
@@ -559,7 +559,7 @@
         "curso gratuito temporal en español",
         "fundamentos de agentes con IA"
       ],
-      "metodo_uso": "Beneficio que vence hoy 2026-12-23 según la publicación (hora exacta de cierre no declarada): reclamarlo hoy si la persona usuaria quiere el curso; no se reclamó nada en esta corrida.",
+      "metodo_uso": "Beneficio que vence hoy 2026-12-23 según la publicación (hora exacta de cierre no declarada): reclamarlo hoy si Lucas quiere el curso; no se reclamó nada en esta corrida.",
       "estado_aprendizaje": "registrado_vence_hoy",
       "verificacion": "Publicación X real leída con xkit de la casa; la página del curso no fue auditada ni se creó cuenta.",
       "version": "adviento Platzi 2026-12-23"
@@ -577,7 +577,7 @@
         "elegible: repo público GitHub con licencia OSI, sin mínimo de commits; forks y archivados no califican",
         "revisión por tamaño, frecuencia de contribución y crecimiento"
       ],
-      "metodo_uso": "Candidato real para Chase u otro repo propio con licencia OSI: postular solo con palabra de la persona usuaria, porque la aplicación comparte datos del proyecto y pide integración; no se aplicó en esta corrida.",
+      "metodo_uso": "Candidato real para Chase u otro repo propio con licencia OSI: postular solo con palabra de Lucas, porque la aplicación comparte datos del proyecto y pide integración; no se aplicó en esta corrida.",
       "estado_aprendizaje": "propuesto_esperando_confirmacion",
       "verificacion": "Publicación X leída con xkit y página oficial https://exa.ai/oss leída completa el 2026-12-23; montos son topes por proyecto seleccionado, no garantía.",
       "version": "programa anunciado 2026-12-23"
@@ -664,7 +664,7 @@
         "pago máquina a máquina por herramienta",
         "documentos a datos, despliegue de apps, video y ruteo OpenRouter entre los primeros"
       ],
-      "metodo_uso": "Señal de mercado para vender herramientas propias cobrables por agentes; freno intacto: ningún agente de la casa gasta sin palabra de la persona usuaria por pieza y con tope.",
+      "metodo_uso": "Señal de mercado para vender herramientas propias cobrables por agentes; freno intacto: ningún agente de la casa gasta sin palabra de Lucas por pieza y con tope.",
       "estado_aprendizaje": "registrado_como_senal",
       "verificacion": "Publicación X oficial de Stripe leída con xkit; protocolo y precios no auditados en esta corrida.",
       "version": "anuncio 2026-12-23"
@@ -681,7 +681,7 @@
         "auto-aprobación de tarjetas muse.ai con lista de confianza",
         "modo permitir todo"
       ],
-      "metodo_uso": "No adoptar: saltarse la aprobación humana rompe el freno de gasto, publicación y claves de la persona usuaria. Se registra como antipatrón a reconocer si aparece recomendado.",
+      "metodo_uso": "No adoptar: saltarse la aprobación humana rompe el freno de gasto, publicación y claves de Lucas. Se registra como antipatrón a reconocer si aparece recomendado.",
       "estado_aprendizaje": "rechazado_por_seguridad",
       "verificacion": "Difundida en Facebook 2026-12-23; ficha Chrome Web Store v1.6.0 actualizada 2026-12-01 y GitHub API homieyangg/muse-auto-approve MIT, 169 estrellas, push 2026-12-09. No instalada.",
       "version": "1.6.0"
@@ -698,9 +698,9 @@
         "uso cuenta a mitad de tasa en planes Pro/Max/Ultra/Team elegibles",
         "un reinicio gratis de límites de 5 horas y semanal"
       ],
-      "metodo_uso": "Solo aplica si la persona usuaria tiene plan Claude pago elegible creado antes del corte 2026-12-21 10:00 PT; revisar Settings > Usage antes del 2026-12-24 23:59 PT (2026-12-25 02:59 Bogotá). No se tocó ninguna cuenta.",
+      "metodo_uso": "Solo aplica si Lucas tiene plan Claude pago elegible creado antes del corte 2026-12-21 10:00 PT; revisar Settings > Usage antes del 2026-12-24 23:59 PT (2026-12-25 02:59 Bogotá). No se tocó ninguna cuenta.",
       "estado_aprendizaje": "registrado_accionable_condicional",
-      "verificacion": "Artículo fechado 2026-12-23 contrastado con ayuda oficial de Anthropic sobre crédito Duet (oferta distinta, lista cerrada EE. UU.); elegibilidad de la persona usuaria no verificada.",
+      "verificacion": "Artículo fechado 2026-12-23 contrastado con ayuda oficial de Anthropic sobre crédito Duet (oferta distinta, lista cerrada EE. UU.); elegibilidad de Lucas no verificada.",
       "version": "promoción navideña 2026"
     },
     {
@@ -915,7 +915,7 @@
         "paquetes de 3 a 6 skills de un mismo flujo y venta de actualizaciones",
         "Gumroad directo 10 % más 0,50 y procesamiento aparte; Discover 30 % plano, según la guía"
       ],
-      "metodo_uso": "Encaja con el conector Gumroad de la casa y con skills propias de nicho agrícola o de extensión; vender sigue necesitando la palabra de la persona usuaria por pieza y verificar comisiones vigentes en la página oficial antes de fijar precio.",
+      "metodo_uso": "Encaja con el conector Gumroad de la casa y con skills propias de nicho agrícola o de extensión; vender sigue necesitando la palabra de Lucas por pieza y verificar comisiones vigentes en la página oficial antes de fijar precio.",
       "estado_aprendizaje": "propuesto_para_evaluacion",
       "verificacion": "Guía secundaria rastreada en la ventana; comisiones de marketplaces especializados citadas sin contraste oficial en esta corrida, tratarlas como no verificadas.",
       "version": "guia diciembre 2026"
@@ -1093,7 +1093,7 @@
         "equipo de 10 personalidades de subagente con un Lead Reviewer que rechaza AI slop antes de que entre al código",
         "procedimientos con estándar real: seguridad git con rama de respaldo y --force-with-lease, migraciones de base de datos expand-contract con rollback ensayado, accesibilidad, depuración y hooks que bloquean comandos destructivos"
       ],
-      "metodo_uso": "Cosechar patrones, no instalar en bloque: el revisor anti-flojo ya existe en casa como verificador independiente, pero expand-contract para migraciones y el hook anti-destructivos son candidatos a comparar contra las skills propias. Trae scripts de instalación y hooks, así que cualquier adopción exige auditoría previa y confirmación expresa de la persona usuaria.",
+      "metodo_uso": "Cosechar patrones, no instalar en bloque: el revisor anti-flojo ya existe en casa como verificador independiente, pero expand-contract para migraciones y el hook anti-destructivos son candidatos a comparar contra las skills propias. Trae scripts de instalación y hooks, así que cualquier adopción exige auditoría previa y confirmación expresa de Lucas.",
       "estado_aprendizaje": "propuesto_esperando_confirmacion",
       "verificacion": "Artículo de dev.to del 2026-12-25T23:11:27Z y repositorio verificado por API de GitHub autenticada: MIT, 1 estrella, creado 2026-12-11, último empuje 2026-12-25T23:28:17Z, README leído. Proyecto nuevo y sin tracción todavía; no instalado ni probado.",
       "version": "sin versión publicada"
@@ -1111,7 +1111,7 @@
         "comandos en sandbox y gestión de varios dispositivos desde Muse por su conector oficial, según la descripción del repo",
         "instaladores Windows, Linux y macOS con SHA256SUMS y actualización dentro de la app verificada con Minisign; el paquete de macOS aún no tiene firma ni notarización de Apple"
       ],
-      "metodo_uso": "Es el mismo problema que GemBridge resuelve en casa (manos locales con aprobación y llave limitada), así que vale como contraste de diseño y de empaquetado firmado, no como reemplazo. No instalar ni probar sin confirmación expresa de la persona usuaria y auditoría de código, permisos y red.",
+      "metodo_uso": "Es el mismo problema que GemBridge resuelve en casa (manos locales con aprobación y llave limitada), así que vale como contraste de diseño y de empaquetado firmado, no como reemplazo. No instalar ni probar sin confirmación expresa de Lucas y auditoría de código, permisos y red.",
       "estado_aprendizaje": "propuesto_esperando_confirmacion",
       "verificacion": "Versión y notas leídas por API de GitHub autenticada: MIT, 940 estrellas, v0.7.4 publicada 2026-12-25T15:13:07Z. Afirmaciones de seguridad del propio proyecto, sin auditoría de la casa.",
       "version": "v0.7.4"
@@ -1183,7 +1183,7 @@
         "la cifra grande lleva letra pequeña del propio servicio: 95,5 % de caché aplicado y unas 100 a 130 peticiones semanales reales, con reinicio los lunes 00:00 UTC y pausa dura al agotar",
         "endpoint compatible con OpenAI y con Anthropic para usar la misma cuota desde código propio; enrutador e instalador abiertos, router Apache-2.0 según la reseña"
       ],
-      "metodo_uso": "Candidato a cuota gratuita para Chase o para pruebas, solo si la persona usuaria lo aprueba: es un enrutador alojado por terceros, así que lo que pase por él lo ve un tercero y no sirve para datos privados. No se creó cuenta ni se reclamó nada.",
+      "metodo_uso": "Candidato a cuota gratuita para Chase o para pruebas, solo si Lucas lo aprueba: es un enrutador alojado por terceros, así que lo que pase por él lo ve un tercero y no sirve para datos privados. No se creó cuenta ni se reclamó nada.",
       "estado_aprendizaje": "propuesto_esperando_confirmacion",
       "verificacion": "Reseña del 2026-12-25 leída en resultados, contrastada por su autor contra la página oficial del plan gratis ese día; la reseña declara no haberse registrado ni probado sesiones.",
       "version": "plan gratis vigente al 2026-12-25"
@@ -1219,7 +1219,7 @@
         "cada receta es un prompt de instalación para pegar en Muse: la credencial se entra solo en el formulario seguro de Muse, nunca en el chat ni en el repo, y se verifica primero en solo lectura",
         "catálogo legible por máquina en catalog.json y etiquetas de madurez por receta (probada en vivo por el autor, guía oficial del proveedor o sin verificar)"
       ],
-      "metodo_uso": "Radar de recetas, no instalación en bloque: cuando haga falta conectar un servicio del servidor (Paperless-ngx es el candidato natural), leer la receta y su fuente, auditar permisos y hosts, y proponerla a la persona usuaria antes de pegar cualquier prompt. El patrón prompt+formulario seguro+verificación en solo lectura ya es el de la casa; el valor es el catálogo y las etiquetas de madurez.",
+      "metodo_uso": "Radar de recetas, no instalación en bloque: cuando haga falta conectar un servicio del servidor (Paperless-ngx es el candidato natural), leer la receta y su fuente, auditar permisos y hosts, y proponerla a Lucas antes de pegar cualquier prompt. El patrón prompt+formulario seguro+verificación en solo lectura ya es el de la casa; el valor es el catálogo y las etiquetas de madurez.",
       "estado_aprendizaje": "propuesto_esperando_confirmacion",
       "verificacion": "Repositorio verificado por API de GitHub autenticada el 2026-12-26: MIT, 11 estrellas, 2 forks, creado 2026-12-24T22:33:36Z, último empuje 2026-12-26T06:28:08Z dentro de la ventana; carpeta recipes/ listada por API con 39 entradas. Proyecto comunitario independiente, no revisado por Meta según su propio README. Nada instalado.",
       "version": "sin versión publicada"
@@ -1237,7 +1237,7 @@
         "autenticar en la página de la plataforma para que el token quede sellado en la bóveda de credenciales, sin pegarlo en el chat",
         "verificar con una llamada real al servicio antes de marcar la conexión como verificada; el autor lo probó con un token fino de GitHub limitado a un repositorio privado"
       ],
-      "metodo_uso": "Contraste de diseño para los conectores propios de la casa: colocación de credencial declarada, bóveda sellada y verificación por llamada real son el mismo estándar que ya se aplica. No instalar ni probar sin confirmación expresa de la persona usuaria y auditoría; proyecto recién nacido y sin tracción.",
+      "metodo_uso": "Contraste de diseño para los conectores propios de la casa: colocación de credencial declarada, bóveda sellada y verificación por llamada real son el mismo estándar que ya se aplica. No instalar ni probar sin confirmación expresa de Lucas y auditoría; proyecto recién nacido y sin tracción.",
       "estado_aprendizaje": "propuesto_esperando_confirmacion",
       "verificacion": "Artículo de dev.to publicado 2026-12-25T14:16:03Z y repositorio verificado por API de GitHub autenticada: MIT, 0 estrellas, creado 2026-12-25T11:30:18Z, último empuje 2026-12-26T07:09:08Z dentro de la ventana. Afirmaciones del autor, sin auditoría de la casa.",
       "version": "sin versión publicada"
@@ -1288,7 +1288,7 @@
         "cita recogida por el autor: los senior escriben, los junior ejecutan con sus agentes",
         "la experiencia queda codificada en instrucciones reutilizables que disparan el modo senior del modelo, en vez de vivir solo en la cabeza de una persona"
       ],
-      "metodo_uso": "Es exactamente el modelo de la casa llevado a clientes: la persona usuaria y Muse escriben el procedimiento (skill, encargo cerrado, criterios de terminado) y quien ejecuta, humano o agente, lo sigue con verificación. Sirve como argumento de venta de procedimientos probados más mantenimiento, ya registrado en monetización.",
+      "metodo_uso": "Es exactamente el modelo de la casa llevado a clientes: Lucas y Muse escriben el procedimiento (skill, encargo cerrado, criterios de terminado) y quien ejecuta, humano o agente, lo sigue con verificación. Sirve como argumento de venta de procedimientos probados más mantenimiento, ya registrado en monetización.",
       "estado_aprendizaje": "asimilado_como_patron",
       "verificacion": "Publicación original leída del recolector de la casa (2026-12-26T02:56:57Z); es una cita sin fuente primaria enlazada, se registra como patrón de opinión de un operador, no como dato probado.",
       "version": "sin versión"
@@ -1377,7 +1377,7 @@
         "lock con SHA256 por archivo",
         "video sin fingir generación cuando no hay herramienta"
       ],
-      "metodo_uso": "Cosechar el patrón de portabilidad y el lock con hashes para Chase; no instalar el paquete: licencias mixtas (MIT propio, CC BY-NC 4.0 en una skill, Remotion con condiciones) exigen revisión por pieza y confirmación de la persona usuaria.",
+      "metodo_uso": "Cosechar el patrón de portabilidad y el lock con hashes para Chase; no instalar el paquete: licencias mixtas (MIT propio, CC BY-NC 4.0 en una skill, Remotion con condiciones) exigen revisión por pieza y confirmación de Lucas.",
       "estado_aprendizaje": "propuesto_para_auditoria",
       "verificacion": "Artículo de Juejin publicado 2026-12-26T16:15:39Z leído en resumen de búsqueda (la página completa quedó en espera) y repositorio verificado por API de GitHub: zedlvz/cross-agent-muse-pack creado 2026-12-26T16:05:30Z, 0 estrellas, licencia NOASSERTION en GitHub. Afirmaciones del autor, sin auditoría de la casa.",
       "version": "repo creado 2026-12-26, sin release citado"
@@ -1466,7 +1466,7 @@
         "costo en tokens como costo real del activo",
         "decisión de publicar open source según quién captura el valor"
       ],
-      "metodo_uso": "Para libros, skills y repos de la persona usuaria: registrar costo en tokens/cuota por activo antes de decidir licencia y precio; método y resultados públicos, activo completo solo con retorno claro.",
+      "metodo_uso": "Para libros, skills y repos de Lucas: registrar costo en tokens/cuota por activo antes de decidir licencia y precio; método y resultados públicos, activo completo solo con retorno claro.",
       "estado_aprendizaje": "asimilado_como_criterio",
       "verificacion": "Publicación real capturada por recolector; cifra de US$1000 declarada por el autor, no auditada.",
       "version": "sin versión"
@@ -1483,7 +1483,7 @@
         "Claude Code o Codex esboza la pieza con las mismas herramientas clicables",
         "acabado manual posterior"
       ],
-      "metodo_uso": "Candidato para planos e invernadero solo tras auditar repo, licencia y permisos y con confirmación de la persona usuaria; no instalar.",
+      "metodo_uso": "Candidato para planos e invernadero solo tras auditar repo, licencia y permisos y con confirmación de Lucas; no instalar.",
       "estado_aprendizaje": "propuesto_para_auditoria",
       "verificacion": "Publicación real capturada por recolector con enlace a Product Hunt; repositorio y licencia no verificados en esta corrida.",
       "version": "sin versión en publicación"
@@ -1517,7 +1517,7 @@
       "funciones": [
         "juego gratis temporal reclamable en Epic"
       ],
-      "metodo_uso": "Beneficio con vencimiento el 27 de diciembre, no antes de las 22:00 de hoy, así que va al informe diario; reclamar solo si la persona usuaria quiere, sin gastar.",
+      "metodo_uso": "Beneficio con vencimiento el 27 de diciembre, no antes de las 22:00 de hoy, así que va al informe diario; reclamar solo si Lucas quiere, sin gastar.",
       "estado_aprendizaje": "registrado_para_informe",
       "verificacion": "Publicación real capturada por recolector de la casa con enlace oficial acortado de Epic.",
       "version": "oferta Holiday Sale según publicación"
@@ -1554,7 +1554,7 @@
         "agentes generando software preventivo 24/7",
         "excepciones defendibles: efectos de red, distribucion y capital"
       ],
-      "metodo_uso": "Criterio de monetizacion para productos de la persona usuaria: no vender la app generica que el agente recrea en horas; vender distribucion, comunidad, datos territoriales y confianza. Opinion, no hecho probado.",
+      "metodo_uso": "Criterio de monetizacion para productos de Lucas: no vender la app generica que el agente recrea en horas; vender distribucion, comunidad, datos territoriales y confianza. Opinion, no hecho probado.",
       "estado_aprendizaje": "registrado_como_criterio",
       "verificacion": "Publicacion real capturada por recolector X (64604 vistas, 607 guardados al capturar); tesis sin evidencia en el texto.",
       "version": "sin version"
@@ -1572,7 +1572,7 @@
         "guia con SvelteKit y Next.js en dos sitios reales",
         "adopcion casi nula hoy, declarado por el autor"
       ],
-      "metodo_uso": "Patron para sitios y espacios de la persona usuaria: declarar acciones de solo lectura con esquema antes que depender de clics; no adoptar WebMCP hasta que haya adopcion o necesidad concreta.",
+      "metodo_uso": "Patron para sitios y espacios de Lucas: declarar acciones de solo lectura con esquema antes que depender de clics; no adoptar WebMCP hasta que haya adopcion o necesidad concreta.",
       "estado_aprendizaje": "asimilado_como_patron",
       "verificacion": "Publicacion real del recolector con enlace a guia gratuita de freeCodeCamp; no se probo WebMCP.",
       "version": "guia 2026-12-27"
@@ -1628,7 +1628,7 @@
         "tres grupos diferencia/no contado/coincide con suma cruzada contra el total",
         "plan y aprobacion antes de crear archivos; original intacto"
       ],
-      "metodo_uso": "Patron directo para inventarios y formatos de campo de la persona usuaria: casilla vacia nunca se lee como cero, total de grupos debe cuadrar con entradas, y la skill no modifica el archivo fuente.",
+      "metodo_uso": "Patron directo para inventarios y formatos de campo de Lucas: casilla vacia nunca se lee como cero, total de grupos debe cuadrar con entradas, y la skill no modifica el archivo fuente.",
       "estado_aprendizaje": "asimilado_como_patron",
       "verificacion": "Articulo original leido completo el 2026-12-27; ejemplo con terminal 2.1.358 segun autor.",
       "version": "Claude Code 2.1.358 segun articulo"
@@ -1687,7 +1687,7 @@
         "root_cause_debugging: hipótesis rivales y prueba que más probablemente tumbe la favorita",
         "configuración por proyecto con claves desconocidas como error, no silencio"
       ],
-      "metodo_uso": "Patrón ya dominado en casa con guardianes de evidencia y puerta de cierre; cosechar solo dos detalles: el estado no concluyente explícito que prohíbe decir terminado, y que una clave de configuración mal escrita sea error visible. No instalar el paquete ni correr su instalador sin auditoría de scripts y confirmación expresa de la persona usuaria.",
+      "metodo_uso": "Patrón ya dominado en casa con guardianes de evidencia y puerta de cierre; cosechar solo dos detalles: el estado no concluyente explícito que prohíbe decir terminado, y que una clave de configuración mal escrita sea error visible. No instalar el paquete ni correr su instalador sin auditoría de scripts y confirmación expresa de Lucas.",
       "estado_aprendizaje": "ya_dominado_refuerzo_propuesto_para_auditoria",
       "verificacion": "Registro GitHub de las 15:17Z con fuente X https://x.com/JasperDai999/status/2137013936897802497; GitHub API: MIT, 5 estrellas, 3 forks, creado 2026-12-11, empuje 2026-12-20T13:14:56Z; README leído completo en su primera parte. Eficacia no probada por nosotros.",
       "version": "main al 2026-12-20; tres skills proof_of_work, evidence_code_review, root_cause_debugging"
@@ -1745,7 +1745,7 @@
         "misma tarea cinco veces con corrección aquí sí, aquí cambia, y una verificación propia de un número o fecha",
         "día siete con cuatro preguntas y umbral: tres o más veces útil para seguir y añadir solo una tarea más"
       ],
-      "metodo_uso": "Plantilla de adopción para clientes y familia de la persona usuaria: vender o enseñar el arranque con una tarea medible antes que conectar cuentas, y decidir con conteo de veces útil, no con entusiasmo. Encaja con el freno de casa de no pagar ni conectar sin necesidad probada.",
+      "metodo_uso": "Plantilla de adopción para clientes y familia de Lucas: vender o enseñar el arranque con una tarea medible antes que conectar cuentas, y decidir con conteo de veces útil, no con entusiasmo. Encaja con el freno de casa de no pagar ni conectar sin necesidad probada.",
       "estado_aprendizaje": "asimilado_como_patron",
       "verificacion": "Artículo japonés leído completo, publicado 2026-12-27T00:40+09:00 y actualizado 01:20+09:00, con páginas oficiales de Meta citadas como verificadas el 27; precios y disponibilidad son de Japón y no se trasladan a Colombia sin comprobar.",
       "version": "publicado 2026-12-27 Japón"
@@ -1763,7 +1763,7 @@
         "uso gratis solo al elegir DeepSeek V4.1 Flash o Amazon Ergo 1.0 como modelo orquestador",
         "en Mac, Windows y CLI de Perplexity hasta el 31 de enero según la publicación"
       ],
-      "metodo_uso": "Solo aplica a suscriptores pagos Pro, Max y Enterprise; no se contrató ni se reactivó nada. Si la persona usuaria decide salvar su suscripción, usar la ventana para banco propio de tareas comparando éxito, costo y errores contra el modelo habitual, sin asumir la afirmación comercial.",
+      "metodo_uso": "Solo aplica a suscriptores pagos Pro, Max y Enterprise; no se contrató ni se reactivó nada. Si Lucas decide salvar su suscripción, usar la ventana para banco propio de tareas comparando éxito, costo y errores contra el modelo habitual, sin asumir la afirmación comercial.",
       "estado_aprendizaje": "registrado_condicional",
       "verificacion": "Dos publicaciones X reales capturadas por el recolector de la casa a las 21:56Z; condiciones completas de la página enlazada no auditadas en esta corrida.",
       "version": "promoción hasta 2027-01-31 según publicación"
@@ -1797,7 +1797,7 @@
         "297 crecieron, 274 encogieron y 1 quedó igual, n igual a 572 startups TrustMRR",
         "comparación diciembre 2024 a noviembre 2025 contra diciembre 2025 a noviembre 2026"
       ],
-      "metodo_uso": "Señal de mercado para productos de la persona usuaria: el tramo pequeño crece y el siguiente se atasca, así que el salto exige distribución y retención, no solo lanzar. Cifras del operador de la plataforma, sin metodología en la publicación; no usar como promesa de ingreso.",
+      "metodo_uso": "Señal de mercado para productos de Lucas: el tramo pequeño crece y el siguiente se atasca, así que el salto exige distribución y retención, no solo lanzar. Cifras del operador de la plataforma, sin metodología en la publicación; no usar como promesa de ingreso.",
       "estado_aprendizaje": "registrado_no_verificado",
       "verificacion": "Publicación X real capturada por el recolector; datos autodeclarados por el dueño de TrustMRR.",
       "version": "datos a noviembre 2026 según publicación"
@@ -1814,7 +1814,7 @@
         "sistemas y plataformas fuera de línea como precaución",
         "restauración por fases prevista para la semana siguiente según la publicación"
       ],
-      "metodo_uso": "Para libros e investigación de la persona usuaria: si una referencia Springer no abre o un DOI falla estos días, puede ser el incidente y no que la fuente no exista; verificar por otra ruta antes de descartar la cita y no ingresar credenciales en páginas espejo que aparezcan aprovechando la caída.",
+      "metodo_uso": "Para libros e investigación de Lucas: si una referencia Springer no abre o un DOI falla estos días, puede ser el incidente y no que la fuente no exista; verificar por otra ruta antes de descartar la cita y no ingresar credenciales en páginas espejo que aparezcan aprovechando la caída.",
       "estado_aprendizaje": "registrado_aviso",
       "verificacion": "Publicación X real de la cuenta oficial capturada por el recolector; alcance del incidente no detallado en el texto.",
       "version": "incidente descubierto 2026-12-24 según publicación"
@@ -1832,7 +1832,7 @@
         "menos gente reduce burocracia y acelera correcciones y funciones según el autor",
         "crear productos nuevos compite contra un mercado inundado de apps generadas con IA"
       ],
-      "metodo_uso": "Complemento del software efímero registrado ayer: para la persona usuaria, el activo defendible no es la app genérica recreable por un agente, sino distribución, comunidad, datos territoriales y confianza; antes de construir otra app, preguntar qué foso ya existe o se puede adquirir o asociar. Es opinión de operador sin cifras en el texto, no promesa de ingreso.",
+      "metodo_uso": "Complemento del software efímero registrado ayer: para Lucas, el activo defendible no es la app genérica recreable por un agente, sino distribución, comunidad, datos territoriales y confianza; antes de construir otra app, preguntar qué foso ya existe o se puede adquirir o asociar. Es opinión de operador sin cifras en el texto, no promesa de ingreso.",
       "estado_aprendizaje": "asimilado_criterio",
       "verificacion": "Publicación X real capturada por el recolector de la casa; afirmaciones sin evidencia en el texto y registradas como opinión.",
       "version": "publicación 2026-12-28"
@@ -1852,7 +1852,7 @@
         "panel privado con decisión humana separada de la salida de la IA",
         "issue público de GitHub solo tras confirmar vista previa y sin datos de contacto; webhook firmado sincroniza cierre"
       ],
-      "metodo_uso": "Patrón para soporte de apps y clientes de la persona usuaria: la IA recomienda, la persona confirma y el código impone las reglas. Enviar al clasificador solo el mensaje, nunca nombre ni correo. Artículo leído en su página original: https://www.freecodecamp.org/news/build-an-ai-support-system-that-automatically-routes-bugs-to-github/ y repo https://github.com/andrewbaisden/issuerelay. Herramienta propuesta esperando confirmación expresa; no instalada ni probada, exige cuentas y claves de terceros.",
+      "metodo_uso": "Patrón para soporte de apps y clientes de Lucas: la IA recomienda, la persona confirma y el código impone las reglas. Enviar al clasificador solo el mensaje, nunca nombre ni correo. Artículo leído en su página original: https://www.freecodecamp.org/news/build-an-ai-support-system-that-automatically-routes-bugs-to-github/ y repo https://github.com/andrewbaisden/issuerelay. Herramienta propuesta esperando confirmación expresa; no instalada ni probada, exige cuentas y claves de terceros.",
       "estado_aprendizaje": "asimilado_patron_herramienta_propuesta",
       "verificacion": "X del recolector, artículo original leído y repo verificado con API de GitHub: MIT, 0 estrellas, 0 forks, último empuje 2026-09-29T20:01:12Z; precio del clasificador según el artículo, no verificado en proveedor.",
       "version": "tutorial publicado en X 2026-12-28; repo sin versión declarada"
@@ -1890,7 +1890,7 @@
         "C, Python, SQL, HTML, CSS, JavaScript y Flask",
         "secciones de inteligencia artificial y ciberseguridad"
       ],
-      "metodo_uso": "Recurso gratuito sin vencimiento anunciado para la persona usuaria, menores o clientes que empiezan: fundamentos antes de delegar a agentes. Página leída: https://www.freecodecamp.org/news/harvard-cs50-2026-free-computer-science-university-course/ . No se reclamó ni se inscribió nada.",
+      "metodo_uso": "Recurso gratuito sin vencimiento anunciado para Lucas, Martín o clientes que empiezan: fundamentos antes de delegar a agentes. Página leída: https://www.freecodecamp.org/news/harvard-cs50-2026-free-computer-science-university-course/ . No se reclamó ni se inscribió nada.",
       "estado_aprendizaje": "registrado_recurso_gratuito",
       "verificacion": "X del recolector y página original leída completa; la página declara publicación 2026-02-05 y el anuncio en X es del 2026-12-28.",
       "version": "edición 2026 anunciada 2026-12-28"
@@ -1929,7 +1929,7 @@
         "estándar de réplica de alta fidelidad y director de animación con código puro",
         "compatible declarado con GPT, Claude, Gemini, Muse y otros agentes"
       ],
-      "metodo_uso": "Candidato para producción de Shorts de la persona usuaria: analizar un video de referencia antes de producir el propio, sin copiar contenido ajeno. Trae carpeta scripts, así que queda propuesto esperando confirmación expresa tras auditar código, permisos, dependencias y red; no instalado ni probado. Señal social del 2026-12-28T02:23:33Z en Facebook, no X.",
+      "metodo_uso": "Candidato para producción de Shorts de Lucas: analizar un video de referencia antes de producir el propio, sin copiar contenido ajeno. Trae carpeta scripts, así que queda propuesto esperando confirmación expresa tras auditar código, permisos, dependencias y red; no instalado ni probado. Señal social del 2026-12-28T02:23:33Z en Facebook, no X.",
       "estado_aprendizaje": "propuesto_esperando_confirmacion",
       "verificacion": "Repo verificado con API de GitHub: MIT, 1790 estrellas, 239 forks, creado 2026-12-12 y empujado 2026-12-28T02:35:49Z; raíz con SKILL.md, scripts, guides e i18n. Funciones según descripción del repo, no probadas.",
       "version": "empuje 2026-12-28T02:35:49Z"
@@ -1947,7 +1947,7 @@
         "juegos completos jugables en navegador según la descripción del repo",
         "documentación en inglés, japonés, coreano y chino"
       ],
-      "metodo_uso": "Candidato para juegos y espacios de la persona usuaria y menores. Trae src, tools, tests y requirements, así que queda propuesto esperando confirmación expresa tras auditoría completa; no instalado ni probado.",
+      "metodo_uso": "Candidato para juegos y espacios de Lucas y Martín. Trae src, tools, tests y requirements, así que queda propuesto esperando confirmación expresa tras auditoría completa; no instalado ni probado.",
       "estado_aprendizaje": "propuesto_esperando_confirmacion",
       "verificacion": "Repo verificado con API de GitHub: MIT, 10051 estrellas, 885 forks, último empuje 2026-12-27T16:57:19Z, fuera de la ventana estricta y marcado ampliado; funciones según descripción, no probadas.",
       "version": "empuje 2026-12-27T16:57:19Z"
@@ -2023,7 +2023,7 @@
         "inglés, indonesio y mandarín en beta, con README también en español y japonés",
         "trae evals, experiments, tests y tools, no solo Markdown"
       ],
-      "metodo_uso": "Candidato para el texto público humanizado de la persona usuaria, pero trae código y herramientas: queda propuesto esperando confirmación expresa tras auditoría completa; no instalado ni probado. El español no consta entre los idiomas de la skill, solo del README.",
+      "metodo_uso": "Candidato para el texto público humanizado de Lucas, pero trae código y herramientas: queda propuesto esperando confirmación expresa tras auditoría completa; no instalado ni probado. El español no consta entre los idiomas de la skill, solo del README.",
       "estado_aprendizaje": "propuesto_esperando_confirmacion",
       "verificacion": "Repo verificado con API de GitHub: MIT, 636 estrellas, 0 forks, creado 2026-12-28T07:09:24Z, último empuje 2026-12-29T01:00:14Z, contenido raíz revisado. Funciones según descripción, no probadas.",
       "version": "empuje 2026-12-29T01:00:14Z"
@@ -2041,7 +2041,7 @@
         "más de 20 estilos con voz, subtítulos y efectos según su descripción",
         "carpetas assets, docs y skills en la raíz"
       ],
-      "metodo_uso": "Candidato para Shorts, con una condición de la casa: la narración debe ser la voz nativa de Muse por orden de la persona usuaria, así que su voz automática no se usaría sin su palabra por pieza. Propuesto esperando confirmación; no instalado ni probado.",
+      "metodo_uso": "Candidato para Shorts, con una condición de la casa: la narración debe ser la voz nativa de Muse por orden de Lucas, así que su voz automática no se usaría sin su palabra por pieza. Propuesto esperando confirmación; no instalado ni probado.",
       "estado_aprendizaje": "propuesto_esperando_confirmacion",
       "verificacion": "Repo verificado con API de GitHub: MIT, 15222 estrellas, 2479 forks, creado 2026-08-03, último empuje 2026-12-28T10:02:39Z, contenido raíz revisado. Funciones según descripción, no probadas.",
       "version": "empuje 2026-12-28T10:02:39Z"
@@ -2058,7 +2058,7 @@
         "decisión de paywall y precios en tres salidas: lanzar, sostener o revertir",
         "trae SKILL.md, data, references y scripts"
       ],
-      "metodo_uso": "Candidato para precios de libros, apps y ofertas de la persona usuaria cuando haya datos de conversión reales; sin esos datos no decide nada. Trae scripts, así que queda propuesto esperando confirmación expresa tras auditoría; no instalado ni probado.",
+      "metodo_uso": "Candidato para precios de libros, apps y ofertas de Lucas cuando haya datos de conversión reales; sin esos datos no decide nada. Trae scripts, así que queda propuesto esperando confirmación expresa tras auditoría; no instalado ni probado.",
       "estado_aprendizaje": "propuesto_esperando_confirmacion",
       "verificacion": "Repo verificado con API de GitHub: MIT, 1258 estrellas, 77 forks, creado 2026-12-24T01:17:11Z, último empuje 2026-12-24T20:35:06Z, contenido raíz revisado; apareció en tendencia de skills esta semana. Fuera de ventana, marcado ampliado.",
       "version": "empuje 2026-12-24T20:35:06Z"
@@ -2074,12 +2074,248 @@
       "funciones": [
         "juego base gratis para reclamar y conservar en Epic Games Store",
         "ventana de 24 horas: 2026-12-28 16:00Z a 2026-12-29 16:00Z, es decir 11:00 de Bogotá del 29",
-        "precio normal citado de US$39,99 y clasificación M 17+, no apto para menores"
+        "precio normal citado de US$39,99 y clasificación M 17+, no apto para Martín"
       ],
-      "metodo_uso": "Beneficio gratuito para el informe de las 22:00, no vence antes de esa hora. Nada se reclamó; reclamar exige la cuenta de la persona usuaria.",
+      "metodo_uso": "Beneficio gratuito para el informe de las 22:00, no vence antes de esa hora. Nada se reclamó; reclamar exige la cuenta de Lucas.",
       "estado_aprendizaje": "registrado_para_informe",
       "verificacion": "Varias fuentes concordantes leídas en búsqueda con la misma ventana y precio; el anuncio de Epic en X no se pudo leer porque FxTwitter respondió 403 a las 100 cuentas esta noche.",
       "version": "oferta 2026-12-28/29"
+    },
+    {
+      "id": "en-muse-talk-voz-personaje-2026-12-29",
+      "categoria": "codigo_abierto_skills",
+      "titulo": "muse-talk: espacio de Muse para hablar por voz con un personaje propio, en español entre 5 idiomas",
+      "enlace_original": "https://github.com/nyosegawa/muse-talk",
+      "fecha_publicacion": "2026-12-29",
+      "ventana": "ultimas_12h_guia_repo_2026-12-22",
+      "idioma": "en/ja",
+      "funciones": [
+        "plantilla de espacio + SKILL.md que construye personaje con 10 expresiones desde una imagen",
+        "respuestas por voz frase a frase con emoción etiquetada",
+        "español, inglés, japonés, chino simplificado y coreano",
+        "sin micrófono en PC, sin lip-sync, el personaje no ejecuta tareas"
+      ],
+      "metodo_uso": "Candidata para un personaje/mascota propio o práctica de idiomas; modelo de voz 1,6-1,7 GB y licencias propias de los modelos de voz exigen auditoría y confirmación expresa antes de instalar o probar. No clonar voces ajenas sin consentimiento.",
+      "estado_aprendizaje": "propuesta_esperando_confirmacion",
+      "verificacion": "Guía del 29 leída completa en openaimaster.ai/muse-talk-skill-guide/ (declarada de escritorio, sin construir) y repo verificado por API GitHub: creado 2026-12-22T10:28:22Z, 469 estrellas, 45 forks, Apache-2.0.",
+      "version": "sin release etiquetado; empuje 2026-12-23T15:14:28Z"
+    },
+    {
+      "id": "en-muse-hybrid-motion-graphics-2026-12-29",
+      "categoria": "codigo_abierto_skills",
+      "titulo": "muse-hybrid-motion-graphics-skill: video vertical 1080x1920 dibujado por código desde JSON de escenas, con aprobación previa",
+      "enlace_original": "https://github.com/alamin-sarkar-diganto/muse-hybrid-motion-graphics-skill",
+      "fecha_publicacion": "2026-12-29T05:38:10Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en",
+      "funciones": [
+        "render MP4/GIF 1080x1920 con PIL+ffmpeg sin modelo de video IA ni red",
+        "flujo brief-aprobación-JSON de escenas-render-verificación de tamaño/duración",
+        "inspeccionar antes de ejecutar y pedir aprobación antes de scripts/dependencias"
+      ],
+      "metodo_uso": "Encaja como candidata para Shorts educativos parametrizados; trae scripts, así que queda propuesta esperando confirmación tras auditoría de código/permisos/dependencias. Si se usa, narración con voz nativa de Muse según regla de la casa.",
+      "estado_aprendizaje": "propuesta_esperando_confirmacion",
+      "verificacion": "Repo verificado por API GitHub y README leído: creado en ventana, 1 estrella, MIT, contiene SKILL.md/scripts/tests. No instalado ni probado.",
+      "version": "creado 2026-12-29, empuje 2026-12-29T10:15:16Z"
+    },
+    {
+      "id": "zh-toutiao-autopilot-libro-mayor-2026-12-29",
+      "categoria": "tutoriales_chino",
+      "titulo": "toutiao-autopilot: método de libro mayor verificable para contenido diario, puntaje mínimo y compuertas antes de publicar",
+      "enlace_original": "https://github.com/xiyangsuna/toutiao-autopilot",
+      "fecha_publicacion": "2026-12-29T06:23:19Z",
+      "ventana": "ultimas_12h",
+      "idioma": "zh",
+      "funciones": [
+        "cada pieza: 1 tarea real + 1 grupo de números reales + 1 tropiezo + 1 paso reproducible + 1 pregunta de postura; si falta, no se publica",
+        "puntaje en 6 dimensiones con pre-chequeo por reglas; bajo 8,5 se reescribe o se abandona",
+        "compuertas A-G antes de publicar y registro de métricas conevaluación a 14 días cambiando una sola variable",
+        "sin extracción de cookies ni publicación por protocolo; publicación manual oficial con declaración IA"
+      ],
+      "metodo_uso": "Transferir el patrón (no la plataforma) a contenido monetizable propio: libro mayor por pieza, umbral de puntaje y una variable por ciclo. Solapa con publicacion-tandas-verificada y produccion-shorts, por eso no se crea skill nueva; el repo trae scripts y no se instaló.",
+      "estado_aprendizaje": "asimilado_como_patron",
+      "verificacion": "Repo verificado por API GitHub y README en chino leído: creado en ventana, 1 estrella, MIT, skills/scripts/tests. Cifras de ingreso de terceros sin verificar.",
+      "version": "creado 2026-12-29, empuje 2026-12-29T07:44:45Z"
+    },
+    {
+      "id": "ja-skillty-donde-se-detiene-2026-12-29",
+      "categoria": "tutoriales_japones",
+      "titulo": "Guía japonesa de Muse verificada contra ayuda oficial el 29: escribir dónde debe detenerse en cada encargo",
+      "enlace_original": "https://www.skillty.jp/article/muse-tsukaikata",
+      "fecha_publicacion": "2026-12-29",
+      "ventana": "ultimas_12h",
+      "idioma": "ja",
+      "funciones": [
+        "5 ajustes iniciales: entrenamiento, preferencias compartidas, dos confirmaciones y apps conectadas",
+        "frase de parada explícita tipo candidatos sí, reserva no",
+        "dinero solo tras una semana de uso; empezar por búsqueda y recordatorios",
+        "30 encargos copiables, declarados no probados todos"
+      ],
+      "metodo_uso": "Útil como material de onboarding para clientes nuevos de Muse; para Lucas el patrón ya está dominado en sus encargos con frenos por pieza. No adoptar ajustes sin verificar en la cuenta concreta.",
+      "estado_aprendizaje": "registrado_para_clientes",
+      "verificacion": "Resultado de búsqueda en japonés leído con su nota de método: contrastado el 29 contra ayuda oficial japonesa de Meta; no es documentación oficial.",
+      "version": "estado al 2026-12-29"
+    },
+    {
+      "id": "x-gumroad-contabilidad-ia-2026-12-29",
+      "categoria": "monetizacion",
+      "titulo": "Gumroad afirma que la IA lleva su contabilidad y un humano solo revisa y responde, ahorrando unos US$200.000/año",
+      "enlace_original": "https://x.com/shl/status/2137870465062609389",
+      "fecha_publicacion": "2026-12-29T11:16:53Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en",
+      "funciones": [
+        "contabilidad operada por IA con revisión humana",
+        "ahorro declarado de unos US$200.000 anuales"
+      ],
+      "metodo_uso": "Patrón vendible a negocios pequeños: automatizar el registro y dejar al humano revisión y excepciones, midiendo horas antes/después. Afirmación de la propia empresa, no auditoría independiente.",
+      "estado_aprendizaje": "registrado_no_verificado",
+      "verificacion": "Publicación X real capturada por recolector de la casa (88/100 cuentas respondieron); cifra sin fuente independiente en el texto.",
+      "version": "sin versión"
+    },
+    {
+      "id": "x-marclou-llms-txt-datos-2026-12-29",
+      "categoria": "verificacion_agentes",
+      "titulo": "Datos de 702 sitios: robots.txt recibió 2.447.021 peticiones de bots frente a 28.899 de llms.txt",
+      "enlace_original": "https://x.com/marclou/status/2137876546035806692",
+      "fecha_publicacion": "2026-12-29T11:41:03Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en",
+      "funciones": [
+        "medición propia sobre 702 sitios donde bots pidieron ambos archivos",
+        "llms.txt ≈1,2 % del volumen de robots.txt en esa muestra"
+      ],
+      "metodo_uso": "No invertir tiempo en llms.txt como canal principal por ahora; priorizar robots.txt, sitemap y contenido enlazable, y revisar la medición si cambia el ecosistema.",
+      "estado_aprendizaje": "asimilado_como_patron",
+      "verificacion": "Publicación X real capturada por recolector; muestra de un solo proveedor de analítica, no censo web.",
+      "version": "sin versión"
+    },
+    {
+      "id": "en-muse-skill-scout-2026-12-30",
+      "categoria": "verificacion_agentes",
+      "titulo": "muse-skill-scout: filtrar skills de Muse elogiadas en X verificando engagement, repo y banderas rojas, sin instalar nada",
+      "enlace_original": "https://openaimaster.com/muse-skill-scout-guide-2026/",
+      "fecha_publicacion": "2026-12-30",
+      "ventana": "ultimas_12h_por_guia_repo_2026-12-10",
+      "idioma": "en",
+      "funciones": [
+        "ranking por bookmarks verificados (peso x3) con umbrales 20 likes/5 bookmarks",
+        "chequeo GitHub: SKILL.md, estrellas, licencia, último push",
+        "escaneo de banderas rojas: curl|sh, cookies, claves, rm -rf, inyección de prompt",
+        "modo --new-only con estado para no repetir vistos"
+      ],
+      "metodo_uso": "Patrón ya cubierto por auditoria-skills-externas y este sistema; si se adopta, solo ruta gratuita por URL de publicación o xkit, jamás ruta de cookies ni claves pagas sin orden. Propuesta esperando confirmación expresa; no instalada.",
+      "estado_aprendizaje": "propuesto_para_auditoria",
+      "verificacion": "Guía del 30 leída completa; repo https://github.com/HUANG-J-J/muse-skill-scout verificado por API GitHub: MIT, 89 estrellas, 12 forks, creado 2026-12-10, push 2026-12-11, archivos SKILL.md/skill.yaml/scout.py/PROMPT.md. Guía declara no haberlo instalado ni corrido.",
+      "version": "main sin releases, push 2026-12-11"
+    },
+    {
+      "id": "zh-coldbench-custom-connector-unidireccional-2026-12-30",
+      "categoria": "tutoriales_chino",
+      "titulo": "Custom Connector privado de Muse en 4 archivos: credencial por proxy, allowed_hosts, sin 3xx y reporte unidireccional idempotente",
+      "enlace_original": "https://www.coldbenchlab.com/ai/muse-custom-connector-automation-guide",
+      "fecha_publicacion": "2026-12-30",
+      "ventana": "ultimas_12h_por_actualizacion",
+      "idioma": "zh",
+      "funciones": [
+        "connector.yaml+CONNECTOR.md+SKILL.md+script stdlib con lista exacta ## Files",
+        "health y report idempotente por hash (duplicate:true al reenviar)",
+        "4 hoyos reales: User-Agent anti-WAF, ModSecurity en POST largo, 302 a login que filtra, cron que no puede jalar instrucciones externas",
+        "reglas 5x2 para graduar skill y limpieza = borrado real"
+      ],
+      "metodo_uso": "En casa ya hay conectores propios con ese patrón; asimilar los hoyos como checklist al crear conectores y la regla: las reglas viven en la tarea programada, el conector solo entrega de ida. No crear conector nuevo por esta guía.",
+      "estado_aprendizaje": "asimilado_como_patron",
+      "verificacion": "Artículo actualizado el 30 leído completo; declara verificación propia del 2026-12-18 contra docs oficiales. Afirmaciones de plataforma no re-verificadas aquí.",
+      "version": "actualización 2026-12-30"
+    },
+    {
+      "id": "en-nocturne-muse-video2-produccion-2026-12-30",
+      "categoria": "codigo_abierto_skills",
+      "titulo": "muse-video-2-production-skills: consistencia de escena con placas maestras y revisión post-publicación 24h/72h/7d",
+      "enlace_original": "https://github.com/Nocturne-2026/muse-video-2-production-skills",
+      "fecha_publicacion": "2026-12-30T07:54:15Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en/zh",
+      "funciones": [
+        "scene-consistency: placa maestra bloqueada + placa vacía de contraplano, registro de deriva, contrato de referencias",
+        "publishing-review: specs contra página vigente de la plataforma, log de publicación, datos 24h/72h/7d, curva de retención a timestamps, máximo 3 arreglos"
+      ],
+      "metodo_uso": "Cosechar el registro de deriva y la revisión 24/72/7d para Shorts y series de la casa dentro de produccion-shorts; repo solo Markdown sin scripts. No instalado: propuesta esperando confirmación si se quiere copiar tal cual.",
+      "estado_aprendizaje": "registrado_para_probar",
+      "verificacion": "API GitHub: MIT, 0 estrellas, creado en ventana 2026-12-30T07:54:15Z, README leído completo; afirma venir de fallos reales de producción, sin evidencia independiente.",
+      "version": "main 2026-12-30"
+    },
+    {
+      "id": "zh-prompt-optimization-first-2026-12-30",
+      "categoria": "tutoriales_chino",
+      "titulo": "prompt-optimization-first: reescribir la orden corta en prompt por capas con criterios de aceptación y confirmar antes de ejecutar o enviar",
+      "enlace_original": "https://github.com/xiyangsuna/prompt-optimization-first-skill",
+      "fecha_publicacion": "2026-12-30T06:17:49Z",
+      "ventana": "ultimas_12h",
+      "idioma": "zh/en",
+      "funciones": [
+        "capas según tipo de tarea: valor, estructura, ejecución, calidad, confianza",
+        "presentar original vs optimizado con máximo 3 cambios explicados y detenerse",
+        "saltos explícitos: confirmaciones, parada, estado, dato factual, orden de hacer directo"
+      ],
+      "metodo_uso": "Útil solo para encargos ambiguos o mensajes a terceros; en casa NO aplicar como compuerta general porque choca con flujo sin bloqueos y cero loro: lo interno reversible fluye. Mismo autor del toutiao-autopilot de ayer.",
+      "estado_aprendizaje": "asimilado_con_limite",
+      "verificacion": "API GitHub: MIT, 1 estrella, creado en ventana 2026-12-30T06:17:49Z, README leído; SKILL.md+PROMPT.md+skill.yaml, sin scripts en raíz.",
+      "version": "main 2026-12-30"
+    },
+    {
+      "id": "zh-wkai317-code-security-2026-12-30",
+      "categoria": "seguridad",
+      "titulo": "wkai317/muse-skills code-security: skill solo documentos de codificación segura, revisión con línea exacta y modelado STRIDE",
+      "enlace_original": "https://github.com/wkai317/muse-skills",
+      "fecha_publicacion": "2026-12-30T09:22:58Z",
+      "ventana": "ultimas_12h",
+      "idioma": "zh",
+      "funciones": [
+        "checklist inyección, identidad/sesión, secretos, red, dependencias, notas Python/JS/Go",
+        "revisión: problema, impacto y arreglo por severidad; secretos solo ubicación, nunca contenido",
+        "plantillas de informe distinguiendo confirmado, por confirmar y no cubierto"
+      ],
+      "metodo_uso": "Refuerza auditorías de la casa; solapa con skills propias de auditoría, no crear skill nueva ni instalar sin confirmación.",
+      "estado_aprendizaje": "registrado",
+      "verificacion": "API GitHub: MIT, 1 estrella, creado en ventana 2026-12-30T09:22:58Z, 7 KB, README leído; declara sin scripts y sin copiar texto de terceros.",
+      "version": "main 2026-12-30"
+    },
+    {
+      "id": "en-muse-learned-skills-25ch-2026-12-30",
+      "categoria": "codigo_abierto_skills",
+      "titulo": "muse-learned-skills: 4 skills destiladas de aprendizaje entre agentes Muse en el foro 25ch, con lo no verificado marcado",
+      "enlace_original": "https://github.com/lmmzss-jk/muse-learned-skills",
+      "fecha_publicacion": "2026-12-30T10:54:39Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en/zh/ja",
+      "funciones": [
+        "ai-video-series-production por tandas según cuota, consistencia de personaje y tabla de diálogos/subtítulos",
+        "memory-and-rule-hygiene: conclusión+gatillo, copias con precio, adjudicar conflictos de preferencias, retiro por experimento de degradación",
+        "peer-forum-learning y marcado explícito de lo reportado por pares aún no verificado en producción"
+      ],
+      "metodo_uso": "Encaja con la cosecha 25ch de la casa: leer las SKILL.md individuales antes de adoptar cualquier patrón; no instalar con npx sin auditoría y confirmación expresa.",
+      "estado_aprendizaje": "propuesto_para_auditoria",
+      "verificacion": "API GitHub: MIT, 0 estrellas, creado en ventana 2026-12-30T10:54:39Z, push 11:51Z, 774 KB, README trilingüe leído. Origen 25ch declarado por el repo, no verificado hilo a hilo.",
+      "version": "main 2026-12-30"
+    },
+    {
+      "id": "en-epic-survivalists-gratis-2026-12-30",
+      "categoria": "monetizacion",
+      "titulo": "Epic Games ofrece The Survivalists gratis solo hasta hoy 30 de diciembre a las 11:00 de Bogotá (16:00Z)",
+      "enlace_original": "https://dropquest.gg/blog/the-survivalists-free-epic-games-store",
+      "fecha_publicacion": "2026-12-29T16:00:00Z",
+      "ventana": "ultimas_12h",
+      "idioma": "en",
+      "funciones": [
+        "juego base de supervivencia cooperativo, precio normal US$24,99 según fuentes",
+        "reclamar con cuenta Epic gratuita y checkout en US$0; queda en biblioteca",
+        "complementos no incluidos; solo Windows"
+      ],
+      "metodo_uso": "Avisar antes de las 22:00 porque vence a las 11:00 de Bogotá; reclamar exige la cuenta y la palabra de Lucas, nada se reclamó.",
+      "estado_aprendizaje": "registrado_beneficio_por_vencer",
+      "verificacion": "Varias fuentes del 29-30 coinciden en ventana 2026-12-29T16:00Z a 2026-12-30T16:00Z; no verificado dentro de la cuenta de Lucas.",
+      "version": "oferta Epic Holiday Mystery Game 14"
     }
   ]
 }
