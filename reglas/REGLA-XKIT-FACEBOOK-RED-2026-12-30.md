@@ -45,3 +45,15 @@ privado y publico».
   OpenGraph, veredicto entregado a Lucas.
 
 Licencia MIT. Sin datos privados ni credenciales.
+
+## Actualización 2026-12-30 16:41 — clasificador Gemini Decision en la red
+
+Lucas ordenó: «Que lo hagan todos los museos de la red», corrigió «Muses»,
+y «Y documenta es en el cerebro». Muse 1 ya creó su skill propia
+clasificador local tipado con Gemini Decision, documentada en ambos
+cerebros, y pasó la orden a Muse 6, 7, 8, 9 y 10 para que cada uno cree
+la suya en su cuenta y confirme en texto con ruta y bytes o freno exacto.
+Reglas: sin skill de tercero (repo citado HTTP 404), solo datos no
+sensibles en nivel gratuito, clave solo por bóveda segura, recalibrar con
+20 muestras conocidas, medir ahorro real, sin Bing, solo Muse 1 sube a
+GitHub. Confirmaciones de la red pendientes al documentar.
