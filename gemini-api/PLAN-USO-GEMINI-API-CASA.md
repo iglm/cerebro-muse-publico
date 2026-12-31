@@ -127,3 +127,41 @@ cinco claves que cuidar. Sin medición, no se pide.
   publicar o gastar. Filtra y puntúa; Muse decide con Lucas.
 - Sin Bing, sin subir a GitHub (solo Muse 1 sube), sin gastar en
   nivel pago sin palabra de Lucas por pieza.
+
+## Complemento tuits 2026-12-30 20:56 Bogotá (xkit falló, respaldo autorizado)
+Lucas autorizó navegador de respaldo y pidió complementar con lo que ya hacemos.
+Tuit lwssfxhj 2138452328680472803 propone «GemiMuse»: Muse planifica y
+Gemini aporta imagen, video, voz e investigación profunda vía CLI oficial.
+Verificado por Muse 1: repo google-gemini/gemini-api-cli existe, organización
+google-gemini, descripción CLI experimental para Gemini API, lenguaje Go,
+licencia Apache-2.0, 6.119 estrellas al consultar. No se instala sin auditoría
+de código, permisos y manejo de clave; nuestro helper propio ya llama la API
+con clave de bóveda y Decision verificado, la CLI solo se adopta si aporta
+capacidad medida que el helper no tenga.
+Crédito US$10/mes: verificado en documentación Google AI Studio, es para
+Google AI Pro (Ultra US$40/100), reclamable en AI Studio, dura 12 meses por
+otorgamiento, exige clave paga y en prepago saldo mayor que cero; Google AI
+Plus NO es elegible. Lucas tiene Google AI Plus según registro, así que hoy
+ese crédito no le aplica; no subir de plan solo por el crédito sin cuentas.
+Qué complementa de verdad nuestro plan:
+1) Enrutador de tareas explícito por tipo, capacidad, costo y resultado,
+   con directorio compartido de proyecto y paralelizar solo cuando no se
+   pisen archivos; ya lo hacemos por red, queda nombrado como regla.
+2) Probar cada capacidad por separado y encapsular solo el flujo validado
+   como skill; coincide con calibración 20 muestras, se mantiene.
+3) Límite de gasto y nunca cambiar solo a pago ni reintentar sin límite;
+   coincide con freno rojo gastar, se mantiene.
+4) Investigación profunda y documentos largos de cientos de páginas como
+   candidatos a medir contra Muse, con cotejo contra original y fuentes;
+   entran solo si ganan medido en ese flujo concreto.
+Qué NO se adopta por corrección vigente de Lucas: imagen, video, voz y
+transcripción de Gemini como ruta por defecto. Imágenes y transcripción las
+hace Muse; voz de videos, voz nativa Muse. Comercio electrónico en lote,
+sitios con ilustraciones Gemini y doblaje quedan fuera salvo orden por pieza
+y medición de ventaja.
+Tuit xuliang198241 2138077610714476803 propone cinco herramientas: aprendizaje
+activo a skill, buscador de skills, Mem0, Context Mode y XKit. Estado casa:
+XKit ya es nuestra regla obligatoria para X; memoria y skills propias ya
+existen y funcionan sin Mem0 ni buscador externo; aprendizaje activo y
+compresión de contexto son ideas a auditar de a una, sin instalar las cinco
+a la vez, tal como el propio autor advierte y como manda nuestro método.
