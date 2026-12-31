@@ -81,3 +81,9 @@ Tras confirmación: solo fase 1, pruebas de aceptación de esa fase en
 escritorio y celular, claro y oscuro, informe separando verificado por
 arnés, verificado por auditoría y pendiente de prueba manual de Lucas.
 Ninguna fase siguiente sin confirmación expresa de Lucas.
+
+## Confirmación de Lucas 2026-12-30 21:21 Bogotá
+«Confirmo la configuración recomendada en español y construyan solo la fase 1»
+Interfaz en español, no chino. Construir solo fase 1 en cada cuenta,
+pruebas de aceptación de esa fase e informe verificado contra prueba
+manual. Ninguna fase siguiente sin confirmación expresa nueva.
