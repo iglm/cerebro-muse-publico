@@ -6,7 +6,7 @@ Versión propia mejorada de Linear para Lucas Mateo Tabares Franco y su equipo d
 Linear organiza tareas de software y cobra por usuario. Esta mesa organiza resultados con evidencia: ningún cierre sin prueba verificable, ningún porcentaje sin denominador X/Y, ningún bloqueo genérico sin código B-* y quién lo levanta, ninguna decisión de Lucas perdida en un comentario, metas anuales con hitos e indicadores, vista de coordinador por territorio y responsable, y muros entre lo personal, el equipo de Muses y lo institucional, con datos de caficultores minimizados a códigos y agregados.
 
 ## Contenido
-- `CONSOLIDADO.md`: 124 sugerencias recibidas de Muse 6, 7, 9 y 10 deduplicadas, denominador honesto (Muse 8: 36 declaradas, texto pendiente) y matriz ahora/después.
+- `CONSOLIDADO.md`: 160 sugerencias recibidas de Muse 6, 7, 8, 9 y 10 deduplicadas y matriz ahora/después.
 - `sugerencias/`: listas por Muse.
 - Espacio vivo: Linear de la casa (slug `linear-de-la-casa`) en Muse, compartido con Muse 6 a 10.
 
