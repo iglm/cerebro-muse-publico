@@ -1,0 +1,2 @@
+# Plantilla de toma de video de campo (casa, 2027-01-01)
+Patrón cosechado y reescrito: duración y formato, sujeto y acción visible, escenario, cámara encuadre y movimiento, tiempos por golpe, audio diálogo ambiente y efectos, qué preservar identidad producto y fondo, qué evitar. Una acción y una idea de cámara primero; cambiar una variable por generación. Para Lucas: gancho, una idea técnica, cierre a comentar, voz nativa Muse.
