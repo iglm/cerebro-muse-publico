@@ -1,0 +1,2 @@
+# Escritorio Android casa (2027-01-01)
+Dextop NarYuki GPL-3.0: pantalla virtual, ventanas, espacios guardados, Debian 13 arm64. Freno exacto Lucas: Xiaomi HyperOS desactivado y depende de partes ocultas Android; no instalar en Redmi principal. Alternativas casa: Muse OS Brave Hermes Gmail sin depender del sistema; celular repuesto no Xiaomi para probar Dextop; Termux proot Debian sin root para Linux de terminal. Revisar compatibilidad declarada antes de bajar APK, solo fuente oficial GitHub o Play, permisos privilegiados auditados.
